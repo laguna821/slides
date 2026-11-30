@@ -1,0 +1,2517 @@
+{
+  "workId": "correlation-vs-causation-2026-12-01",
+  "commit": "2e14ab27f1b48e8a8aa8e3f16a116810d34b9034",
+  "verifiedAt": "2026-11-30T11:54:22.137Z",
+  "digest": "1c80be2a4e3454cda97e0a6b1ae4aba3139c81e3ba95efa0205257efee61f570",
+  "remote": {
+    "commit": "2e14ab27f1b48e8a8aa8e3f16a116810d34b9034",
+    "queriedAt": "2026-11-30T11:52:14.315Z",
+    "vercelId": "2UMjGTJui2PYR7u7G5nmDVbCVzcg",
+    "deployments": [
+      {
+        "id": 8164941946,
+        "sha": "2e14ab27f1b48e8a8aa8e3f16a116810d34b9034",
+        "environment": "Production",
+        "production_environment": false,
+        "statuses": [
+          {
+            "state": "success",
+            "environment": "Production",
+            "environment_url": "https://slides-9loo4xw4j-laguna821s-projects.vercel.app",
+            "log_url": "https://slides-9loo4xw4j-laguna821s-projects.vercel.app",
+            "description": "Deployment has completed",
+            "created_at": "2026-11-30T11:51:38Z"
+          }
+        ]
+      }
+    ],
+    "ci": {
+      "id": 46412651162,
+      "head_sha": "2e14ab27f1b48e8a8aa8e3f16a116810d34b9034",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/laguna821/slides/actions/runs/46412651162"
+    }
+  },
+  "responses": {
+    "commit": "2e14ab27f1b48e8a8aa8e3f16a116810d34b9034",
+    "origin": "https://achmage-slides.vercel.app",
+    "startedAt": "2026-11-30T11:51:51.944Z",
+    "verifiedAt": "2026-11-30T11:52:11.675Z",
+    "digest": "1c80be2a4e3454cda97e0a6b1ae4aba3139c81e3ba95efa0205257efee61f570",
+    "reviewRoutes": 208,
+    "reviewRoutesOk": 208,
+    "totalChecked": 225,
+    "archiveOnly": {
+      "route": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/source.html",
+      "status": 404,
+      "ok": true
+    },
+    "results": [
+      {
+        "route": "/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/",
+        "bytes": 40405,
+        "localSha256": "6abae07d826fb103823e3ddd334a0e301ccd6a5ff59ef7be798a995f8817b2e1",
+        "remoteSha256": "6abae07d826fb103823e3ddd334a0e301ccd6a5ff59ef7be798a995f8817b2e1",
+        "ok": true
+      },
+      {
+        "route": "/_astro/archive.astro_astro_type_script_index_0_lang.BndDdFQ-.js",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_astro/archive.astro_astro_type_script_index_0_lang.BndDdFQ-.js",
+        "bytes": 9063,
+        "localSha256": "eec3d230dc7d03ab37f4a96b9b646daefed4e16a2df2dbf0897650bde89feb80",
+        "remoteSha256": "eec3d230dc7d03ab37f4a96b9b646daefed4e16a2df2dbf0897650bde89feb80",
+        "ok": true
+      },
+      {
+        "route": "/_astro/Base.astro_astro_type_script_index_0_lang.SFVy02KQ.js",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_astro/Base.astro_astro_type_script_index_0_lang.SFVy02KQ.js",
+        "bytes": 1090,
+        "localSha256": "5f56ef037ab6c0f2519791bc5d60de96fe69603cf98a2e0d8ed9f0a2121a961d",
+        "remoteSha256": "5f56ef037ab6c0f2519791bc5d60de96fe69603cf98a2e0d8ed9f0a2121a961d",
+        "ok": true
+      },
+      {
+        "route": "/_astro/global.CzkWN_rr.css",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_astro/global.CzkWN_rr.css",
+        "bytes": 31066,
+        "localSha256": "a83b46e8b3a3e48b98e396ff5fb57954af4cc78100b11ddc7720a9f334916feb",
+        "remoteSha256": "a83b46e8b3a3e48b98e396ff5fb57954af4cc78100b11ddc7720a9f334916feb",
+        "ok": true
+      },
+      {
+        "route": "/_astro/index.C8CsAbkY.css",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_astro/index.C8CsAbkY.css",
+        "bytes": 7605,
+        "localSha256": "bbb0185ec36eec815634142660707c1f3fdfc67ff8da91e90800a8def6405038",
+        "remoteSha256": "bbb0185ec36eec815634142660707c1f3fdfc67ff8da91e90800a8def6405038",
+        "ok": true
+      },
+      {
+        "route": "/_astro/read.astro_astro_type_script_index_0_lang.BM8cM0Kh.js",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_astro/read.astro_astro_type_script_index_0_lang.BM8cM0Kh.js",
+        "bytes": 5285,
+        "localSha256": "951d18e8d85c3412ddc7b01e78b92e662e25b0804134673618940ced76b79fc3",
+        "remoteSha256": "951d18e8d85c3412ddc7b01e78b92e662e25b0804134673618940ced76b79fc3",
+        "ok": true
+      },
+      {
+        "route": "/_astro/read.BcLtoJ1W.css",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_astro/read.BcLtoJ1W.css",
+        "bytes": 9570,
+        "localSha256": "9cf2f8eb95f66ba1519f7f3a8b414bdcc8eda1c10e6882595b4f3ea6e37e56da",
+        "remoteSha256": "9cf2f8eb95f66ba1519f7f3a8b414bdcc8eda1c10e6882595b4f3ea6e37e56da",
+        "ok": true
+      },
+      {
+        "route": "/_deck-runtime/script-85e802c515855f413d78bbe2e03ccb490211cf77bb7370cd501829305ab84e14.js",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_deck-runtime/script-85e802c515855f413d78bbe2e03ccb490211cf77bb7370cd501829305ab84e14.js",
+        "bytes": 55752,
+        "localSha256": "85e802c515855f413d78bbe2e03ccb490211cf77bb7370cd501829305ab84e14",
+        "remoteSha256": "85e802c515855f413d78bbe2e03ccb490211cf77bb7370cd501829305ab84e14",
+        "ok": true
+      },
+      {
+        "route": "/_deck-runtime/style-0716019d3efe8c7848cbaa2991d9df8d23e7fb3f19a1ad0824dc95f1713de97a.css",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_deck-runtime/style-0716019d3efe8c7848cbaa2991d9df8d23e7fb3f19a1ad0824dc95f1713de97a.css",
+        "bytes": 3612,
+        "localSha256": "0716019d3efe8c7848cbaa2991d9df8d23e7fb3f19a1ad0824dc95f1713de97a",
+        "remoteSha256": "0716019d3efe8c7848cbaa2991d9df8d23e7fb3f19a1ad0824dc95f1713de97a",
+        "ok": true
+      },
+      {
+        "route": "/_deck-runtime/style-243fb091c5a572c3e434cd348eccacf12bcdde759e65bbe75e3b86091a755c3a.css",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/_deck-runtime/style-243fb091c5a572c3e434cd348eccacf12bcdde759e65bbe75e3b86091a755c3a.css",
+        "bytes": 127262,
+        "localSha256": "243fb091c5a572c3e434cd348eccacf12bcdde759e65bbe75e3b86091a755c3a",
+        "remoteSha256": "243fb091c5a572c3e434cd348eccacf12bcdde759e65bbe75e3b86091a755c3a",
+        "ok": true
+      },
+      {
+        "route": "/404.html",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/404.html",
+        "bytes": 25386,
+        "localSha256": "a4115ea52f69fcfb8d1cdf687c0c700154dbb62a4f90bdfeb2a778bd7cce1577",
+        "remoteSha256": "a4115ea52f69fcfb8d1cdf687c0c700154dbb62a4f90bdfeb2a778bd7cce1577",
+        "ok": true
+      },
+      {
+        "route": "/about/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/about/",
+        "bytes": 27815,
+        "localSha256": "aff89f486550b383f0b2fe2d2c7c15a4801b560f0427d6d3461687fe3ab59932",
+        "remoteSha256": "aff89f486550b383f0b2fe2d2c7c15a4801b560f0427d6d3461687fe3ab59932",
+        "ok": true
+      },
+      {
+        "route": "/archive/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/archive/",
+        "bytes": 66482,
+        "localSha256": "8733fa067edbd46e046deca9787feeaf16fef7475203502bffd7b62f1c37632c",
+        "remoteSha256": "8733fa067edbd46e046deca9787feeaf16fef7475203502bffd7b62f1c37632c",
+        "ok": true
+      },
+      {
+        "route": "/brand/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/brand/",
+        "bytes": 27986,
+        "localSha256": "a3bf8c6b50a00a04adde04e0a81f12a2b6ab7cf4535f5564a0bec7ce188a4243",
+        "remoteSha256": "a3bf8c6b50a00a04adde04e0a81f12a2b6ab7cf4535f5564a0bec7ce188a4243",
+        "ok": true
+      },
+      {
+        "route": "/courses/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/courses/",
+        "bytes": 25442,
+        "localSha256": "2c1cee784be7e85c393f452264f80aadda6447649bcd7e9a8b2fa5e854adcfa4",
+        "remoteSha256": "2c1cee784be7e85c393f452264f80aadda6447649bcd7e9a8b2fa5e854adcfa4",
+        "ok": true
+      },
+      {
+        "route": "/courses/communication-research-methods-ii-2026-2/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/courses/communication-research-methods-ii-2026-2/",
+        "bytes": 36542,
+        "localSha256": "71c493bbaac84db842da183e711aa5d4054f6357579704b49e19bb7cff83e730",
+        "remoteSha256": "71c493bbaac84db842da183e711aa5d4054f6357579704b49e19bb7cff83e730",
+        "ok": true
+      },
+      {
+        "route": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
+        "bytes": 972094,
+        "localSha256": "beff84203df920e3e49d78243a94e01f5a5b729fd5c5ab4592b17c87e0d23108",
+        "remoteSha256": "beff84203df920e3e49d78243a94e01f5a5b729fd5c5ab4592b17c87e0d23108",
+        "ok": true
+      },
+      {
+        "route": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/web-layout.css",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/decks/correlation-vs-causation-2026-12-01/v1.1.0/web-layout.css",
+        "bytes": 739,
+        "localSha256": "fdf3ee379691a012d8d01c11aaf46731dce6589b001729695dbfb7b9ff0aca53",
+        "remoteSha256": "fdf3ee379691a012d8d01c11aaf46731dce6589b001729695dbfb7b9ff0aca53",
+        "ok": true
+      },
+      {
+        "route": "/en/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/",
+        "bytes": 40798,
+        "localSha256": "dc33cfe8dc838190e2aede5cd4faea0d90d937cfb7c86f5762656c29d5d4e398",
+        "remoteSha256": "dc33cfe8dc838190e2aede5cd4faea0d90d937cfb7c86f5762656c29d5d4e398",
+        "ok": true
+      },
+      {
+        "route": "/en/404.html",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/404.html",
+        "bytes": 25406,
+        "localSha256": "a688258abc71f93597b1ada10c7c73712d1d1b7ba7cffa7502628df05852dd2f",
+        "remoteSha256": "a688258abc71f93597b1ada10c7c73712d1d1b7ba7cffa7502628df05852dd2f",
+        "ok": true
+      },
+      {
+        "route": "/en/about/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/about/",
+        "bytes": 27797,
+        "localSha256": "2f83299d7b30bd554d04ddab46184d0a60b253862a31550e5c25637cc5ef5f39",
+        "remoteSha256": "2f83299d7b30bd554d04ddab46184d0a60b253862a31550e5c25637cc5ef5f39",
+        "ok": true
+      },
+      {
+        "route": "/en/archive/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/archive/",
+        "bytes": 67138,
+        "localSha256": "c29ec7349d59c9fecfec075e55bc01169b84b1cba0e7686e6217028e1036f4d2",
+        "remoteSha256": "c29ec7349d59c9fecfec075e55bc01169b84b1cba0e7686e6217028e1036f4d2",
+        "ok": true
+      },
+      {
+        "route": "/en/brand/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/brand/",
+        "bytes": 27978,
+        "localSha256": "ddc608376491e4823316f28deacf7cc8f0a7b97eaddac4f22ef677d8fafa2f96",
+        "remoteSha256": "ddc608376491e4823316f28deacf7cc8f0a7b97eaddac4f22ef677d8fafa2f96",
+        "ok": true
+      },
+      {
+        "route": "/en/courses/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/courses/",
+        "bytes": 25485,
+        "localSha256": "8df9e01ca9d6939d6d01c42636ab87d44fdaa67c7018d2b6971b69e1dfa44beb",
+        "remoteSha256": "8df9e01ca9d6939d6d01c42636ab87d44fdaa67c7018d2b6971b69e1dfa44beb",
+        "ok": true
+      },
+      {
+        "route": "/en/courses/communication-research-methods-ii-2026-2/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/courses/communication-research-methods-ii-2026-2/",
+        "bytes": 36925,
+        "localSha256": "7ca73605122f08baa31c03156aefbe3df76e9f1d0b0d869648fed79c02cbee13",
+        "remoteSha256": "7ca73605122f08baa31c03156aefbe3df76e9f1d0b0d869648fed79c02cbee13",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/",
+        "bytes": 42206,
+        "localSha256": "7f2b90d5cb9057913e189584ac294f99df942b6ff0a962a9438638c9c83c0bd2",
+        "remoteSha256": "7f2b90d5cb9057913e189584ac294f99df942b6ff0a962a9438638c9c83c0bd2",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/before-the-first-note/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/before-the-first-note/",
+        "bytes": 32104,
+        "localSha256": "e076d9dd22e5b29cb84e74b2b495cdc48a9c91ca2f7b94fd9d48814ce9b304dc",
+        "remoteSha256": "e076d9dd22e5b29cb84e74b2b495cdc48a9c91ca2f7b94fd9d48814ce9b304dc",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/before-the-first-note/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/before-the-first-note/embed/",
+        "bytes": 3043,
+        "localSha256": "4337b02e6179cb657287d498ce5812eb068043aa3244fc127465c1f55adf386b",
+        "remoteSha256": "4337b02e6179cb657287d498ce5812eb068043aa3244fc127465c1f55adf386b",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/book/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/book/",
+        "bytes": 30456,
+        "localSha256": "2275ab830e3b997a7b2338ec5e72fce38dcfecb570b6b6d2eabb00ec9a95a07a",
+        "remoteSha256": "2275ab830e3b997a7b2338ec5e72fce38dcfecb570b6b6d2eabb00ec9a95a07a",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/book/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/book/embed/",
+        "bytes": 3174,
+        "localSha256": "8ff32f5b0051acab8e8a7ad92485ff85a03b120a93b10c7e334cfc27378fa0dc",
+        "remoteSha256": "8ff32f5b0051acab8e8a7ad92485ff85a03b120a93b10c7e334cfc27378fa0dc",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/city/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/city/",
+        "bytes": 30958,
+        "localSha256": "9e6c8fe80ca73e4b94177dbdff2ff1019bb805f74d8601f6e6891d909705444a",
+        "remoteSha256": "9e6c8fe80ca73e4b94177dbdff2ff1019bb805f74d8601f6e6891d909705444a",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/city/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/city/embed/",
+        "bytes": 3331,
+        "localSha256": "b3af8560c93fc0102b7f4bc1ac0347c2f6d270fe08908d9bb0b4b1e63804c6e3",
+        "remoteSha256": "b3af8560c93fc0102b7f4bc1ac0347c2f6d270fe08908d9bb0b4b1e63804c6e3",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/espresso/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/espresso/",
+        "bytes": 32131,
+        "localSha256": "98e98d95abb90097863fd29cc3983039d386e88612c5fa8dd46e50cfbfbdd7c4",
+        "remoteSha256": "98e98d95abb90097863fd29cc3983039d386e88612c5fa8dd46e50cfbfbdd7c4",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/espresso/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/espresso/embed/",
+        "bytes": 3132,
+        "localSha256": "b83050a07215f628a1c0c2c0786eacfccaf058597113a12575fcab36a9864d94",
+        "remoteSha256": "b83050a07215f628a1c0c2c0786eacfccaf058597113a12575fcab36a9864d94",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/flight/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/flight/",
+        "bytes": 30067,
+        "localSha256": "36db6a19490a6827e3d61ac59375e3c239de73a97d4202823c00a402ad66c524",
+        "remoteSha256": "36db6a19490a6827e3d61ac59375e3c239de73a97d4202823c00a402ad66c524",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/flight/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/flight/embed/",
+        "bytes": 3050,
+        "localSha256": "496148006863f5a7c62799425ca572e497d21e3955524aef72b51e6f23633b17",
+        "remoteSha256": "496148006863f5a7c62799425ca572e497d21e3955524aef72b51e6f23633b17",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/grandeur/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/grandeur/",
+        "bytes": 30392,
+        "localSha256": "74fece5bf8275c228eb0754cbeeff0bda0068ec9c4164a964e6bdbcd99ab1b70",
+        "remoteSha256": "74fece5bf8275c228eb0754cbeeff0bda0068ec9c4164a964e6bdbcd99ab1b70",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/grandeur/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/grandeur/embed/",
+        "bytes": 3098,
+        "localSha256": "72624bf4263dfda3cb9a7f302681d06f5ad7f241629de1277d412d16ebc824fc",
+        "remoteSha256": "72624bf4263dfda3cb9a7f302681d06f5ad7f241629de1277d412d16ebc824fc",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/light-memory/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/light-memory/",
+        "bytes": 30175,
+        "localSha256": "885dc5cf3f27c386f23f96fb03cd3f637858b0cf6038f9d63cd898bc44218e4c",
+        "remoteSha256": "885dc5cf3f27c386f23f96fb03cd3f637858b0cf6038f9d63cd898bc44218e4c",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/light-memory/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/light-memory/embed/",
+        "bytes": 2957,
+        "localSha256": "3d4c594711e19ef0dcd781fe7fbae85c0c4562ae88767435b4f99bd2cbb13027",
+        "remoteSha256": "3d4c594711e19ef0dcd781fe7fbae85c0c4562ae88767435b4f99bd2cbb13027",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/meal/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/meal/",
+        "bytes": 30701,
+        "localSha256": "6a55785b1a8c87e60c905c0781c5357d4469334baa8501717d82249e8a71bcd3",
+        "remoteSha256": "6a55785b1a8c87e60c905c0781c5357d4469334baa8501717d82249e8a71bcd3",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/meal/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/meal/embed/",
+        "bytes": 3201,
+        "localSha256": "bc55818c74a7ecb09e51a1cf5c3a2f81276b0487d28c028cad94914518a92796",
+        "remoteSha256": "bc55818c74a7ecb09e51a1cf5c3a2f81276b0487d28c028cad94914518a92796",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/norman-door/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/norman-door/",
+        "bytes": 32135,
+        "localSha256": "d792e785d0a1ebfa7fe94c6c94dae6d1ed1aa8a23329684f0ba682628a831f86",
+        "remoteSha256": "d792e785d0a1ebfa7fe94c6c94dae6d1ed1aa8a23329684f0ba682628a831f86",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/norman-door/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/norman-door/embed/",
+        "bytes": 3183,
+        "localSha256": "f4c053dcc8932a5117d5e84672bf519290cce770caeebad5e5fc3e5a6dbf6235",
+        "remoteSha256": "f4c053dcc8932a5117d5e84672bf519290cce770caeebad5e5fc3e5a6dbf6235",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/pedal/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/pedal/",
+        "bytes": 30584,
+        "localSha256": "0ca08ba59e29cd92271fe653232e424491bb4d6e6e52bc86a7f0a8f5ace85646",
+        "remoteSha256": "0ca08ba59e29cd92271fe653232e424491bb4d6e6e52bc86a7f0a8f5ace85646",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/pedal/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/pedal/embed/",
+        "bytes": 3235,
+        "localSha256": "ad5f691f2c4c09cd1de40e92bdf1f7ce951463556fc66a5e2846a94b7e287bc5",
+        "remoteSha256": "ad5f691f2c4c09cd1de40e92bdf1f7ce951463556fc66a5e2846a94b7e287bc5",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/racing/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/racing/",
+        "bytes": 30946,
+        "localSha256": "b8d8d1c1c32550cb3abd18fea6f7592830cc4ee4689b94dd3e8c173657d5e567",
+        "remoteSha256": "b8d8d1c1c32550cb3abd18fea6f7592830cc4ee4689b94dd3e8c173657d5e567",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/racing/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/racing/embed/",
+        "bytes": 3231,
+        "localSha256": "abcb90383beeb011011c51d205dce9b6d1031e819fae94c1fc22e0232a4b144b",
+        "remoteSha256": "abcb90383beeb011011c51d205dce9b6d1031e819fae94c1fc22e0232a4b144b",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/tailoring-director/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/tailoring-director/",
+        "bytes": 30387,
+        "localSha256": "68529ae12df05138005f7369e81e62acc6dd5f4aa9f7cbdc51ca6ef34f84cc8e",
+        "remoteSha256": "68529ae12df05138005f7369e81e62acc6dd5f4aa9f7cbdc51ca6ef34f84cc8e",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/tailoring-director/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/tailoring-director/embed/",
+        "bytes": 3033,
+        "localSha256": "1c38b7449e789cef4dbeb65cb2224d141f14ec47d7ee98aa4e162fffac239cb0",
+        "remoteSha256": "1c38b7449e789cef4dbeb65cb2224d141f14ec47d7ee98aa4e162fffac239cb0",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/water/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/water/",
+        "bytes": 30176,
+        "localSha256": "f583da2e023df75cd65e8217bd9e067cd7393f5d52c227f468d95fb69b7a8b7a",
+        "remoteSha256": "f583da2e023df75cd65e8217bd9e067cd7393f5d52c227f468d95fb69b7a8b7a",
+        "ok": true
+      },
+      {
+        "route": "/en/motion/water/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/motion/water/embed/",
+        "bytes": 3032,
+        "localSha256": "92da2d29421f466cec6fb08bc9e9fbc80b2e7f3b4dc4a6328ee069a2d9a03c5d",
+        "remoteSha256": "92da2d29421f466cec6fb08bc9e9fbc80b2e7f3b4dc4a6328ee069a2d9a03c5d",
+        "ok": true
+      },
+      {
+        "route": "/en/posters/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/posters/",
+        "bytes": 27263,
+        "localSha256": "24439f6cc7c0eb9f7460f3ef0d67c27844f5a112d9399bd5ad5560bf00c26586",
+        "remoteSha256": "24439f6cc7c0eb9f7460f3ef0d67c27844f5a112d9399bd5ad5560bf00c26586",
+        "ok": true
+      },
+      {
+        "route": "/en/search-index.json",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/search-index.json",
+        "bytes": 1289478,
+        "localSha256": "e629326c65fcd935c43be8a62bf1cf13be0842689583ec7b9f29fa2bd97f489b",
+        "remoteSha256": "e629326c65fcd935c43be8a62bf1cf13be0842689583ec7b9f29fa2bd97f489b",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/achmage-sametone/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/achmage-sametone/",
+        "bytes": 29941,
+        "localSha256": "863d249a7bf5e2dd432580adf54aae24af567603370327e8ef8d004d5ffeb1cc",
+        "remoteSha256": "863d249a7bf5e2dd432580adf54aae24af567603370327e8ef8d004d5ffeb1cc",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/ai-reading-pilot/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/ai-reading-pilot/",
+        "bytes": 32992,
+        "localSha256": "b03ce062cb2aed97f1a4f604975afa00170503b1a26f59dc671dc2eb7746c18b",
+        "remoteSha256": "b03ce062cb2aed97f1a4f604975afa00170503b1a26f59dc671dc2eb7746c18b",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/ai-reading-pilot/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/ai-reading-pilot/read/",
+        "bytes": 59907,
+        "localSha256": "2eb62d95ac1a67a5722fd66a2e0cb8a5efa8e6c4c6ebfff4cc34f4455c361afc",
+        "remoteSha256": "2eb62d95ac1a67a5722fd66a2e0cb8a5efa8e6c4c6ebfff4cc34f4455c361afc",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/correlation-vs-causation-2026-12-01/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/correlation-vs-causation-2026-12-01/",
+        "bytes": 71055,
+        "localSha256": "39976b1122c27161f7e9aedb0cc6e1231858b4cde5ca37665a714fbfa54f7129",
+        "remoteSha256": "39976b1122c27161f7e9aedb0cc6e1231858b4cde5ca37665a714fbfa54f7129",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/correlation-vs-causation-2026-12-01/read.md",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/correlation-vs-causation-2026-12-01/read.md",
+        "bytes": 154815,
+        "localSha256": "69f0f313be5cb3a6e2ea541ec40ffdf82a4eda63767bb7e73dd89a3873159241",
+        "remoteSha256": "69f0f313be5cb3a6e2ea541ec40ffdf82a4eda63767bb7e73dd89a3873159241",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/correlation-vs-causation-2026-12-01/read.txt",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/correlation-vs-causation-2026-12-01/read.txt",
+        "bytes": 118491,
+        "localSha256": "9619c76ca79ef644627df29b80e7ad57b6f8be8c38b288451d9156a0324c3a9a",
+        "remoteSha256": "9619c76ca79ef644627df29b80e7ad57b6f8be8c38b288451d9156a0324c3a9a",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/correlation-vs-causation-2026-12-01/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/correlation-vs-causation-2026-12-01/read/",
+        "bytes": 224382,
+        "localSha256": "1b080d1de0717669e9910553f3d8afb75af0f1603398d243ab6a8815eb25067f",
+        "remoteSha256": "1b080d1de0717669e9910553f3d8afb75af0f1603398d243ab6a8815eb25067f",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/educational-harness-workshop-2026-07-06/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/educational-harness-workshop-2026-07-06/",
+        "bytes": 34084,
+        "localSha256": "68251b074223a2c4e8b9a6a8ae9b90510a45cb5e68ded30b109a1b747954b6a8",
+        "remoteSha256": "68251b074223a2c4e8b9a6a8ae9b90510a45cb5e68ded30b109a1b747954b6a8",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/educational-harness-workshop-2026-07-06/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/educational-harness-workshop-2026-07-06/read/",
+        "bytes": 83625,
+        "localSha256": "7b3b87edc94266090b19edd2aebc4ec8d572e76fcd450c27cdee0f00a2cc1c63",
+        "remoteSha256": "7b3b87edc94266090b19edd2aebc4ec8d572e76fcd450c27cdee0f00a2cc1c63",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/from-sample-to-population-2026-11-10/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/from-sample-to-population-2026-11-10/",
+        "bytes": 51691,
+        "localSha256": "f77f760458f8b22f07c4320dcd8b9169aa1f402948910959c96860a1440f5e89",
+        "remoteSha256": "f77f760458f8b22f07c4320dcd8b9169aa1f402948910959c96860a1440f5e89",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/from-sample-to-population-2026-11-10/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/from-sample-to-population-2026-11-10/read/",
+        "bytes": 135949,
+        "localSha256": "cd652d1fa5fc9e04c570280d3fad6bade5e0fd42cdd104219148541629df57d3",
+        "remoteSha256": "cd652d1fa5fc9e04c570280d3fad6bade5e0fd42cdd104219148541629df57d3",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/human-reading-writing-2026/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/human-reading-writing-2026/",
+        "bytes": 32103,
+        "localSha256": "d16070b96b02f7cc1b1103ea8dda57ff6b5648c4d170340c7e90717f6050c574",
+        "remoteSha256": "d16070b96b02f7cc1b1103ea8dda57ff6b5648c4d170340c7e90717f6050c574",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/human-reading-writing-2026/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/human-reading-writing-2026/read/",
+        "bytes": 53631,
+        "localSha256": "73e3385c5f43c0759390376516ace20b4ce7616445a3a5800af1d8d8259defbb",
+        "remoteSha256": "73e3385c5f43c0759390376516ace20b4ce7616445a3a5800af1d8d8259defbb",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/media-colloquium-2026-06-10/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/media-colloquium-2026-06-10/",
+        "bytes": 36933,
+        "localSha256": "783432a20286da7bb61840016ab7dec226ae0d2f517da40da0af0fba832e6489",
+        "remoteSha256": "783432a20286da7bb61840016ab7dec226ae0d2f517da40da0af0fba832e6489",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/media-colloquium-2026-06-10/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/media-colloquium-2026-06-10/read/",
+        "bytes": 83359,
+        "localSha256": "c877f5b2a147119b4710fcdc002c41eead6b61193a6eb57e29fbb1f88d2578d2",
+        "remoteSha256": "c877f5b2a147119b4710fcdc002c41eead6b61193a6eb57e29fbb1f88d2578d2",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/p-value-and-hypotheses-2026-11-17/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/p-value-and-hypotheses-2026-11-17/",
+        "bytes": 49900,
+        "localSha256": "8aa8440d587de315f6871d4b0dce6c0020c57087c3e035869073e8cbae9d4084",
+        "remoteSha256": "8aa8440d587de315f6871d4b0dce6c0020c57087c3e035869073e8cbae9d4084",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/p-value-and-hypotheses-2026-11-17/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/p-value-and-hypotheses-2026-11-17/read/",
+        "bytes": 131428,
+        "localSha256": "c24f00c0a414e3ca7da23c9bfb1c24532df78d0107230518b42ad64474726e27",
+        "remoteSha256": "c24f00c0a414e3ca7da23c9bfb1c24532df78d0107230518b42ad64474726e27",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-atlas/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-atlas/",
+        "bytes": 44284,
+        "localSha256": "637eb8907090e3ab7ba16d81b3387c8896f5f7fe4275df837b8547cc6b60c06a",
+        "remoteSha256": "637eb8907090e3ab7ba16d81b3387c8896f5f7fe4275df837b8547cc6b60c06a",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-atlas/explore/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-atlas/explore/",
+        "bytes": 34726,
+        "localSha256": "575bc833a4d601ba3248e5ebbc01ced6e52a2f6a4c88bb808d7f5517bac7d44f",
+        "remoteSha256": "575bc833a4d601ba3248e5ebbc01ced6e52a2f6a4c88bb808d7f5517bac7d44f",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/",
+        "bytes": 29355,
+        "localSha256": "6633444b8f47c56fb23ed917ae33e1dd5ec07f30cada1676d58549fb18b0d6b1",
+        "remoteSha256": "6633444b8f47c56fb23ed917ae33e1dd5ec07f30cada1676d58549fb18b0d6b1",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/",
+        "bytes": 46537,
+        "localSha256": "b3aa3f64d119ada9401519912830b43772db56d6fa52fda98f7c0732bf71b0c4",
+        "remoteSha256": "b3aa3f64d119ada9401519912830b43772db56d6fa52fda98f7c0732bf71b0c4",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/anova-classic/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/anova-classic/",
+        "bytes": 46240,
+        "localSha256": "2591ed5d0a3f3c92df092d0eaf213b7d11fe37b52c5a16c4f9cb6dbca99ecb3f",
+        "remoteSha256": "2591ed5d0a3f3c92df092d0eaf213b7d11fe37b52c5a16c4f9cb6dbca99ecb3f",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/anova-welch/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/anova-welch/",
+        "bytes": 46203,
+        "localSha256": "4b7ffb33dadbf599410ab030e5027e9d2defaf3144b3dbc1832a0ac2809c7729",
+        "remoteSha256": "4b7ffb33dadbf599410ab030e5027e9d2defaf3144b3dbc1832a0ac2809c7729",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/chi3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/chi3/",
+        "bytes": 54267,
+        "localSha256": "a46c0c48ace8cc1c7a976d6069d4e36b5eaa3b1f164d7176cb9b0e0831308f83",
+        "remoteSha256": "a46c0c48ace8cc1c7a976d6069d4e36b5eaa3b1f164d7176cb9b0e0831308f83",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/chi7/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/chi7/",
+        "bytes": 54444,
+        "localSha256": "ce7a5c442d1579445928a0068e5f13cec039c39263173365492a7f5a2dd2c739",
+        "remoteSha256": "ce7a5c442d1579445928a0068e5f13cec039c39263173365492a7f5a2dd2c739",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/helpers/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/helpers/",
+        "bytes": 81739,
+        "localSha256": "5c9e0b8d7fe179e91aa7fd0a4bf7b297ad1ef4516fa06843a0be211a3c3b8317",
+        "remoteSha256": "5c9e0b8d7fe179e91aa7fd0a4bf7b297ad1ef4516fa06843a0be211a3c3b8317",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/med-delta/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/med-delta/",
+        "bytes": 47804,
+        "localSha256": "c649195f2f07c776fdbd16c8f95a8fea161c92a69ef3c1a27bf5aa7746b999ec",
+        "remoteSha256": "c649195f2f07c776fdbd16c8f95a8fea161c92a69ef3c1a27bf5aa7746b999ec",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/med-mc/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/med-mc/",
+        "bytes": 47844,
+        "localSha256": "4414a85efef2269e90e9cd5e2d016376da152d6cf26a4edbef04f1c72a48c5a2",
+        "remoteSha256": "4414a85efef2269e90e9cd5e2d016376da152d6cf26a4edbef04f1c72a48c5a2",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/mod-classic/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/mod-classic/",
+        "bytes": 55441,
+        "localSha256": "e4efba2537a83a153a00f0f9a6b0db5af69c3900a4b4dd7665c475d62eb19d30",
+        "remoteSha256": "e4efba2537a83a153a00f0f9a6b0db5af69c3900a4b4dd7665c475d62eb19d30",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/mod-hc3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/mod-hc3/",
+        "bytes": 55400,
+        "localSha256": "bc49e7543ab33133cae918a40097c82cb683f0695ad019271b08cd453f4f6412",
+        "remoteSha256": "bc49e7543ab33133cae918a40097c82cb683f0695ad019271b08cd453f4f6412",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/paired/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/paired/",
+        "bytes": 48610,
+        "localSha256": "eb9ffeaf248a73669b4a0cb9140ef4b5fdce1c80d4b91c1ecf1f5663d05109c2",
+        "remoteSha256": "eb9ffeaf248a73669b4a0cb9140ef4b5fdce1c80d4b91c1ecf1f5663d05109c2",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/pearson/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/pearson/",
+        "bytes": 53741,
+        "localSha256": "29f7d913327d7b96f502c0dbc58796a2b88abc6cbd0e091a7b8d331901415bf7",
+        "remoteSha256": "29f7d913327d7b96f502c0dbc58796a2b88abc6cbd0e091a7b8d331901415bf7",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/reg-hc3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/reg-hc3/",
+        "bytes": 44672,
+        "localSha256": "ea7e7bab0e6ac45b759d55fa49280923bcc7092d265097a54d3d6268fb370d9d",
+        "remoteSha256": "ea7e7bab0e6ac45b759d55fa49280923bcc7092d265097a54d3d6268fb370d9d",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/reg-ols/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/reg-ols/",
+        "bytes": 44635,
+        "localSha256": "c64f381cf80bbeed15eafc51120f8b9e049d2bd7e195f79c0b74928c7fb32b9d",
+        "remoteSha256": "c64f381cf80bbeed15eafc51120f8b9e049d2bd7e195f79c0b74928c7fb32b9d",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/sem-full/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/sem-full/",
+        "bytes": 76102,
+        "localSha256": "ebd09eb00c56f92766f2b8f5ba468bc21c8d5d6b3091e9b708664d851fe06d88",
+        "remoteSha256": "ebd09eb00c56f92766f2b8f5ba468bc21c8d5d6b3091e9b708664d851fe06d88",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/sem-reduced/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/sem-reduced/",
+        "bytes": 75876,
+        "localSha256": "0ee664238bfeb3265812f2139666704eaa6c09fd9c08fe5747bbe907d5a34745",
+        "remoteSha256": "0ee664238bfeb3265812f2139666704eaa6c09fd9c08fe5747bbe907d5a34745",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/spearman/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/spearman/",
+        "bytes": 53673,
+        "localSha256": "e8745ccc29fc9e052c80a39028ea970fba60457461f01bd903fe64482ff31ab8",
+        "remoteSha256": "e8745ccc29fc9e052c80a39028ea970fba60457461f01bd903fe64482ff31ab8",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/two-classic/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/two-classic/",
+        "bytes": 49824,
+        "localSha256": "ab8b3ea50bb9f45cb93d470aa0dc343e2c944511ce78ba6503ca43f5a8c06c0f",
+        "remoteSha256": "ab8b3ea50bb9f45cb93d470aa0dc343e2c944511ce78ba6503ca43f5a8c06c0f",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/two-hc3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/two-hc3/",
+        "bytes": 49818,
+        "localSha256": "b2575e3c436f0988739c588687f65c7b5e36995833532a6c1eb7de53da80a111",
+        "remoteSha256": "b2575e3c436f0988739c588687f65c7b5e36995833532a6c1eb7de53da80a111",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/pele-social-science/code/welch/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/pele-social-science/code/welch/",
+        "bytes": 48451,
+        "localSha256": "73104bdbb8cf5e92a6f91f85ec3ef0c7a4aeeacb2ef3bf092f660a9aaeb1ec2d",
+        "remoteSha256": "73104bdbb8cf5e92a6f91f85ec3ef0c7a4aeeacb2ef3bf092f660a9aaeb1ec2d",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/still-working-on-my-topic-2026-10-20/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/still-working-on-my-topic-2026-10-20/",
+        "bytes": 48713,
+        "localSha256": "02164fe53473f32ec46a344fb0ff41410870584f48b09c1efbc6e6b7f9c5ab45",
+        "remoteSha256": "02164fe53473f32ec46a344fb0ff41410870584f48b09c1efbc6e6b7f9c5ab45",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/still-working-on-my-topic-2026-10-20/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/still-working-on-my-topic-2026-10-20/read/",
+        "bytes": 113457,
+        "localSha256": "929a0ed1b373560eecc224231c0c292dfa6da7b46cb133ec75dc24db9242cb51",
+        "remoteSha256": "929a0ed1b373560eecc224231c0c292dfa6da7b46cb133ec75dc24db9242cb51",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/survey-scale-intro-2026-10-13/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/survey-scale-intro-2026-10-13/",
+        "bytes": 49999,
+        "localSha256": "f40cb71fc52ca93abdfa411afdcad5a14164eef54896bbc413e0e7e1f494c6b7",
+        "remoteSha256": "f40cb71fc52ca93abdfa411afdcad5a14164eef54896bbc413e0e7e1f494c6b7",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/survey-scale-intro-2026-10-13/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/survey-scale-intro-2026-10-13/read/",
+        "bytes": 122284,
+        "localSha256": "4a267f9efe561cf20b2267cf5f04ac6bcaee2c90771450f513252809c2ba99f4",
+        "remoteSha256": "4a267f9efe561cf20b2267cf5f04ac6bcaee2c90771450f513252809c2ba99f4",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/why-research-hypotheses-2026-11-03/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/why-research-hypotheses-2026-11-03/",
+        "bytes": 40785,
+        "localSha256": "e8430f5e2f22dd1f8322d9ef2df82ae9c522e73c83ae6452c09e919bfe6aa71c",
+        "remoteSha256": "e8430f5e2f22dd1f8322d9ef2df82ae9c522e73c83ae6452c09e919bfe6aa71c",
+        "ok": true
+      },
+      {
+        "route": "/en/talks/why-research-hypotheses-2026-11-03/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/talks/why-research-hypotheses-2026-11-03/read/",
+        "bytes": 87674,
+        "localSha256": "d81dec3612ad953de6d173d78a972418279daf9ee875a7b88b55d0cc4e8fff9a",
+        "remoteSha256": "d81dec3612ad953de6d173d78a972418279daf9ee875a7b88b55d0cc4e8fff9a",
+        "ok": true
+      },
+      {
+        "route": "/en/videos/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/en/videos/",
+        "bytes": 31345,
+        "localSha256": "704378cc18ca4296b7c4eceec2d3f52b938756ccba9c893b534bfcaf4715c660",
+        "remoteSha256": "704378cc18ca4296b7c4eceec2d3f52b938756ccba9c893b534bfcaf4715c660",
+        "ok": true
+      },
+      {
+        "route": "/experiments/pkm-poster-2026/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/experiments/pkm-poster-2026/",
+        "bytes": 152386,
+        "localSha256": "c6516b6422a8623af4ed42c1c11f72ef5f9777f5c59a0e6965724f752ce0723d",
+        "remoteSha256": "c6516b6422a8623af4ed42c1c11f72ef5f9777f5c59a0e6965724f752ce0723d",
+        "ok": true
+      },
+      {
+        "route": "/experiments/pkm-speaker-posters-2026/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/experiments/pkm-speaker-posters-2026/",
+        "bytes": 20200,
+        "localSha256": "417509e8650370eaa4e10928d95b8f864da034deb5e91c83c8dd8b18dc2c1c36",
+        "remoteSha256": "417509e8650370eaa4e10928d95b8f864da034deb5e91c83c8dd8b18dc2c1c36",
+        "ok": true
+      },
+      {
+        "route": "/motion/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/",
+        "bytes": 42245,
+        "localSha256": "defe5307aae2020becbb1914fee22534fac100e98fd40f5874e8927a671bfe28",
+        "remoteSha256": "defe5307aae2020becbb1914fee22534fac100e98fd40f5874e8927a671bfe28",
+        "ok": true
+      },
+      {
+        "route": "/motion/before-the-first-note/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/before-the-first-note/",
+        "bytes": 32284,
+        "localSha256": "feeddfa948bb2cb4671c465060cbcb5054e8acd0ff7f098e4b3458616e02ba10",
+        "remoteSha256": "feeddfa948bb2cb4671c465060cbcb5054e8acd0ff7f098e4b3458616e02ba10",
+        "ok": true
+      },
+      {
+        "route": "/motion/before-the-first-note/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/before-the-first-note/embed/",
+        "bytes": 3046,
+        "localSha256": "0ba32a537401466f509314218336a67f4a94d49d88d7c1e825ada51805b20602",
+        "remoteSha256": "0ba32a537401466f509314218336a67f4a94d49d88d7c1e825ada51805b20602",
+        "ok": true
+      },
+      {
+        "route": "/motion/book/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/book/",
+        "bytes": 30361,
+        "localSha256": "032d746e1e0a04f5537f6be946972dd712cc286a940c70b2f4e762574df2f07e",
+        "remoteSha256": "032d746e1e0a04f5537f6be946972dd712cc286a940c70b2f4e762574df2f07e",
+        "ok": true
+      },
+      {
+        "route": "/motion/book/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/book/embed/",
+        "bytes": 3171,
+        "localSha256": "e2e4d4a5a6326995c3252157f815bca50680edb287d77e1e7a7cce5a9eace9f4",
+        "remoteSha256": "e2e4d4a5a6326995c3252157f815bca50680edb287d77e1e7a7cce5a9eace9f4",
+        "ok": true
+      },
+      {
+        "route": "/motion/city/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/city/",
+        "bytes": 30847,
+        "localSha256": "22888b5311572fa9d96d63f9c49dd9cc0b051832b9d4a7582519637be7fa814c",
+        "remoteSha256": "22888b5311572fa9d96d63f9c49dd9cc0b051832b9d4a7582519637be7fa814c",
+        "ok": true
+      },
+      {
+        "route": "/motion/city/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/city/embed/",
+        "bytes": 3314,
+        "localSha256": "4b316794a621cecbd67482f8e84b285d14937c49f5b76fc54578455c00825d77",
+        "remoteSha256": "4b316794a621cecbd67482f8e84b285d14937c49f5b76fc54578455c00825d77",
+        "ok": true
+      },
+      {
+        "route": "/motion/espresso/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/espresso/",
+        "bytes": 32246,
+        "localSha256": "ab3fec5d9f38acfed46399da9312d2227b652ea65cecedf076312db21c839083",
+        "remoteSha256": "ab3fec5d9f38acfed46399da9312d2227b652ea65cecedf076312db21c839083",
+        "ok": true
+      },
+      {
+        "route": "/motion/espresso/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/espresso/embed/",
+        "bytes": 3165,
+        "localSha256": "68a20bfe96b99ea94b33d4c8380a4c8c2b865a8465ced9344287ceb1e1552c3c",
+        "remoteSha256": "68a20bfe96b99ea94b33d4c8380a4c8c2b865a8465ced9344287ceb1e1552c3c",
+        "ok": true
+      },
+      {
+        "route": "/motion/flight/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/flight/",
+        "bytes": 30046,
+        "localSha256": "464c57c20bd72ea95278980cc5d9da73abfa1a9cfe48a4083a51a0340a92dadb",
+        "remoteSha256": "464c57c20bd72ea95278980cc5d9da73abfa1a9cfe48a4083a51a0340a92dadb",
+        "ok": true
+      },
+      {
+        "route": "/motion/flight/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/flight/embed/",
+        "bytes": 3051,
+        "localSha256": "7b6adf6f4ebeb6922bc0554a46e3fa05b6b93da7bea4b0f00fdeef81f7615de0",
+        "remoteSha256": "7b6adf6f4ebeb6922bc0554a46e3fa05b6b93da7bea4b0f00fdeef81f7615de0",
+        "ok": true
+      },
+      {
+        "route": "/motion/grandeur/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/grandeur/",
+        "bytes": 30356,
+        "localSha256": "9185134e11efcca2981c018e440daa54869c4d5572810d0057260b59d96b2963",
+        "remoteSha256": "9185134e11efcca2981c018e440daa54869c4d5572810d0057260b59d96b2963",
+        "ok": true
+      },
+      {
+        "route": "/motion/grandeur/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/grandeur/embed/",
+        "bytes": 3093,
+        "localSha256": "c6c97e41afa88e637c8285e6b86f892cec5bd7d39c90ac8c8a1d0780ac96c445",
+        "remoteSha256": "c6c97e41afa88e637c8285e6b86f892cec5bd7d39c90ac8c8a1d0780ac96c445",
+        "ok": true
+      },
+      {
+        "route": "/motion/light-memory/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/light-memory/",
+        "bytes": 30203,
+        "localSha256": "472cf2f3a80042c6b3d786d3f58c3347bea1201880a707480e8ef9667e49995a",
+        "remoteSha256": "472cf2f3a80042c6b3d786d3f58c3347bea1201880a707480e8ef9667e49995a",
+        "ok": true
+      },
+      {
+        "route": "/motion/light-memory/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/light-memory/embed/",
+        "bytes": 2960,
+        "localSha256": "55203dce2a0d4d55347fb89444f6a0a5d29c81e4180013d09a2399a1d103f99d",
+        "remoteSha256": "55203dce2a0d4d55347fb89444f6a0a5d29c81e4180013d09a2399a1d103f99d",
+        "ok": true
+      },
+      {
+        "route": "/motion/meal/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/meal/",
+        "bytes": 30622,
+        "localSha256": "5ca73b52c44811250db5e86588ce92df0c07aea6e9ba48ac4f983412d6f92bb7",
+        "remoteSha256": "5ca73b52c44811250db5e86588ce92df0c07aea6e9ba48ac4f983412d6f92bb7",
+        "ok": true
+      },
+      {
+        "route": "/motion/meal/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/meal/embed/",
+        "bytes": 3192,
+        "localSha256": "39fc16d59c04631ce192bc11b8a64dbc30fe18a928e52c41c46c0bac13566c12",
+        "remoteSha256": "39fc16d59c04631ce192bc11b8a64dbc30fe18a928e52c41c46c0bac13566c12",
+        "ok": true
+      },
+      {
+        "route": "/motion/norman-door/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/norman-door/",
+        "bytes": 32115,
+        "localSha256": "cbd0f8942489ad2db65aec79d98e42e7ac543dd19bc8a03255523318d41108d0",
+        "remoteSha256": "cbd0f8942489ad2db65aec79d98e42e7ac543dd19bc8a03255523318d41108d0",
+        "ok": true
+      },
+      {
+        "route": "/motion/norman-door/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/norman-door/embed/",
+        "bytes": 3202,
+        "localSha256": "5ffb763dea1ffc6a318e1f86c442f7886af2b127092dd552e49fec2138a32d9e",
+        "remoteSha256": "5ffb763dea1ffc6a318e1f86c442f7886af2b127092dd552e49fec2138a32d9e",
+        "ok": true
+      },
+      {
+        "route": "/motion/pedal/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/pedal/",
+        "bytes": 30643,
+        "localSha256": "377004860c64a1ae37d007b44311af4596f0947071f7e649d17548068277cc18",
+        "remoteSha256": "377004860c64a1ae37d007b44311af4596f0947071f7e649d17548068277cc18",
+        "ok": true
+      },
+      {
+        "route": "/motion/pedal/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/pedal/embed/",
+        "bytes": 3246,
+        "localSha256": "1dfae78c4f7e63933ac0237fc831a7cc901d49ee9952fd1fc8fc37b104ab78f7",
+        "remoteSha256": "1dfae78c4f7e63933ac0237fc831a7cc901d49ee9952fd1fc8fc37b104ab78f7",
+        "ok": true
+      },
+      {
+        "route": "/motion/racing/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/racing/",
+        "bytes": 30758,
+        "localSha256": "99f03e4fa33ba50a3e23b3d365a565e59fcbfd40ea3e61c38fcc08ddb488a87c",
+        "remoteSha256": "99f03e4fa33ba50a3e23b3d365a565e59fcbfd40ea3e61c38fcc08ddb488a87c",
+        "ok": true
+      },
+      {
+        "route": "/motion/racing/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/racing/embed/",
+        "bytes": 3226,
+        "localSha256": "492c1e4e865f4df348532a9c13441141485f1b08df3051628796f40b5cee4c4a",
+        "remoteSha256": "492c1e4e865f4df348532a9c13441141485f1b08df3051628796f40b5cee4c4a",
+        "ok": true
+      },
+      {
+        "route": "/motion/tailoring-director/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/tailoring-director/",
+        "bytes": 30378,
+        "localSha256": "dfeadd449c3e45c2f31545223838a0f9ce2fe2df71e77bad19634f1ca96f2518",
+        "remoteSha256": "dfeadd449c3e45c2f31545223838a0f9ce2fe2df71e77bad19634f1ca96f2518",
+        "ok": true
+      },
+      {
+        "route": "/motion/tailoring-director/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/tailoring-director/embed/",
+        "bytes": 3020,
+        "localSha256": "c878f055b90a0ae47bc656416c61fda023d3fd24dbfa7c61879ac68937bb27fc",
+        "remoteSha256": "c878f055b90a0ae47bc656416c61fda023d3fd24dbfa7c61879ac68937bb27fc",
+        "ok": true
+      },
+      {
+        "route": "/motion/water/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/water/",
+        "bytes": 30196,
+        "localSha256": "23a2c567c4d5c0720cd0561c9bb744b73593c2a898088c504bce0dcbd0e2644f",
+        "remoteSha256": "23a2c567c4d5c0720cd0561c9bb744b73593c2a898088c504bce0dcbd0e2644f",
+        "ok": true
+      },
+      {
+        "route": "/motion/water/embed/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/motion/water/embed/",
+        "bytes": 3029,
+        "localSha256": "a9e8ef5c8db683da6b890bdb1ca7fa0ee34fc7deb75b928c9a0b6730d993ef5d",
+        "remoteSha256": "a9e8ef5c8db683da6b890bdb1ca7fa0ee34fc7deb75b928c9a0b6730d993ef5d",
+        "ok": true
+      },
+      {
+        "route": "/pele/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/",
+        "bytes": 1227,
+        "localSha256": "82d97cef0a675f40aeef0a8848bc99a592649034a725184d546d5d157dc3d8cb",
+        "remoteSha256": "82d97cef0a675f40aeef0a8848bc99a592649034a725184d546d5d157dc3d8cb",
+        "ok": true
+      },
+      {
+        "route": "/pele/about/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/about/",
+        "bytes": 1467,
+        "localSha256": "3f8e5c5b475d3938915db3ced856b3b1aba46d420c710072bb19301314c8abeb",
+        "remoteSha256": "3f8e5c5b475d3938915db3ced856b3b1aba46d420c710072bb19301314c8abeb",
+        "ok": true
+      },
+      {
+        "route": "/pele/coverage/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/coverage/",
+        "bytes": 1229,
+        "localSha256": "00401cd8b1d3cb0d70d8301806945d36e35879c83e9c381406255bed0149299f",
+        "remoteSha256": "00401cd8b1d3cb0d70d8301806945d36e35879c83e9c381406255bed0149299f",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/agentflow/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/agentflow/",
+        "bytes": 1251,
+        "localSha256": "c4bb8ae75571a754861e3a10b2b5bff1eb834c0e4b63ea14753e35150e002cbc",
+        "remoteSha256": "c4bb8ae75571a754861e3a10b2b5bff1eb834c0e4b63ea14753e35150e002cbc",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/architecture/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/architecture/",
+        "bytes": 1254,
+        "localSha256": "75319ea6e0e49d771941914b41443a62607fd1b3697edaedc5a15d11d7faba8b",
+        "remoteSha256": "75319ea6e0e49d771941914b41443a62607fd1b3697edaedc5a15d11d7faba8b",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/block/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/block/",
+        "bytes": 1237,
+        "localSha256": "1cc25b53e8399b9765d4642001d7e62fb82e716e2b2f08cb01ff8944d6842ca2",
+        "remoteSha256": "1cc25b53e8399b9765d4642001d7e62fb82e716e2b2f08cb01ff8944d6842ca2",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/c4/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/c4/",
+        "bytes": 1234,
+        "localSha256": "f63d7411726d9db526c6801eecad55eff5b919dfcde0e4a84b1712f915aee4d6",
+        "remoteSha256": "f63d7411726d9db526c6801eecad55eff5b919dfcde0e4a84b1712f915aee4d6",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/class/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/class/",
+        "bytes": 1237,
+        "localSha256": "dd13eb7a1dfa79f59134e95194f63149203a70685a2f06338060cb1350db5dad",
+        "remoteSha256": "dd13eb7a1dfa79f59134e95194f63149203a70685a2f06338060cb1350db5dad",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/cynefin/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/cynefin/",
+        "bytes": 1241,
+        "localSha256": "7b1ef71cd72f44b88318c6126fa167c0bbd349ec97a8c9643473ad3988a13e29",
+        "remoteSha256": "7b1ef71cd72f44b88318c6126fa167c0bbd349ec97a8c9643473ad3988a13e29",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/er/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/er/",
+        "bytes": 1234,
+        "localSha256": "c9822730904b59e38a322916927193ecc58761532fbbf57a51613f6fa8ee025e",
+        "remoteSha256": "c9822730904b59e38a322916927193ecc58761532fbbf57a51613f6fa8ee025e",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/eventmodeling/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/eventmodeling/",
+        "bytes": 1256,
+        "localSha256": "05c8a097b1530dd39d4d8b52bd1010ac7af709dbd4f8a6ca2413ab51cf5990bc",
+        "remoteSha256": "05c8a097b1530dd39d4d8b52bd1010ac7af709dbd4f8a6ca2413ab51cf5990bc",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/flowchart/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/flowchart/",
+        "bytes": 1248,
+        "localSha256": "221c408fd8362f9b006e72768dbfee609297f40ad4a5306f7080037d0de683e1",
+        "remoteSha256": "221c408fd8362f9b006e72768dbfee609297f40ad4a5306f7080037d0de683e1",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/gantt/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/gantt/",
+        "bytes": 1237,
+        "localSha256": "9dd261ab997c2ab1418d5cd49946986a3627a334ca63c6a93c8dcd96e395b044",
+        "remoteSha256": "9dd261ab997c2ab1418d5cd49946986a3627a334ca63c6a93c8dcd96e395b044",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/gitGraph/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/gitGraph/",
+        "bytes": 1243,
+        "localSha256": "f8dcadc14bdca2e570b2eca38f5b1852f07577dbfcfddf82d6ba44e42ff34e45",
+        "remoteSha256": "f8dcadc14bdca2e570b2eca38f5b1852f07577dbfcfddf82d6ba44e42ff34e45",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/interval/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/interval/",
+        "bytes": 1253,
+        "localSha256": "85511b4775cfc3fc914ac061b38c6902205eebfdede880ec69597315ee340d49",
+        "remoteSha256": "85511b4775cfc3fc914ac061b38c6902205eebfdede880ec69597315ee340d49",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/ishikawa/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/ishikawa/",
+        "bytes": 1243,
+        "localSha256": "ab34e9876cd854cab177447bf26fb7bc8068bcd2308b370c9b63e069008106e5",
+        "remoteSha256": "ab34e9876cd854cab177447bf26fb7bc8068bcd2308b370c9b63e069008106e5",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/journey/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/journey/",
+        "bytes": 1241,
+        "localSha256": "34e78c99b33ea59f52bdc7ed41801ffb90e66bbee2045a977ac41fce994c13b2",
+        "remoteSha256": "34e78c99b33ea59f52bdc7ed41801ffb90e66bbee2045a977ac41fce994c13b2",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/kanban/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/kanban/",
+        "bytes": 1242,
+        "localSha256": "e3edc896dd87e51cb90965d1c88c2a038d0ed9c13921df1e9dffbfb71ec8729f",
+        "remoteSha256": "e3edc896dd87e51cb90965d1c88c2a038d0ed9c13921df1e9dffbfb71ec8729f",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/likert/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/likert/",
+        "bytes": 1239,
+        "localSha256": "b7d6e4bc746bcfa17c81e8ac1aa5f335bfedd9fe3ddb3201d19d52886656d54c",
+        "remoteSha256": "b7d6e4bc746bcfa17c81e8ac1aa5f335bfedd9fe3ddb3201d19d52886656d54c",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/matrix/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/matrix/",
+        "bytes": 1239,
+        "localSha256": "32ae298c5451724997baa2d04513c2745d0a7e2ed880baa17b2ba98d7abbe3a9",
+        "remoteSha256": "32ae298c5451724997baa2d04513c2745d0a7e2ed880baa17b2ba98d7abbe3a9",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/mindmap/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/mindmap/",
+        "bytes": 1241,
+        "localSha256": "e10defd99d8becc48187eaeaa17593ff145ddbf1b61f15edb87a13538de106ca",
+        "remoteSha256": "e10defd99d8becc48187eaeaa17593ff145ddbf1b61f15edb87a13538de106ca",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/packet/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/packet/",
+        "bytes": 1239,
+        "localSha256": "af34644af596bd8839e1ac44328c05434be5a03f859a6233dc85ecb7075468f0",
+        "remoteSha256": "af34644af596bd8839e1ac44328c05434be5a03f859a6233dc85ecb7075468f0",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/paired/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/paired/",
+        "bytes": 1239,
+        "localSha256": "9ecc883ff499195b9c32e4eeb6477638f3cc855ea13be4f29122d4bb4802f337",
+        "remoteSha256": "9ecc883ff499195b9c32e4eeb6477638f3cc855ea13be4f29122d4bb4802f337",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/pie/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/pie/",
+        "bytes": 1236,
+        "localSha256": "221c68b7f6ace54da65cef0bafcb24fa7bfab42e08394e07e8f7794657858722",
+        "remoteSha256": "221c68b7f6ace54da65cef0bafcb24fa7bfab42e08394e07e8f7794657858722",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/quadrantChart/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/quadrantChart/",
+        "bytes": 1257,
+        "localSha256": "15fd3d756fea77a625ac79e90d4b80a9b01c53112c8842dbf36a53dad0614aae",
+        "remoteSha256": "15fd3d756fea77a625ac79e90d4b80a9b01c53112c8842dbf36a53dad0614aae",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/radar/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/radar/",
+        "bytes": 1240,
+        "localSha256": "1981cef326b82ccd2c73d35855482f3314f5996f5cdad1e7a2850550b7632ae1",
+        "remoteSha256": "1981cef326b82ccd2c73d35855482f3314f5996f5cdad1e7a2850550b7632ae1",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/railroad/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/railroad/",
+        "bytes": 1243,
+        "localSha256": "08adc1f1228bf7d484251db70c911d878b4144627e876c5e9eec78ff25d781e3",
+        "remoteSha256": "08adc1f1228bf7d484251db70c911d878b4144627e876c5e9eec78ff25d781e3",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/requirement/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/requirement/",
+        "bytes": 1252,
+        "localSha256": "777d6c36fdc5da9a7287f7d4c1c25de4c378f52e89784f9b7101787ab172abad",
+        "remoteSha256": "777d6c36fdc5da9a7287f7d4c1c25de4c378f52e89784f9b7101787ab172abad",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/sankey/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/sankey/",
+        "bytes": 1239,
+        "localSha256": "176ab9160c300e02bf47582532ce0111d97306cf3ad57421a9a1ddc49d34c46e",
+        "remoteSha256": "176ab9160c300e02bf47582532ce0111d97306cf3ad57421a9a1ddc49d34c46e",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/scatter/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/scatter/",
+        "bytes": 1237,
+        "localSha256": "53f27bbff1361cafb947d0c80bf3e7366646d488d2cdcbd4b54e73a1f2d3c2bf",
+        "remoteSha256": "53f27bbff1361cafb947d0c80bf3e7366646d488d2cdcbd4b54e73a1f2d3c2bf",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/sequence/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/sequence/",
+        "bytes": 1246,
+        "localSha256": "8580f5e1c3e852edebcf788b08acf1ee44fc6c49fdba24bf502ad2315c3342d7",
+        "remoteSha256": "8580f5e1c3e852edebcf788b08acf1ee44fc6c49fdba24bf502ad2315c3342d7",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/spatial/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/spatial/",
+        "bytes": 1241,
+        "localSha256": "12cf0870f262d598e0f56f9fd5eabce78a020f2df24c2c07cd3c5f713920dd30",
+        "remoteSha256": "12cf0870f262d598e0f56f9fd5eabce78a020f2df24c2c07cd3c5f713920dd30",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/state/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/state/",
+        "bytes": 1237,
+        "localSha256": "f3684237c0a0c62dc5b59e93aa3692fec32ee4e2cfb69c1634a8f63a67c1588b",
+        "remoteSha256": "f3684237c0a0c62dc5b59e93aa3692fec32ee4e2cfb69c1634a8f63a67c1588b",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/swimlane/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/swimlane/",
+        "bytes": 1246,
+        "localSha256": "bb64525c2a93ef12c7b4780fcb6f856ed98d0aa01c18fd75b68ea995a9e69a77",
+        "remoteSha256": "bb64525c2a93ef12c7b4780fcb6f856ed98d0aa01c18fd75b68ea995a9e69a77",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/timeline/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/timeline/",
+        "bytes": 1243,
+        "localSha256": "1761a7567f686a854e13f85819982272416c882b64db24799dd2ece7fef2611c",
+        "remoteSha256": "1761a7567f686a854e13f85819982272416c882b64db24799dd2ece7fef2611c",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/treemap/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/treemap/",
+        "bytes": 1244,
+        "localSha256": "630e875ec75ea09a951ba4d722e0709e09c39ec48a2aaaf1746d63eb76590753",
+        "remoteSha256": "630e875ec75ea09a951ba4d722e0709e09c39ec48a2aaaf1746d63eb76590753",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/treeView/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/treeView/",
+        "bytes": 1243,
+        "localSha256": "4067603a179d2995f8c03064c97f28d6c2d34b1e9486a7a2c3a43477d2aad35e",
+        "remoteSha256": "4067603a179d2995f8c03064c97f28d6c2d34b1e9486a7a2c3a43477d2aad35e",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/usecase/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/usecase/",
+        "bytes": 1244,
+        "localSha256": "cc676eb488693fc49f44b0372a2f9f4bb6077ff3a6cfdc87f869493ce7b9b742",
+        "remoteSha256": "cc676eb488693fc49f44b0372a2f9f4bb6077ff3a6cfdc87f869493ce7b9b742",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/venn/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/venn/",
+        "bytes": 1238,
+        "localSha256": "9b0039435310a9723f7f5c7a8392eea72a67f3c76408e367ec56354b59819243",
+        "remoteSha256": "9b0039435310a9723f7f5c7a8392eea72a67f3c76408e367ec56354b59819243",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/wardley/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/wardley/",
+        "bytes": 1247,
+        "localSha256": "46b465bbcd4e7123664db3b3f29c6312c6825d6e4c0c107552528446d358c894",
+        "remoteSha256": "46b465bbcd4e7123664db3b3f29c6312c6825d6e4c0c107552528446d358c894",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/waterfall/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/waterfall/",
+        "bytes": 1248,
+        "localSha256": "3275776e99c5734d0012620e478bb42b24063b361decf26efaab34d3b8c0f19f",
+        "remoteSha256": "3275776e99c5734d0012620e478bb42b24063b361decf26efaab34d3b8c0f19f",
+        "ok": true
+      },
+      {
+        "route": "/pele/diagrams/xychart/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/diagrams/xychart/",
+        "bytes": 1241,
+        "localSha256": "0fefca3c0f63dd25fad0219dc30a2e03ea9fbf2eeffd768f9beb0ca7a4479abe",
+        "remoteSha256": "0fefca3c0f63dd25fad0219dc30a2e03ea9fbf2eeffd768f9beb0ca7a4479abe",
+        "ok": true
+      },
+      {
+        "route": "/pele/documents/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/documents/",
+        "bytes": 1479,
+        "localSha256": "6943cae4c376c06d67023189c49c1844176b8867fc409d709e4c6abf00946f4f",
+        "remoteSha256": "6943cae4c376c06d67023189c49c1844176b8867fc409d709e4c6abf00946f4f",
+        "ok": true
+      },
+      {
+        "route": "/pele/qa/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/qa/",
+        "bytes": 5225,
+        "localSha256": "f092eb59594ba6da8787907b9b1042a42406b8291a7f361134588f046fb7e892",
+        "remoteSha256": "f092eb59594ba6da8787907b9b1042a42406b8291a7f361134588f046fb7e892",
+        "ok": true
+      },
+      {
+        "route": "/pele/visual/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/visual/",
+        "bytes": 2299,
+        "localSha256": "90d941873f55578407666d39d7a31dbf81238ab17c520b122c8e4a18cdcf6957",
+        "remoteSha256": "90d941873f55578407666d39d7a31dbf81238ab17c520b122c8e4a18cdcf6957",
+        "ok": true
+      },
+      {
+        "route": "/pele/workbench/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/pele/workbench/",
+        "bytes": 1479,
+        "localSha256": "f44f0b60923e92b6f81bad180ec34e67883222d44e4792816dad60757a28104e",
+        "remoteSha256": "f44f0b60923e92b6f81bad180ec34e67883222d44e4792816dad60757a28104e",
+        "ok": true
+      },
+      {
+        "route": "/posters/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/posters/",
+        "bytes": 27263,
+        "localSha256": "97a2e2977b6c71455bc489dd4e815f5bc2ffb487ed98a1f0e2281f7c86f6cc9c",
+        "remoteSha256": "97a2e2977b6c71455bc489dd4e815f5bc2ffb487ed98a1f0e2281f7c86f6cc9c",
+        "ok": true
+      },
+      {
+        "route": "/search-index.json",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/search-index.json",
+        "bytes": 1309504,
+        "localSha256": "54e9b300bcaca3209301a5e71de3f60bce931751304cbd818601f0ef756a17aa",
+        "remoteSha256": "54e9b300bcaca3209301a5e71de3f60bce931751304cbd818601f0ef756a17aa",
+        "ok": true
+      },
+      {
+        "route": "/talks/achmage-sametone/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/achmage-sametone/",
+        "bytes": 30062,
+        "localSha256": "1a020fd20cc80a32391e4db16da324d1e0f97ae9ed2a94b8017fb44b26cfe2b4",
+        "remoteSha256": "1a020fd20cc80a32391e4db16da324d1e0f97ae9ed2a94b8017fb44b26cfe2b4",
+        "ok": true
+      },
+      {
+        "route": "/talks/ai-reading-pilot/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/ai-reading-pilot/",
+        "bytes": 32461,
+        "localSha256": "718568ce055721e417278ca5e4822ecb22d68afb8072abd932d41ab3678042e5",
+        "remoteSha256": "718568ce055721e417278ca5e4822ecb22d68afb8072abd932d41ab3678042e5",
+        "ok": true
+      },
+      {
+        "route": "/talks/ai-reading-pilot/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/ai-reading-pilot/read/",
+        "bytes": 57792,
+        "localSha256": "c45a164ab61cbde94263ca69cafc977b0059c37ef816562f2097f46aea8ca591",
+        "remoteSha256": "c45a164ab61cbde94263ca69cafc977b0059c37ef816562f2097f46aea8ca591",
+        "ok": true
+      },
+      {
+        "route": "/talks/correlation-vs-causation-2026-12-01/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/correlation-vs-causation-2026-12-01/",
+        "bytes": 68961,
+        "localSha256": "d021a8db60a82d0f92079a59b85dce1b2b428068e87e2edcede45003d977243e",
+        "remoteSha256": "d021a8db60a82d0f92079a59b85dce1b2b428068e87e2edcede45003d977243e",
+        "ok": true
+      },
+      {
+        "route": "/talks/correlation-vs-causation-2026-12-01/read.md",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/correlation-vs-causation-2026-12-01/read.md",
+        "bytes": 145323,
+        "localSha256": "de24422df8132ea284cc10f508fc3e2aee524c3032798b7c723698f970b23b19",
+        "remoteSha256": "de24422df8132ea284cc10f508fc3e2aee524c3032798b7c723698f970b23b19",
+        "ok": true
+      },
+      {
+        "route": "/talks/correlation-vs-causation-2026-12-01/read.txt",
+        "reviewRoute": false,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/correlation-vs-causation-2026-12-01/read.txt",
+        "bytes": 118061,
+        "localSha256": "14cbe6af44dd83571ccfdacf6ad0d3643d220454b76daa5069407c1c587a42e5",
+        "remoteSha256": "14cbe6af44dd83571ccfdacf6ad0d3643d220454b76daa5069407c1c587a42e5",
+        "ok": true
+      },
+      {
+        "route": "/talks/correlation-vs-causation-2026-12-01/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/correlation-vs-causation-2026-12-01/read/",
+        "bytes": 223034,
+        "localSha256": "5f69950d9fd4f792c480f54ee621538b7228021393c415fec892a724830eb5b9",
+        "remoteSha256": "5f69950d9fd4f792c480f54ee621538b7228021393c415fec892a724830eb5b9",
+        "ok": true
+      },
+      {
+        "route": "/talks/educational-harness-workshop-2026-07-06/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/educational-harness-workshop-2026-07-06/",
+        "bytes": 33808,
+        "localSha256": "93ddb0dd13886b2f4b32e4ee6dba72ef0d2100b67f6a47662b64ce5b8181a5a2",
+        "remoteSha256": "93ddb0dd13886b2f4b32e4ee6dba72ef0d2100b67f6a47662b64ce5b8181a5a2",
+        "ok": true
+      },
+      {
+        "route": "/talks/educational-harness-workshop-2026-07-06/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/educational-harness-workshop-2026-07-06/read/",
+        "bytes": 88060,
+        "localSha256": "814850ffa4d3ecb829f205c7ed7a23c7cf3127dbf46e0395984eaccc9e398154",
+        "remoteSha256": "814850ffa4d3ecb829f205c7ed7a23c7cf3127dbf46e0395984eaccc9e398154",
+        "ok": true
+      },
+      {
+        "route": "/talks/from-sample-to-population-2026-11-10/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/from-sample-to-population-2026-11-10/",
+        "bytes": 49241,
+        "localSha256": "f51be4095e404f2c86cf69053b630e862db63271fcb6a2b02ce0305b6cb69995",
+        "remoteSha256": "f51be4095e404f2c86cf69053b630e862db63271fcb6a2b02ce0305b6cb69995",
+        "ok": true
+      },
+      {
+        "route": "/talks/from-sample-to-population-2026-11-10/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/from-sample-to-population-2026-11-10/read/",
+        "bytes": 128183,
+        "localSha256": "cb700f920fa0bcd321e4e641113c0ff562f8d6a94894a8dac74c5a834d2ab2bd",
+        "remoteSha256": "cb700f920fa0bcd321e4e641113c0ff562f8d6a94894a8dac74c5a834d2ab2bd",
+        "ok": true
+      },
+      {
+        "route": "/talks/human-reading-writing-2026/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/human-reading-writing-2026/",
+        "bytes": 31752,
+        "localSha256": "6707a5beb9040bf17ab0e7bb8f60d5da3eabb36eee259858264f669d66e51aa1",
+        "remoteSha256": "6707a5beb9040bf17ab0e7bb8f60d5da3eabb36eee259858264f669d66e51aa1",
+        "ok": true
+      },
+      {
+        "route": "/talks/human-reading-writing-2026/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/human-reading-writing-2026/read/",
+        "bytes": 53366,
+        "localSha256": "f4c7abfad3668d63e386c2ad01ea8524ee9b1dfc39c69868db3aa553ce8369c9",
+        "remoteSha256": "f4c7abfad3668d63e386c2ad01ea8524ee9b1dfc39c69868db3aa553ce8369c9",
+        "ok": true
+      },
+      {
+        "route": "/talks/media-colloquium-2026-06-10/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/media-colloquium-2026-06-10/",
+        "bytes": 36402,
+        "localSha256": "7f3805e663620d54818e24a4f270d90ba9b092f5d9c73010ed100cd180e57cec",
+        "remoteSha256": "7f3805e663620d54818e24a4f270d90ba9b092f5d9c73010ed100cd180e57cec",
+        "ok": true
+      },
+      {
+        "route": "/talks/media-colloquium-2026-06-10/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/media-colloquium-2026-06-10/read/",
+        "bytes": 82458,
+        "localSha256": "e758422f5334d5a678f781a57993d7c494d81751f0318c8d5941f28074362c24",
+        "remoteSha256": "e758422f5334d5a678f781a57993d7c494d81751f0318c8d5941f28074362c24",
+        "ok": true
+      },
+      {
+        "route": "/talks/p-value-and-hypotheses-2026-11-17/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/p-value-and-hypotheses-2026-11-17/",
+        "bytes": 47678,
+        "localSha256": "9490698ee537b3f8ec66eda4d67bdd2735dfeb1d87553369cbacff26ea50e788",
+        "remoteSha256": "9490698ee537b3f8ec66eda4d67bdd2735dfeb1d87553369cbacff26ea50e788",
+        "ok": true
+      },
+      {
+        "route": "/talks/p-value-and-hypotheses-2026-11-17/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/p-value-and-hypotheses-2026-11-17/read/",
+        "bytes": 124685,
+        "localSha256": "1fbb706c782bc1e7a99cfca33c6084abc9a5ef77c1d1781a85c9431d34527ff9",
+        "remoteSha256": "1fbb706c782bc1e7a99cfca33c6084abc9a5ef77c1d1781a85c9431d34527ff9",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-atlas/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-atlas/",
+        "bytes": 44217,
+        "localSha256": "d5f5d92ed87b65d35bad7c2757b4b8df932ece83e7018eed4accad6909d09549",
+        "remoteSha256": "d5f5d92ed87b65d35bad7c2757b4b8df932ece83e7018eed4accad6909d09549",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-atlas/explore/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-atlas/explore/",
+        "bytes": 34595,
+        "localSha256": "f0b494820414fec4fbf4412dcfef1a71d8d2c70a788792a6c3751ccd62e08542",
+        "remoteSha256": "f0b494820414fec4fbf4412dcfef1a71d8d2c70a788792a6c3751ccd62e08542",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/",
+        "bytes": 29232,
+        "localSha256": "ac2f88f4b4c5baa55cb63da9db8ea4a52386c95cd4bf6c08cc0053403de66704",
+        "remoteSha256": "ac2f88f4b4c5baa55cb63da9db8ea4a52386c95cd4bf6c08cc0053403de66704",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/",
+        "bytes": 46740,
+        "localSha256": "be53778c4efe1d1107562d071e19039255bb28c153e82a2febd8b3901000ca2f",
+        "remoteSha256": "be53778c4efe1d1107562d071e19039255bb28c153e82a2febd8b3901000ca2f",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/anova-classic/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/anova-classic/",
+        "bytes": 46327,
+        "localSha256": "32f024cc0f92bee7b2cba3c7306086c7f696b979fc65a5714de64137452ebfab",
+        "remoteSha256": "32f024cc0f92bee7b2cba3c7306086c7f696b979fc65a5714de64137452ebfab",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/anova-welch/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/anova-welch/",
+        "bytes": 46304,
+        "localSha256": "a4eb2ddea5edbafaf90252d3e472ef5964293ebaef7f4d94ac184050f895312c",
+        "remoteSha256": "a4eb2ddea5edbafaf90252d3e472ef5964293ebaef7f4d94ac184050f895312c",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/chi3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/chi3/",
+        "bytes": 54330,
+        "localSha256": "73f3f4faf955ca4451e640aa4c8f7f01ac6ee81ee48ba3a5d4fc64e6155056a5",
+        "remoteSha256": "73f3f4faf955ca4451e640aa4c8f7f01ac6ee81ee48ba3a5d4fc64e6155056a5",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/chi7/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/chi7/",
+        "bytes": 54564,
+        "localSha256": "21df68d1845ff76d270350a01aedd973e4db9434a737b8a47c97a24d27b4705c",
+        "remoteSha256": "21df68d1845ff76d270350a01aedd973e4db9434a737b8a47c97a24d27b4705c",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/helpers/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/helpers/",
+        "bytes": 81765,
+        "localSha256": "677d557cba99c0d33b88a70242a5e86d90de31fd7d0c9c4c7b849fd721dd9cfd",
+        "remoteSha256": "677d557cba99c0d33b88a70242a5e86d90de31fd7d0c9c4c7b849fd721dd9cfd",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/med-delta/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/med-delta/",
+        "bytes": 47907,
+        "localSha256": "97b0b8dc600a77ec2cd39dacae22ea6e1828773ac9197e74c821521f67c00d4e",
+        "remoteSha256": "97b0b8dc600a77ec2cd39dacae22ea6e1828773ac9197e74c821521f67c00d4e",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/med-mc/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/med-mc/",
+        "bytes": 47906,
+        "localSha256": "b1f1c0074743763a2576b1bfb3dc5e998bf1fcb74dc1aa32f16a9b5e0d617c0f",
+        "remoteSha256": "b1f1c0074743763a2576b1bfb3dc5e998bf1fcb74dc1aa32f16a9b5e0d617c0f",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/mod-classic/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/mod-classic/",
+        "bytes": 55538,
+        "localSha256": "32ffdb309b7af28a0d3c53bab8d7e6676971e0ac3972d5db678b1e5bced13b5d",
+        "remoteSha256": "32ffdb309b7af28a0d3c53bab8d7e6676971e0ac3972d5db678b1e5bced13b5d",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/mod-hc3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/mod-hc3/",
+        "bytes": 55476,
+        "localSha256": "d835b8eee11db1ea0c45045b2f03f6c63a8d67a10f1ebc3f99762f24ab4b1165",
+        "remoteSha256": "d835b8eee11db1ea0c45045b2f03f6c63a8d67a10f1ebc3f99762f24ab4b1165",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/paired/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/paired/",
+        "bytes": 48694,
+        "localSha256": "9920007f31123826ca62b16f2dce56f4568cd93cc8f9e9a546a83267aef6659e",
+        "remoteSha256": "9920007f31123826ca62b16f2dce56f4568cd93cc8f9e9a546a83267aef6659e",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/pearson/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/pearson/",
+        "bytes": 53865,
+        "localSha256": "66d50a09ee3316ae5271d80c059ee93cf3944b663c62ba2631e2992dcc735112",
+        "remoteSha256": "66d50a09ee3316ae5271d80c059ee93cf3944b663c62ba2631e2992dcc735112",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/reg-hc3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/reg-hc3/",
+        "bytes": 44786,
+        "localSha256": "876b3fb7a3e17496ba3c7b25297ea1bd41c230cabe5d951bbff3c52782b2a62b",
+        "remoteSha256": "876b3fb7a3e17496ba3c7b25297ea1bd41c230cabe5d951bbff3c52782b2a62b",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/reg-ols/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/reg-ols/",
+        "bytes": 44818,
+        "localSha256": "c14eeb679f5bc31404d8679cd66e2cd6bc6ff2358c47c547e99351966ee5bdcb",
+        "remoteSha256": "c14eeb679f5bc31404d8679cd66e2cd6bc6ff2358c47c547e99351966ee5bdcb",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/sem-full/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/sem-full/",
+        "bytes": 76201,
+        "localSha256": "24100197533d6fcf151facb07473a5093a3103e8363d3fc278980895718730f2",
+        "remoteSha256": "24100197533d6fcf151facb07473a5093a3103e8363d3fc278980895718730f2",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/sem-reduced/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/sem-reduced/",
+        "bytes": 76002,
+        "localSha256": "c7ebed3fbb6b5c8ed1438535cc4429f4fc6e0552382db79ecaf8c11a20c5bf30",
+        "remoteSha256": "c7ebed3fbb6b5c8ed1438535cc4429f4fc6e0552382db79ecaf8c11a20c5bf30",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/spearman/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/spearman/",
+        "bytes": 53880,
+        "localSha256": "ab7af78375c06fcffa88ea60a151429ea7473282f76d987b219488b2be68ba1b",
+        "remoteSha256": "ab7af78375c06fcffa88ea60a151429ea7473282f76d987b219488b2be68ba1b",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/two-classic/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/two-classic/",
+        "bytes": 50022,
+        "localSha256": "a7893471ae717953862cf0425ca2b819584e2e7c94de2edc91865ec649df2d1e",
+        "remoteSha256": "a7893471ae717953862cf0425ca2b819584e2e7c94de2edc91865ec649df2d1e",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/two-hc3/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/two-hc3/",
+        "bytes": 50009,
+        "localSha256": "68897d46f829badef8539ed0560dfb1c38475a285d02b83759412564e34f82e1",
+        "remoteSha256": "68897d46f829badef8539ed0560dfb1c38475a285d02b83759412564e34f82e1",
+        "ok": true
+      },
+      {
+        "route": "/talks/pele-social-science/code/welch/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/pele-social-science/code/welch/",
+        "bytes": 48569,
+        "localSha256": "d777510a705f5e561329d4c39fe1698f2518b1033abc7ddaf4f961b94b935d43",
+        "remoteSha256": "d777510a705f5e561329d4c39fe1698f2518b1033abc7ddaf4f961b94b935d43",
+        "ok": true
+      },
+      {
+        "route": "/talks/still-working-on-my-topic-2026-10-20/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/still-working-on-my-topic-2026-10-20/",
+        "bytes": 48438,
+        "localSha256": "9898dbc9945e162ccada776a56e68987aa78a2bfcefcb6fda720b0c21547b102",
+        "remoteSha256": "9898dbc9945e162ccada776a56e68987aa78a2bfcefcb6fda720b0c21547b102",
+        "ok": true
+      },
+      {
+        "route": "/talks/still-working-on-my-topic-2026-10-20/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/still-working-on-my-topic-2026-10-20/read/",
+        "bytes": 116602,
+        "localSha256": "1e871e12e7328e41b0784456e34a4b66b284f975ed98eb670f17c22c7ce30242",
+        "remoteSha256": "1e871e12e7328e41b0784456e34a4b66b284f975ed98eb670f17c22c7ce30242",
+        "ok": true
+      },
+      {
+        "route": "/talks/survey-scale-intro-2026-10-13/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/survey-scale-intro-2026-10-13/",
+        "bytes": 49063,
+        "localSha256": "4500e19a0ad93c28279da62cc69d217d3b995a93877b9314ea3d7516338e87fa",
+        "remoteSha256": "4500e19a0ad93c28279da62cc69d217d3b995a93877b9314ea3d7516338e87fa",
+        "ok": true
+      },
+      {
+        "route": "/talks/survey-scale-intro-2026-10-13/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/survey-scale-intro-2026-10-13/read/",
+        "bytes": 121452,
+        "localSha256": "284947f3b49afb7c823589d2952712815f25197d01a287c0068e9fde5b20a5bb",
+        "remoteSha256": "284947f3b49afb7c823589d2952712815f25197d01a287c0068e9fde5b20a5bb",
+        "ok": true
+      },
+      {
+        "route": "/talks/why-research-hypotheses-2026-11-03/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/why-research-hypotheses-2026-11-03/",
+        "bytes": 39456,
+        "localSha256": "09c9f1705173a7f011de6497cffe0963f998bff8fd300b64b040cba57f6a35c7",
+        "remoteSha256": "09c9f1705173a7f011de6497cffe0963f998bff8fd300b64b040cba57f6a35c7",
+        "ok": true
+      },
+      {
+        "route": "/talks/why-research-hypotheses-2026-11-03/read/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/talks/why-research-hypotheses-2026-11-03/read/",
+        "bytes": 84529,
+        "localSha256": "0e554c6b80a5a0157faec42295d2d03ef5479d96581591e6c146c55834d94c4d",
+        "remoteSha256": "0e554c6b80a5a0157faec42295d2d03ef5479d96581591e6c146c55834d94c4d",
+        "ok": true
+      },
+      {
+        "route": "/videos/",
+        "reviewRoute": true,
+        "status": 200,
+        "finalUrl": "https://achmage-slides.vercel.app/videos/",
+        "bytes": 31227,
+        "localSha256": "4412c3c68aba68c00fcd06af1db20416958c06d8113c23bb7381e551b142831a",
+        "remoteSha256": "4412c3c68aba68c00fcd06af1db20416958c06d8113c23bb7381e551b142831a",
+        "ok": true
+      }
+    ],
+    "ok": true
+  },
+  "ui": {
+    "started": "2026-11-30T11:52:04.756Z",
+    "base": "https://achmage-slides.vercel.app",
+    "work": "correlation-vs-causation-2026-12-01",
+    "scope": "게시된 대표 흐름만 확인합니다. 35장 전체 검사나 외부 논문 사이트 접속은 반복하지 않습니다.",
+    "checks": [
+      {
+        "name": "390px 강의 소개에서 한국어 읽기로 이동",
+        "started": "2026-11-30T11:52:04.953Z",
+        "result": {
+          "url": "https://achmage-slides.vercel.app/talks/correlation-vs-causation-2026-12-01/read/",
+          "width": 390
+        },
+        "ok": true,
+        "finished": "2026-11-30T11:52:22.003Z"
+      },
+      {
+        "name": "390px 목차 이동·원문 보관본·Markdown 다운로드",
+        "started": "2026-11-30T11:52:22.003Z",
+        "result": {
+          "tocHash": "#e-h-765eacd59e06",
+          "sourceLink": "/talks/correlation-vs-causation-2026-12-01/source.md",
+          "markdown": "read.md"
+        },
+        "ok": true,
+        "finished": "2026-11-30T11:52:22.315Z"
+      },
+      {
+        "name": "390px 읽기 화면에서 영문 전환",
+        "started": "2026-11-30T11:52:22.315Z",
+        "result": {
+          "url": "https://achmage-slides.vercel.app/en/talks/correlation-vs-causation-2026-12-01/read/#e-h-765eacd59e06",
+          "language": "en"
+        },
+        "ok": true,
+        "finished": "2026-11-30T11:52:23.123Z"
+      },
+      {
+        "name": "1440px 실제 강의 2장 출처 대화창",
+        "started": "2026-11-30T11:52:23.172Z",
+        "result": {
+          "slide": 2,
+          "sources": 3,
+          "externalLinksOpened": 0,
+          "deckSha256": "beff84203df920e3e49d78243a94e01f5a5b729fd5c5ab4592b17c87e0d23108"
+        },
+        "ok": true,
+        "finished": "2026-11-30T11:52:35.956Z"
+      },
+      {
+        "name": "1440px 12장 기사 선택에 따라 출처 링크 갱신",
+        "started": "2026-11-30T11:52:35.956Z",
+        "result": {
+          "slide": 12,
+          "choice": "breakfast",
+          "before": [
+            {
+              "id": "zero.article",
+              "url": "https://science.ytn.co.kr/program/view.php?key=202509051109262147&mcd=0082"
+            },
+            {
+              "id": "zero.paper",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40902134/?format=pubmed"
+            }
+          ],
+          "after": [
+            {
+              "id": "breakfast.article",
+              "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsId=02578086622420696"
+            },
+            {
+              "id": "breakfast.paper",
+              "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380"
+            }
+          ]
+        },
+        "ok": true,
+        "finished": "2026-11-30T11:52:36.565Z"
+      },
+      {
+        "name": "1440px 24장 다른 설명 버튼과 같은 산점도",
+        "started": "2026-11-30T11:52:36.566Z",
+        "result": {
+          "slide": 24,
+          "selectedStory": 1,
+          "points": 30,
+          "pointCoordinatesUnchanged": true,
+          "note": "원래 읽기가 어려웠던 아이가 이후 폰을 더 사용했을 수 있습니다. 이것도 가능한 설명이지 확인된 원인은 아닙니다."
+        },
+        "ok": true,
+        "finished": "2026-11-30T11:52:42.890Z"
+      },
+      {
+        "name": "자료실 검색에서 새 강의 찾기",
+        "started": "2026-11-30T11:52:42.890Z",
+        "result": {
+          "query": "상관관계",
+          "work": "correlation-vs-causation-2026-12-01",
+          "title": "상관관계와 인과관계는 다르다. 다 아시죠?",
+          "url": "https://achmage-slides.vercel.app/archive/?view=list"
+        },
+        "ok": true,
+        "finished": "2026-11-30T11:52:43.633Z"
+      }
+    ],
+    "files": [
+      {
+        "route": "/talks/correlation-vs-causation-2026-12-01/",
+        "url": "https://achmage-slides.vercel.app/talks/correlation-vs-causation-2026-12-01/",
+        "status": 200,
+        "bytes": 68961,
+        "sha256": "d021a8db60a82d0f92079a59b85dce1b2b428068e87e2edcede45003d977243e",
+        "expected": {
+          "path": "web-dist/talks/correlation-vs-causation-2026-12-01/index.html",
+          "bytes": 68961,
+          "sha256": "d021a8db60a82d0f92079a59b85dce1b2b428068e87e2edcede45003d977243e"
+        },
+        "matchesLocal": true
+      },
+      {
+        "route": "/talks/correlation-vs-causation-2026-12-01/read/",
+        "url": "https://achmage-slides.vercel.app/talks/correlation-vs-causation-2026-12-01/read/",
+        "status": 200,
+        "bytes": 223034,
+        "sha256": "5f69950d9fd4f792c480f54ee621538b7228021393c415fec892a724830eb5b9",
+        "expected": {
+          "path": "web-dist/talks/correlation-vs-causation-2026-12-01/read/index.html",
+          "bytes": 223034,
+          "sha256": "5f69950d9fd4f792c480f54ee621538b7228021393c415fec892a724830eb5b9"
+        },
+        "matchesLocal": true
+      },
+      {
+        "status": 200,
+        "bytes": 150206,
+        "sha256": "d715fb5c69a950bc10e8169d5702bc7cdede25101e9260136847e046ad0bdf9d",
+        "expected": {
+          "path": "web-dist/talks/correlation-vs-causation-2026-12-01/source.md",
+          "bytes": 150206,
+          "sha256": "d715fb5c69a950bc10e8169d5702bc7cdede25101e9260136847e046ad0bdf9d"
+        },
+        "route": "/talks/correlation-vs-causation-2026-12-01/source.md",
+        "matchesLocal": true
+      },
+      {
+        "route": "/talks/correlation-vs-causation-2026-12-01/read.md",
+        "filename": "read.md",
+        "bytes": 145323,
+        "sha256": "de24422df8132ea284cc10f508fc3e2aee524c3032798b7c723698f970b23b19",
+        "expected": {
+          "path": "web-dist/talks/correlation-vs-causation-2026-12-01/read.md",
+          "bytes": 145323,
+          "sha256": "de24422df8132ea284cc10f508fc3e2aee524c3032798b7c723698f970b23b19"
+        },
+        "matchesLocal": true
+      },
+      {
+        "route": "/en/talks/correlation-vs-causation-2026-12-01/read/",
+        "url": "https://achmage-slides.vercel.app/en/talks/correlation-vs-causation-2026-12-01/read/",
+        "status": 200,
+        "bytes": 224382,
+        "sha256": "1b080d1de0717669e9910553f3d8afb75af0f1603398d243ab6a8815eb25067f",
+        "expected": {
+          "path": "web-dist/en/talks/correlation-vs-causation-2026-12-01/read/index.html",
+          "bytes": 224382,
+          "sha256": "1b080d1de0717669e9910553f3d8afb75af0f1603398d243ab6a8815eb25067f"
+        },
+        "matchesLocal": true
+      },
+      {
+        "route": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
+        "url": "https://achmage-slides.vercel.app/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
+        "status": 200,
+        "bytes": 972094,
+        "sha256": "beff84203df920e3e49d78243a94e01f5a5b729fd5c5ab4592b17c87e0d23108",
+        "expected": {
+          "path": "web-dist/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
+          "bytes": 972094,
+          "sha256": "beff84203df920e3e49d78243a94e01f5a5b729fd5c5ab4592b17c87e0d23108"
+        },
+        "matchesLocal": true
+      },
+      {
+        "route": "/archive/",
+        "url": "https://achmage-slides.vercel.app/archive/",
+        "status": 200,
+        "bytes": 66482,
+        "sha256": "8733fa067edbd46e046deca9787feeaf16fef7475203502bffd7b62f1c37632c",
+        "expected": {
+          "path": "web-dist/archive/index.html",
+          "bytes": 66482,
+          "sha256": "8733fa067edbd46e046deca9787feeaf16fef7475203502bffd7b62f1c37632c"
+        },
+        "matchesLocal": true
+      }
+    ],
+    "screenshots": [
+      "mobile-introduction.png",
+      "mobile-korean-reading.png",
+      "mobile-english-reading.png",
+      "desktop-slide02-sources.png",
+      "desktop-slide12-breakfast.png",
+      "desktop-slide24-story.png",
+      "mobile-archive-result.png"
+    ],
+    "networkFailures": [],
+    "httpErrors": [],
+    "pageErrors": [],
+    "consoleErrors": [],
+    "downloadHandoffs": [],
+    "ok": true,
+    "finished": "2026-11-30T11:52:43.633Z"
+  }
+}
