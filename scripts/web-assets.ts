@@ -15,14 +15,144 @@ export const isBrandAsset = (p: string) =>
   /^brand\/(?:favicon|achmage-(?:wordmark|symbol)(?:-reversed|-mono)?|ach-frame(?:-reversed|-mono)?)\.svg$/.test(
     p,
   );
-// Only these two explicit student kits may link outside the deployment.
+// Only these two explicit student-kit ZIP URLs may link outside the deployment.
 export const externalStudentKits = new Set([
   'https://github.com/laguna821/slides/releases/download/socratic-advisor-0.1.0/Achmage-Socratic-Advisor-0.1.0-skill.zip',
   'https://github.com/laguna821/slides/releases/download/socratic-advisor-0.1.0/Achmage-Socrates-student-vault-0.1.0.zip',
 ]);
-export const isRemoved = (p: string) => !externalStudentKits.has(p) && /\.(?:pdf|zip)(?:[?#].*)?$/i.test(p);
+// Preserve the lesson's original scholarly citations, not PDF deployment files.
+// Match the complete URLs: this does not allow a host, path prefix, or query variant.
+export const externalScholarlySources = new Set([
+  'https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf',
+  'https://polisci.berkeley.edu/sites/default/files/people/u3827/2011%20Collier-Understanding%20Process%20Tracing%20with%20Addendum.pdf',
+]);
+export const isRemoved = (p: string) =>
+  !externalStudentKits.has(p) &&
+  !externalScholarlySources.has(p) &&
+  /\.(?:pdf|zip)(?:[?#].*)?$/i.test(p);
 export const isText = (p: string) =>
   /\.(?:html|css|js|mjs|svg|json|md|txt|xml)$/i.test(p);
+
+/** Resolve standalone SVG root variables before Resvg, which does not evaluate them.
+ * The source is never rewritten. Reject scoped overrides instead of guessing their cascade.
+ */
+export function resolveSvgCssVariables(svg: string): string {
+  if (!/var\(\s*--/.test(svg)) return svg;
+  const $ = load(svg, { xml: true });
+  const root = $('svg').first();
+  if (!root.length) throw Error('CSS variable input has no SVG root');
+  const variables = new Map<string, string>();
+  const declarations = (style: string) =>
+    [...style.matchAll(/(?:^|;)\s*(--[\w-]+)\s*:\s*([^;]+)/g)].map(
+      (match) => [match[1], match[2].trim()] as const,
+    );
+  $('style').each((_, element) => {
+    for (const rule of $(element)
+      .text()
+      .matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+      const values = declarations(rule[2]);
+      if (!values.length) continue;
+      const selector = rule[1].trim();
+      if (
+        !root.is(selector) ||
+        $(selector)
+          .toArray()
+          .some((e) => e !== root[0])
+      )
+        throw Error(
+          'Scoped SVG CSS variables require explicit resolution: ' + selector,
+        );
+      for (const [name, value] of values) {
+        if (variables.has(name) && variables.get(name) !== value)
+          throw Error('Conflicting SVG root variable declarations: ' + name);
+        if (/!important\s*$/i.test(value))
+          throw Error(
+            'Important SVG root variables require explicit resolution: ' + name,
+          );
+        variables.set(name, value);
+      }
+    }
+  });
+  $('[style]').each((_, element) => {
+    const values = declarations($(element).attr('style') || '');
+    if (values.length && element !== root[0])
+      throw Error('Scoped inline SVG variables require explicit resolution');
+    for (const [name, value] of values) variables.set(name, value);
+  });
+  function resolve(value: string, stack: string[] = []): string {
+    let result = '',
+      cursor = 0;
+    const pattern = /var\(\s*(--[\w-]+)\s*/g;
+    let match: RegExpExecArray | null;
+    while ((match = pattern.exec(value))) {
+      const start = match.index,
+        name = match[1];
+      let end = pattern.lastIndex,
+        depth = 1,
+        quote = '';
+      for (; end < value.length && depth; end++) {
+        const char = value[end];
+        if (quote) {
+          if (char === '\\') end++;
+          else if (char === quote) quote = '';
+        } else if (char === '"' || char === "'") quote = char;
+        else if (char === '(') depth++;
+        else if (char === ')') depth--;
+      }
+      if (depth) throw Error('Unclosed SVG CSS variable: ' + name);
+      const suffix = value.slice(pattern.lastIndex, end - 1).trim();
+      if (suffix && !suffix.startsWith(','))
+        throw Error('Invalid SVG CSS variable: ' + name);
+      if (stack.includes(name)) throw Error('Cyclic SVG CSS variable: ' + name);
+      const replacement =
+        variables.get(name) ??
+        (suffix.startsWith(',') ? suffix.slice(1).trim() : undefined);
+      if (replacement === undefined)
+        throw Error('Unresolved SVG CSS variable: ' + name);
+      result +=
+        value.slice(cursor, start) + resolve(replacement, [...stack, name]);
+      cursor = end;
+      pattern.lastIndex = end;
+    }
+    return result + value.slice(cursor);
+  }
+  // Pele uses this static shorthand on the SVG root. Resvg needs its size and
+  // family as longhands; preserve declaration order so later family overrides win.
+  const resolveStyle = (style: string) =>
+    resolve(style).replace(
+      /(^|[;{])\s*font\s*:\s*(\d*\.?\d+(?:px|pt|em|rem|%))\s+([^;{}]+)/g,
+      (_, prefix, size, family) =>
+        prefix + 'font-size:' + size + ';font-family:' + family,
+    );
+  $('*').each((_, element) => {
+    if (!('attribs' in element)) return;
+    for (const [name, value] of Object.entries(element.attribs || {})) {
+      if (name === 'style') {
+        const style = resolveStyle(value);
+        $(element).attr(name, style);
+        // Resvg does not inherit root CSS font sizing reliably. Mirror the same
+        // inline values as SVG attributes; explicit child sizes still take precedence.
+        const fonts = new Map<string, { value: string; important: boolean }>();
+        for (const match of style.matchAll(
+          /(?:^|;)\s*(font-size|font-family)\s*:\s*([^;]+)/g,
+        )) {
+          const important = /!important\s*$/i.test(match[2]);
+          if (!fonts.get(match[1])?.important || important)
+            fonts.set(match[1], {
+              value: match[2].replace(/!important\s*$/i, '').trim(),
+              important,
+            });
+        }
+        for (const [property, font] of fonts)
+          $(element).attr(property, font.value);
+      } else if (/var\(\s*--/.test(value))
+        $(element).attr(name, resolve(value));
+    }
+    if (element.tagName === 'style')
+      $(element).text(resolveStyle($(element).text()));
+  });
+  return $.xml();
+}
 export type Asset = {
   sourceHash: string;
   sha256: string;

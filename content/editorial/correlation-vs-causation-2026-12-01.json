@@ -1,0 +1,444 @@
+{
+  "version": "2.0.0",
+  "workId": "correlation-vs-causation-2026-12-01",
+  "status": "reviewed",
+  "sourceSha256": "d715fb5c69a950bc10e8169d5702bc7cdede25101e9260136847e046ad0bdf9d",
+  "editorialSha256": "48c5525dc97ebc27c9ae91e2e2f277d973cf531cff78b0609f03c61195c6b33c",
+  "review": {
+    "reviewer": "ChatGPT · Korean full-reading preparation, source-by-source content comparison",
+    "date": "2026-11-30",
+    "claims": "All 35 slide bodies, original activity instructions and choices, 13 complete case explanations, numerical qualifications and source links are retained. The editorial changes only organise headings and turn presentation controls into quoted static instructions. Private instructor guidance is not included. This is a local textual/editorial review, not a release or remote asset verification.",
+    "images": "All twelve reading figures are retained and their paths are bound to the verified asset records in content/web-assets.json. Each original SVG hash is checked locally against the record; the reader uses the registered derivative image hash. This binding script does not repeat remote requests or claim release validation. All sixteen original desktop/mobile Pele SVGs and four chart SVGs remain archived.",
+    "links": "All 53 sources in the approved source map remain linked, including the ASA and Collier external research PDFs. Responses, redirects and the final link receipt are separate from this local editorial review."
+  },
+  "units": [
+    {
+      "id": "unit-1",
+      "sourceSha256": "e8d3032c6a57bd9e80e9cf0610a16252efef79faa74e54d9eb5c18a45fd37b0e",
+      "legacyIds": [],
+      "disposition": "metadata",
+      "reason": "Public reading guidance and confirmed course/date metadata; no private instructor notes.",
+      "editedSha256": "11c86511c3fc6243a602b896b56df51c442c7d1f013601c5c6138404ed919911"
+    },
+    {
+      "id": "unit-2",
+      "sourceSha256": "6b12ff21edea7041a0df7698d36e42fd92e564a307af64980bfb4e9b441cf2ed",
+      "legacyIds": [
+        "opening",
+        "section-1",
+        "h-e804d9236fe7"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "4b011b951ff944a57a0f6ad5b15b2e5e7210d19e88ae111120b6c5495fca54a7"
+    },
+    {
+      "id": "unit-3",
+      "sourceSha256": "92793b75461907680016414f9e725a709df3566288cbcc75f81013d5a0e5df64",
+      "legacyIds": [
+        "vigen",
+        "section-2",
+        "h-27aeb38b7e93"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "3bad6148ff80f644354099969ea22b0a0e6861b01fe2cc45fc266c3f27dd56de"
+    },
+    {
+      "id": "unit-4",
+      "sourceSha256": "92a8d7aadbf6e9d42d186a10d382bd5880e397cdb01403b1d19ec621bfd54d24",
+      "legacyIds": [
+        "vote-question",
+        "section-3",
+        "h-3bbf4f0d44e5"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "91d14221eb271b9c6a8e5ab9e70b006b9c04b654da0828afffeca5c42405ebc6"
+    },
+    {
+      "id": "unit-5",
+      "sourceSha256": "ce0bbcefcab5a87856f58b329238151fc2c90ecb542d7cd72b7f05cc4ed17d86",
+      "legacyIds": [
+        "too-easy",
+        "section-4",
+        "h-e8dd5d133f5c"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "3d192a2b667af161220eae10b13bb0721289361b093e3c65102c5ed09c59e637"
+    },
+    {
+      "id": "unit-6",
+      "sourceSha256": "39560a878bdc80ddac067069fd356d96f10c2e9161cb5f108861d05176ce920d",
+      "legacyIds": [
+        "your-home",
+        "section-5",
+        "h-3b71fb904022"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "c458d1494a56f868963173761ec498d146695c26ff655c5a9c81609a0e56b5e4"
+    },
+    {
+      "id": "unit-7",
+      "sourceSha256": "f8d2932cf20e8a28d59d5face49210f9c23477c5e788030578daea36be09933d",
+      "legacyIds": [
+        "headline-zero",
+        "section-6",
+        "h-e110ca3b141f"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "04aba1d5268dc1432f1652323878a76d6866a82ea1a95534dd37c36327865e95"
+    },
+    {
+      "id": "unit-8",
+      "sourceSha256": "d2ae726cfa13afb010f3918526a992ec1c33a5faf78bfc107fc27521ec8ab6ab",
+      "legacyIds": [
+        "headline-breakfast",
+        "section-7",
+        "h-f5e7bf5d1e93"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "31ad2744fb0e8f12496cf4b5fcc27f6bcdcabdb16fe1f22529fa321c094090a5"
+    },
+    {
+      "id": "unit-9",
+      "sourceSha256": "0cc2171acf919bc0ad32a132fcd06739815619e9c758f4d91b874857bbd93bad",
+      "legacyIds": [
+        "headline-toddler",
+        "section-8",
+        "h-1daf92971744"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "dcd67d30eec1cfcd81b2a4ba23bc4d183cef96e45e8fdfef88234f31eeca0879"
+    },
+    {
+      "id": "unit-10",
+      "sourceSha256": "efab63b63bb791981a8e126790b89083fa5cb8bac29a591ec328f6171320b394",
+      "legacyIds": [
+        "headline-coffee",
+        "section-9",
+        "h-c16bceee7db2"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "63a648fada99cff56d05a8462155db0aa9505edb459c7b3d9dd5cb6bf49fb381"
+    },
+    {
+      "id": "unit-11",
+      "sourceSha256": "49f6ca97c9f412f249458b1761ba8fda8f549c975080f05837201eb22509d3d3",
+      "legacyIds": [
+        "headline-chocolate",
+        "section-10",
+        "h-d6c258a0f282"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "b81d7216509948389947dd87be1295b8810304cf64a0783b71fd75c123e1f6fd"
+    },
+    {
+      "id": "unit-12",
+      "sourceSha256": "7d0e1e6aed7e5bbcd2ab9d1a4f267c9b37a7608c00784ab775855f68582b68c3",
+      "legacyIds": [
+        "headline-marriage",
+        "section-11",
+        "h-863a4fdd839e"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "d06dce7b3b1e4a110b08f338e982f81ef151d1795e790567d02b1ee267f40048"
+    },
+    {
+      "id": "unit-13",
+      "sourceSha256": "d0790985d772cb9766422fce15440bc37f99b36374c862a78d6ec070ab51b8d8",
+      "legacyIds": [
+        "draft-message",
+        "section-12",
+        "h-bf1b6f58d782"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "1d62c09985c3c9b5e96b7224ea3fb15813bdee7f1a36f406217d1bf5cf706f1a"
+    },
+    {
+      "id": "unit-14",
+      "sourceSha256": "a07c3dc0106c2146664c5ea3a2c52d994a23dc438b30acd2c622c75a61fc80ac",
+      "legacyIds": [
+        "breakfast-question",
+        "section-13",
+        "h-dd061ccacff6"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "1fe45ea9c1395129b01c5e37a46642147d8446539aee24992a2a31e07dfce94a"
+    },
+    {
+      "id": "unit-15",
+      "sourceSha256": "f628a35860390004813ff1f87dd9deaaeb43344541d84f7100f66a96edaa4596",
+      "legacyIds": [
+        "breakfast-method",
+        "section-14",
+        "h-0f5d2afacf63"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "56173e71a7621fb10ee0d92ed22b285062819f8b1e39ad2eb542b84e088c5694"
+    },
+    {
+      "id": "unit-16",
+      "sourceSha256": "36171ee9e2a2730115473bbbcaee0b06c35be43a12d3def5dac8be9cb811cb63",
+      "legacyIds": [
+        "because",
+        "section-15",
+        "h-f83fd7aa86a1"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "f87d91d1bed2b559a849ac8cd400490e76ad64481921409f42f259a916e0ce45"
+    },
+    {
+      "id": "unit-17",
+      "sourceSha256": "b25987ed54391092b1bc701f1089f6fa0239463299e874927e10b2183d9b7662",
+      "legacyIds": [
+        "zero-question",
+        "section-16",
+        "h-eb3bebac20c1"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "61a90690fede1035262d6bf8fb22d1b2834b4a059161a38ef9ce93426c23c623"
+    },
+    {
+      "id": "unit-18",
+      "sourceSha256": "886cdfbb6d9cc6941e1d49cf033d35d8e4d09df07d2bb568c550db5c70d8289e",
+      "legacyIds": [
+        "zero-method",
+        "section-17",
+        "h-a6a31eb8bd66"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "ecf4373ccd3319a9cafc204441c6dbd0375694e8e028c63c989b942dd064f1ea"
+    },
+    {
+      "id": "unit-19",
+      "sourceSha256": "1e23917c8083813db87a9b06d7d14a0e5f4dbc93bd06ffbd7f8ca63d067274e8",
+      "legacyIds": [
+        "zero-scope",
+        "section-18",
+        "h-e837455e40ac"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "4afb1cb9136dee39852e64d01aa0961408ae24ce60a5e2fbb270cae63ec31316"
+    },
+    {
+      "id": "unit-20",
+      "sourceSha256": "e236b9b6a4798bd08d23710480156bdb02e89e4121b72af95e74c12c89445ba9",
+      "legacyIds": [
+        "toddler-question",
+        "section-19",
+        "h-9cc8e936d582"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "e1ca6d2d6de6c209aad1b2e3fec215683b4b640756f0fd45d4590336e3ac088d"
+    },
+    {
+      "id": "unit-21",
+      "sourceSha256": "ae57acd124f95a2e4186e10ada911019d8a316b3ec2ca2b27c3849151780f4cb",
+      "legacyIds": [
+        "toddler-method",
+        "section-20",
+        "h-49f2b8b899d3"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "6fd597453da0f492c1e341e902a051fbdc85e6bcfd082d58fe09f4db068e1ef4"
+    },
+    {
+      "id": "unit-22",
+      "sourceSha256": "be747871ac7fb1163fb5b898af4378393a56a1a88b9d947a333027bf32eb886d",
+      "legacyIds": [
+        "revisit",
+        "section-21",
+        "h-b88942d11ba6"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "b5112b1976b28be031b339df2280bc1f5a3317cda809d9550bf7a0a5862e7f94"
+    },
+    {
+      "id": "unit-23",
+      "sourceSha256": "48daf5c6210d85c366a8d6b0255349819fcdff9feda19e516d494bc001389b02",
+      "legacyIds": [
+        "p-value",
+        "section-22",
+        "h-e8d8f6ef8a9c"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "2fe0476780dec0f9aecc44d2ffeb1c8d4bcf78f342db6c5676eeb97508cfc4b1"
+    },
+    {
+      "id": "unit-24",
+      "sourceSha256": "2b4a613a26188726d0f958ef5244f60d35b85e6a605f346e15673f0dd2a31260",
+      "legacyIds": [
+        "three-claims",
+        "section-23",
+        "h-b36f06c79354"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "ade22cef9947b0b744a17ff32e812e529ffc8128ac1338c1bde7ab47bc5a553c"
+    },
+    {
+      "id": "unit-25",
+      "sourceSha256": "521e5dcbe9f5cf717e685631789b471df9dc3417f982e66b2e50516b072dd8a9",
+      "legacyIds": [
+        "same-points",
+        "section-24",
+        "h-79e2259c83cc"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "bdcde7cb3b6b979af23793ef82e798bf89413c84256dc36453f373d8aaf06f08"
+    },
+    {
+      "id": "unit-26",
+      "sourceSha256": "71f17286b5907528508d08afa562619211d7142979bb110ebea5b85ba210cdad",
+      "legacyIds": [
+        "compare-conditions",
+        "section-25",
+        "h-ad470ebd21ad"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "0cb2e8f5f7404ad4dba6b0afa347a20d6000e1a6a74f3002b22496ee3261fd6a"
+    },
+    {
+      "id": "unit-27",
+      "sourceSha256": "75c2994f71d6a00eebd108bb9d1b902f0644db50d063ce9cce32ed8ef54c573a",
+      "legacyIds": [
+        "sampling",
+        "section-26",
+        "h-9c42ca4dbb00"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "2ef739d452785d2efa1682141ca3d4402494a41b5932a07222a3ce48e03bdd9f"
+    },
+    {
+      "id": "unit-28",
+      "sourceSha256": "5b4b7db88e5fe69f9a8d776f70d2da667a63a09506659dca99530744ea638ac1",
+      "legacyIds": [
+        "hybrid",
+        "section-27",
+        "h-66a39917681a"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "6a08ed65e0ec1235dbd02691e0569dce2551eb0b611746ea52f0883b8e7e54c6"
+    },
+    {
+      "id": "unit-29",
+      "sourceSha256": "cdf1ad4f5d10501c6469c0a64250c67c846300c36db4f4bcfa134d2f042a24e6",
+      "legacyIds": [
+        "causal-scope",
+        "section-28",
+        "h-6f361405a6e8"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "2876b11957434a0ad585cec74924a1525c1e87366ead583137a023e1e71e7292"
+    },
+    {
+      "id": "unit-30",
+      "sourceSha256": "be1350e11881d6da24e89c3a5aeebb1c7318f1fdfc126ac6d8b4de09dbbb94f3",
+      "legacyIds": [
+        "mice",
+        "section-29",
+        "h-f213a4aaec08"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "904efd8d87b30bbdb50fc1c1e29d17540891332eada8006745d063f63442238c"
+    },
+    {
+      "id": "unit-31",
+      "sourceSha256": "4af5909763b28ef72b369460766bcd9eef033fabddf62c6bec368119794160df",
+      "legacyIds": [
+        "generalize",
+        "section-30",
+        "h-ea2e2b4f28c1"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "c14d135b539be4d000b85917d0f55db6cc2f649685897feed09a2fc59f5739ef"
+    },
+    {
+      "id": "unit-32",
+      "sourceSha256": "29bc8f4d1be9c34c79221d1900a34a933c6afab6908c964e90c9bf0e756ff115",
+      "legacyIds": [
+        "case-library",
+        "section-31",
+        "h-6bf9042b58e3"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "ec2f8042ddca717d2097af8cd783b64c7e0fd890862142b3034787afa9e27a43"
+    },
+    {
+      "id": "unit-33",
+      "sourceSha256": "b6d67293881232537d29fefd2fd34741ace3a9efc46668ca3bcd5da3a64c7dba",
+      "legacyIds": [
+        "my-impact",
+        "section-32",
+        "h-b4071d268eda"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "3aa6db33eda3810edcb7745c9034e613d3b2bc74315e4a1515e1acd056b0e18d"
+    },
+    {
+      "id": "unit-34",
+      "sourceSha256": "9b393e61b8f245cfc30d4330be39a69d822ffaf4c131a4628875587162dc8a49",
+      "legacyIds": [
+        "qual-quant",
+        "section-33",
+        "h-d3660dbbbb02"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "d1af353b87ad91cb243d5540d851754058e51b58d31d1cbca2f61b2996b4f0cc"
+    },
+    {
+      "id": "unit-35",
+      "sourceSha256": "694f0562dcbd83236179f5263bc142b99800e450126ed05260d7e66b681c97b6",
+      "legacyIds": [
+        "worksheet",
+        "section-34",
+        "h-1abe70f92971"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "74a17f98ca4a344e0866d32ad9987ccf8a02bec6e5790327079e67163bef1f37"
+    },
+    {
+      "id": "unit-36",
+      "sourceSha256": "fc7edcd9e7370bbc94d6bac5999b368df0863d35b6091068c85d89678035dcbf",
+      "legacyIds": [
+        "closing",
+        "section-35",
+        "h-ac3be7a070fd"
+      ],
+      "disposition": "edit",
+      "reason": "Meaning, examples, instructions, figures and references retained. Slide heading grouped under the original teaching section; decorative numbering and footer removed from the editorial version. Activity controls shown as static instructions, not a functioning form.",
+      "editedSha256": "95a576e2a4541d7147cfaa7ebafd3cb2cbdfb81c27bb85e6405fe6d33300afb4"
+    }
+  ]
+}

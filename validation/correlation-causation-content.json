@@ -1,0 +1,823 @@
+{
+  "workId": "correlation-vs-causation-2026-12-01",
+  "originalHtmlSha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+  "standaloneMatchesOriginal": true,
+  "reading": {
+    "workId": "correlation-vs-causation-2026-12-01",
+    "source": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html",
+    "sourceSha256": "0f23be8d4c3b7dc06eebd735d49c5eef4eb76a770495ff398dc73e2d8bb1ea99",
+    "sourceLeafCount": 1417,
+    "missingSourceLeaves": 0,
+    "archiveSha256": "d715fb5c69a950bc10e8169d5702bc7cdede25101e9260136847e046ad0bdf9d",
+    "editorialSha256": "48c5525dc97ebc27c9ae91e2e2f277d973cf531cff78b0609f03c61195c6b33c",
+    "editorialUnits": 36,
+    "caseFieldsChecked": 143,
+    "readerImages": 12,
+    "stagedAssets": 20,
+    "sourceUrls": 53,
+    "allSourceMapUrlsPresent": true,
+    "tables": 2,
+    "translationUnits": 653,
+    "translationUnitsUnchanged": true,
+    "sourceRegistry": "content/web-assets.json",
+    "sourceRegistrySha256": "91902aa53f0bd4abc702647141bc9cc3bb1eab320981830bc13684855696b346",
+    "networkRequests": 0,
+    "commonFilesWritten": 0,
+    "releaseVerification": "Not performed by this script."
+  },
+  "translation": {
+    "anchorsPreserved": true,
+    "linksPreserved": true,
+    "imagesPreserved": true,
+    "tablesPreserved": true,
+    "codePreserved": true,
+    "translatedUnits": 635,
+    "missingUnits": 0,
+    "slideHeadings": 35,
+    "images": 12,
+    "tables": 2,
+    "source": "slides/qa/portfolio-ko/editorial.md",
+    "sourceSha256": "48c5525dc97ebc27c9ae91e2e2f277d973cf531cff78b0609f03c61195c6b33c",
+    "dictionarySha256": "e5b547dc3f88ccd76ae02ab78cd54681b2bf8833a2e01908dcce0ea85e3a1eb9",
+    "englishMarkdownSha256": "4de01ac239abac099443703eeb1379a391cc710440573a0be6a3960aaa941498",
+    "scope": "Text-unit coverage and preservation of structure, URLs, figures, tables, and code. This is not a browser or live-link verification."
+  },
+  "sourceLinks": {
+    "checkedAt": "2026-11-30T11:24:00.880Z",
+    "sourceHtmlSha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+    "sourceWebSha256": "0f23be8d4c3b7dc06eebd735d49c5eef4eb76a770495ff398dc73e2d8bb1ea99",
+    "sourceFooters": 35,
+    "directLinks": 93,
+    "allLabelsOrderUrlsAndNewTabAttributesPreserved": true,
+    "slides": [
+      {
+        "slide": "opening",
+        "text": "도입 예시 · 개념 참고델라웨어·그린란드 자료상관·인과 교재자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.tylervigen.com/spurious/correlation/4541_votes-for-the-democrat-presidential-candidate-in-delaware_correlates-with_jet-fuel-used-in-greenland",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "vigen.chart"
+          },
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          }
+        ]
+      },
+      {
+        "slide": "vigen",
+        "text": "자료 출처 · 개념 참고델라웨어·그린란드 자료상관·인과 교재자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.tylervigen.com/spurious/correlation/4541_votes-for-the-democrat-presidential-candidate-in-delaware_correlates-with_jet-fuel-used-in-greenland",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "vigen.chart"
+          },
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          }
+        ]
+      },
+      {
+        "slide": "vote-question",
+        "text": "앞의 자료 · 개념 참고델라웨어·그린란드 자료상관·인과 교재자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.tylervigen.com/spurious/correlation/4541_votes-for-the-democrat-presidential-candidate-in-delaware_correlates-with_jet-fuel-used-in-greenland",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "vigen.chart"
+          },
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          }
+        ]
+      },
+      {
+        "slide": "too-easy",
+        "text": "앞의 예시 · 개념 참고델라웨어·그린란드 자료상관·인과 교재자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.tylervigen.com/spurious/correlation/4541_votes-for-the-democrat-presidential-candidate-in-delaware_correlates-with_jet-fuel-used-in-greenland",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "vigen.chart"
+          },
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          }
+        ]
+      },
+      {
+        "slide": "your-home",
+        "text": "활동에 쓸 기사·논문기사 · 제로 제품논문 초록 · 제로 제품기사 · 아이의 미디어 이용논문 초록 · 아이의 미디어 이용자료 모두 보기",
+        "links": [
+          {
+            "href": "https://science.ytn.co.kr/program/view.php?key=202509051109262147&mcd=0082",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/40902134/?format=pubmed",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.paper"
+          },
+          {
+            "href": "https://health.chosun.com/site/data/html_dir/2019/04/03/2019040302328.html",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002211712",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.paper"
+          }
+        ]
+      },
+      {
+        "slide": "headline-zero",
+        "text": "기사·연구자료기사 · 제로 제품논문 초록 · 제로 제품DOI · 제로 제품자료 모두 보기",
+        "links": [
+          {
+            "href": "https://science.ytn.co.kr/program/view.php?key=202509051109262147&mcd=0082",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/40902134/?format=pubmed",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.paper"
+          },
+          {
+            "href": "https://doi.org/10.1212/WNL.0000000000214023",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.doi"
+          }
+        ]
+      },
+      {
+        "slide": "headline-breakfast",
+        "text": "기사·연구자료기사 · 아침밥논문 초록 · 아침밥DOI · 아침밥자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsId=02578086622420696",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.paper"
+          },
+          {
+            "href": "https://doi.org/10.21215/kjfp.2019.9.1.71",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.doi"
+          }
+        ]
+      },
+      {
+        "slide": "headline-toddler",
+        "text": "기사·연구자료기사 · 아이의 미디어 이용논문 초록 · 아이의 미디어 이용DOI · 아이의 미디어 이용자료 모두 보기",
+        "links": [
+          {
+            "href": "https://health.chosun.com/site/data/html_dir/2019/04/03/2019040302328.html",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002211712",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.paper"
+          },
+          {
+            "href": "https://doi.org/10.26815/jkcns.2017.25.1.34",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.doi"
+          }
+        ]
+      },
+      {
+        "slide": "headline-coffee",
+        "text": "기사·연구자료기사 · 커피논문 · 커피자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.yna.co.kr/view/AKR20250107058500017",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "coffee.article"
+          },
+          {
+            "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11843000/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "coffee.paper"
+          }
+        ]
+      },
+      {
+        "slide": "headline-chocolate",
+        "text": "기사·연구자료기사 · 다크초콜릿논문 초록 · 다크초콜릿DOI · 다크초콜릿자료 모두 보기",
+        "links": [
+          {
+            "href": "https://kormedi.com/1742392/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "chocolate.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/39631943/?format=pubmed",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "chocolate.paper"
+          },
+          {
+            "href": "https://doi.org/10.1136/bmj-2023-078386",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "chocolate.doi"
+          }
+        ]
+      },
+      {
+        "slide": "headline-marriage",
+        "text": "기사·연구자료기사 · 혼인 상태논문 · 혼인 상태자료 모두 보기",
+        "links": [
+          {
+            "href": "https://m.seoul.co.kr/news/life/health-news/2025/04/06/20250406500104",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "marriage.article"
+          },
+          {
+            "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11923573/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "marriage.paper"
+          }
+        ]
+      },
+      {
+        "slide": "draft-message",
+        "text": "선택한 기사·연구자료기사 · 제로 제품논문 초록 · 제로 제품자료 모두 보기",
+        "links": [
+          {
+            "href": "https://science.ytn.co.kr/program/view.php?key=202509051109262147&mcd=0082",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/40902134/?format=pubmed",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.paper"
+          }
+        ]
+      },
+      {
+        "slide": "breakfast-question",
+        "text": "기사·연구자료기사 · 아침밥논문 초록 · 아침밥DOI · 아침밥자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsId=02578086622420696",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.paper"
+          },
+          {
+            "href": "https://doi.org/10.21215/kjfp.2019.9.1.71",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.doi"
+          }
+        ]
+      },
+      {
+        "slide": "breakfast-method",
+        "text": "기사·연구자료기사 · 아침밥논문 초록 · 아침밥DOI · 아침밥자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsId=02578086622420696",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.paper"
+          },
+          {
+            "href": "https://doi.org/10.21215/kjfp.2019.9.1.71",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.doi"
+          }
+        ]
+      },
+      {
+        "slide": "because",
+        "text": "기사·연구자료기사 · 아침밥논문 초록 · 아침밥DOI · 아침밥자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsId=02578086622420696",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.paper"
+          },
+          {
+            "href": "https://doi.org/10.21215/kjfp.2019.9.1.71",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.doi"
+          }
+        ]
+      },
+      {
+        "slide": "zero-question",
+        "text": "기사·연구자료기사 · 제로 제품논문 초록 · 제로 제품DOI · 제로 제품자료 모두 보기",
+        "links": [
+          {
+            "href": "https://science.ytn.co.kr/program/view.php?key=202509051109262147&mcd=0082",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/40902134/?format=pubmed",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.paper"
+          },
+          {
+            "href": "https://doi.org/10.1212/WNL.0000000000214023",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.doi"
+          }
+        ]
+      },
+      {
+        "slide": "zero-method",
+        "text": "기사·연구자료기사 · 제로 제품논문 초록 · 제로 제품DOI · 제로 제품자료 모두 보기",
+        "links": [
+          {
+            "href": "https://science.ytn.co.kr/program/view.php?key=202509051109262147&mcd=0082",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/40902134/?format=pubmed",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.paper"
+          },
+          {
+            "href": "https://doi.org/10.1212/WNL.0000000000214023",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.doi"
+          }
+        ]
+      },
+      {
+        "slide": "zero-scope",
+        "text": "기사·연구자료기사 · 제로 제품논문 초록 · 제로 제품DOI · 제로 제품자료 모두 보기",
+        "links": [
+          {
+            "href": "https://science.ytn.co.kr/program/view.php?key=202509051109262147&mcd=0082",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/40902134/?format=pubmed",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.paper"
+          },
+          {
+            "href": "https://doi.org/10.1212/WNL.0000000000214023",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "zero.doi"
+          }
+        ]
+      },
+      {
+        "slide": "toddler-question",
+        "text": "기사·연구자료기사 · 아이의 미디어 이용논문 초록 · 아이의 미디어 이용DOI · 아이의 미디어 이용자료 모두 보기",
+        "links": [
+          {
+            "href": "https://health.chosun.com/site/data/html_dir/2019/04/03/2019040302328.html",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002211712",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.paper"
+          },
+          {
+            "href": "https://doi.org/10.26815/jkcns.2017.25.1.34",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.doi"
+          }
+        ]
+      },
+      {
+        "slide": "toddler-method",
+        "text": "기사·연구자료기사 · 아이의 미디어 이용논문 초록 · 아이의 미디어 이용DOI · 아이의 미디어 이용자료 모두 보기",
+        "links": [
+          {
+            "href": "https://health.chosun.com/site/data/html_dir/2019/04/03/2019040302328.html",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002211712",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.paper"
+          },
+          {
+            "href": "https://doi.org/10.26815/jkcns.2017.25.1.34",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.doi"
+          }
+        ]
+      },
+      {
+        "slide": "revisit",
+        "text": "다시 볼 기사·논문기사 · 아이의 미디어 이용논문 초록 · 아이의 미디어 이용기사 · 아침밥논문 초록 · 아침밥자료 모두 보기",
+        "links": [
+          {
+            "href": "https://health.chosun.com/site/data/html_dir/2019/04/03/2019040302328.html",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002211712",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "toddler.paper"
+          },
+          {
+            "href": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsId=02578086622420696",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.paper"
+          }
+        ]
+      },
+      {
+        "slide": "p-value",
+        "text": "개념 참고ASA · p값 설명상관·인과 교재자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "asa.statement"
+          },
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          }
+        ]
+      },
+      {
+        "slide": "three-claims",
+        "text": "비교할 연구 · 개념 참고논문 초록 · 아침밥논문 · 혼합근무상관·인과 교재자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.paper"
+          },
+          {
+            "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hybrid.paper"
+          },
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          }
+        ]
+      },
+      {
+        "slide": "same-points",
+        "text": "수업용 가상자료 · 개념 참고상관·인과 교재무작위 배정자료 모두 보기",
+        "links": [
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          },
+          {
+            "href": "https://www.povertyactionlab.org/resource/randomization",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "jpal.randomization"
+          }
+        ]
+      },
+      {
+        "slide": "compare-conditions",
+        "text": "수업용 모의실험 · 개념 참고무작위 배정상관·인과 교재자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.povertyactionlab.org/resource/randomization",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "jpal.randomization"
+          },
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          }
+        ]
+      },
+      {
+        "slide": "sampling",
+        "text": "개념 참고표집과 대표성무작위 배정자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.povertyactionlab.org/resource/sampling?lang=en",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "jpal.sampling"
+          },
+          {
+            "href": "https://www.povertyactionlab.org/resource/randomization",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "jpal.randomization"
+          }
+        ]
+      },
+      {
+        "slide": "hybrid",
+        "text": "기사·연구자료기사 · 혼합근무논문 · 혼합근무자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.donga.com/news/It/article/all/20240614/125422800/2",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hybrid.article"
+          },
+          {
+            "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hybrid.paper"
+          }
+        ]
+      },
+      {
+        "slide": "causal-scope",
+        "text": "연구 출처 · 적용 범위 참고기사 · 혼합근무논문 · 혼합근무표집과 대표성자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.donga.com/news/It/article/all/20240614/125422800/2",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hybrid.article"
+          },
+          {
+            "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hybrid.paper"
+          },
+          {
+            "href": "https://www.povertyactionlab.org/resource/sampling?lang=en",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "jpal.sampling"
+          }
+        ]
+      },
+      {
+        "slide": "mice",
+        "text": "기사·연구자료기사 · 생쥐 실험논문 초록 · 생쥐 실험DOI · 생쥐 실험자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.yna.co.kr/view/AKR20250220000300017",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "aspartame.article"
+          },
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/39978336/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "aspartame.paper"
+          },
+          {
+            "href": "https://doi.org/10.1016/j.cmet.2025.01.006",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "aspartame.doi"
+          }
+        ]
+      },
+      {
+        "slide": "generalize",
+        "text": "비교한 연구 · 개념 참고논문 초록 · 생쥐 실험논문 · Facebook 도입표집과 대표성자료 모두 보기",
+        "links": [
+          {
+            "href": "https://pubmed.ncbi.nlm.nih.gov/39978336/",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "aspartame.paper"
+          },
+          {
+            "href": "https://www.aeaweb.org/articles?id=10.1257/aer.20211218",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "facebook.paper"
+          },
+          {
+            "href": "https://www.povertyactionlab.org/resource/sampling?lang=en",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "jpal.sampling"
+          }
+        ]
+      },
+      {
+        "slide": "case-library",
+        "text": "활동 예시 · 전체 사례기사 · 아침밥논문 초록 · 아침밥기사 · 게임논문 · 게임자료 모두 보기",
+        "links": [
+          {
+            "href": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsId=02578086622420696",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.article"
+          },
+          {
+            "href": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002553380",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "breakfast.paper"
+          },
+          {
+            "href": "https://www.segye.com/newsView/20221025515384",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "games.article"
+          },
+          {
+            "href": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2797596",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "games.paper"
+          }
+        ]
+      },
+      {
+        "slide": "my-impact",
+        "text": "수업 질문 · 개념 참고상관·인과 교재질적 연구 · 과정추적자료 모두 보기",
+        "links": [
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          },
+          {
+            "href": "https://polisci.berkeley.edu/sites/default/files/people/u3827/2011%20Collier-Understanding%20Process%20Tracing%20with%20Addendum.pdf",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "collier.paper"
+          }
+        ]
+      },
+      {
+        "slide": "qual-quant",
+        "text": "수업용 예시 · 개념 참고상관·인과 교재질적 연구 · 과정추적자료 모두 보기",
+        "links": [
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          },
+          {
+            "href": "https://polisci.berkeley.edu/sites/default/files/people/u3827/2011%20Collier-Understanding%20Process%20Tracing%20with%20Addendum.pdf",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "collier.paper"
+          }
+        ]
+      },
+      {
+        "slide": "worksheet",
+        "text": "작성 활동 · 개념 참고상관·인과 교재질적 연구 · 과정추적자료 모두 보기",
+        "links": [
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          },
+          {
+            "href": "https://polisci.berkeley.edu/sites/default/files/people/u3827/2011%20Collier-Understanding%20Process%20Tracing%20with%20Addendum.pdf",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "collier.paper"
+          }
+        ]
+      },
+      {
+        "slide": "closing",
+        "text": "마무리 질문 · 개념 참고상관·인과 교재ASA · p값 설명질적 연구 · 과정추적자료 모두 보기",
+        "links": [
+          {
+            "href": "https://miguelhernan.org/whatifbook",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "hernan.book"
+          },
+          {
+            "href": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "asa.statement"
+          },
+          {
+            "href": "https://polisci.berkeley.edu/sites/default/files/people/u3827/2011%20Collier-Understanding%20Process%20Tracing%20with%20Addendum.pdf",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "sourceId": "collier.paper"
+          }
+        ]
+      }
+    ]
+  }
+}

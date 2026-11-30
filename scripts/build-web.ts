@@ -12,9 +12,12 @@ import {
   siteOrigin,
 } from './web-assets';
 import { verifyWebOutput } from './verify-web-output';
+import { externalizeReaderExports } from './reader-exports';
+import { applyDeckWebStyles } from './deck-web-styles';
 import {shareCodeTokens} from './share-code-tokens';
 import {shareWebRuntime} from './share-web-runtime';
 import {dedupeWebHtml} from './dedupe-web-html';
+import {compactSearchIndexes} from './compact-search-index';
 import {validateSourceOnly} from './source-only';
 import {readCollection,verifyCollectionSources,collectionRewrites,collectionFontConsumers} from './pele-collection';
 import {readFontRegistry,validateFontArchives,validateFontManifest,checkFontReceipt} from './font-cdn';
@@ -87,6 +90,10 @@ for (const file of inputs) {
   let content = bytes;
   if (isText(file)) {
     let text = transformText(bytes.toString(), file, manifest);
+    if (file.endsWith('.html')) {
+      text = externalizeReaderExports(text);
+      text = applyDeckWebStyles(text, file, sha(bytes));
+    }
     if (file.endsWith('.md'))
       for (const [source, target] of Object.entries(redirects))
         text = text
@@ -101,6 +108,7 @@ for (const file of inputs) {
   await fs.writeFile(target, content);
   proofs[file] = { sourceHash: sha(bytes), outputHash: sha(content) };
 }
+const searchIndexCompaction=await compactSearchIndexes(output);
 const codeTokenSharing=await shareCodeTokens(output);
 const runtimeSharing=await shareWebRuntime(output);
 for(const file of Object.keys(proofs))proofs[file].outputHash=sha(await fs.readFile(path.join(output,file)));
@@ -153,6 +161,7 @@ await fs.writeFile(
       assetManifestHash: sha(await fs.readFile('content/web-assets.json')),
       runtimeSharing,
       codeTokenSharing,
+      searchIndexCompaction,
       htmlSharing,
       archivalOnly:{files:[...sourceOnly],sourceBytes:sourceOnlyBytes},
     },

@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "bytes": 24264871,
-  "htmlCount": 227,
-  "maxHtmlBytes": 791692,
+  "bytes": 24674440,
+  "htmlCount": 232,
+  "maxHtmlBytes": 972094,
   "pdfFiles": 0,
   "zipFiles": 0,
   "embeddedAssets": 0,
   "localContentImages": 0,
-  "sourceBuildBytes": 852834556,
-  "savedBytes": 828569685,
-  "redirects": 256,
-  "assetManifestHash": "4dc4754abacea54d2da73db74c4f21b2f79d2c2e0d7718b908c2afc3af914446",
+  "sourceBuildBytes": 877063243,
+  "savedBytes": 852388803,
+  "redirects": 290,
+  "assetManifestHash": "91902aa53f0bd4abc702647141bc9cc3bb1eab320981830bc13684855696b346",
   "runtimeSharing": {
-    "assets": 21,
-    "removedBytes": 4494383,
-    "insertedBytes": 1438869,
-    "rawSavingBytes": 3055514
+    "assets": 22,
+    "removedBytes": 4874859,
+    "insertedBytes": 1566131,
+    "rawSavingBytes": 3308728
   },
   "codeTokenSharing": {
     "files": 38,
@@ -23,20 +23,48 @@
     "styles": 8,
     "savedBytes": 634043
   },
+  "searchIndexCompaction": {
+    "version": 2,
+    "files": [
+      {
+        "path": "search-index.json",
+        "entries": 1271,
+        "works": 26,
+        "beforeBytes": 2225555,
+        "afterBytes": 1309504,
+        "savedBytes": 916051,
+        "sourceSha256": "70827fb3439dafea69355fbc320506b2a53c4e744617a84da1e77cf98bc86e8b",
+        "outputSha256": "54e9b300bcaca3209301a5e71de3f60bce931751304cbd818601f0ef756a17aa"
+      },
+      {
+        "path": "en/search-index.json",
+        "entries": 1235,
+        "works": 26,
+        "beforeBytes": 2252294,
+        "afterBytes": 1289478,
+        "savedBytes": 962816,
+        "sourceSha256": "fc8a8819ac2a8a40fb1952a9de3416ae0d868b54024868ab0ffb0cb8eacc20e3",
+        "outputSha256": "e629326c65fcd935c43be8a62bf1cf13be0842689583ec7b9f29fa2bd97f489b"
+      }
+    ],
+    "savedBytes": 1878867
+  },
   "htmlSharing": {
     "aliases": {
+      "/decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
       "/decks/still-working-on-my-topic-2026-10-20/v1.0.0/source-web.html": "/decks/still-working-on-my-topic-2026-10-20/v1.0.0/index.html",
       "/posters/media-school-workshop-20260706/v1/poster.html": "/posters/media-school-workshop-20260706/v1/index.html"
     },
-    "savedBytes": 509281
+    "savedBytes": 1481375
   },
   "archivalOnly": {
     "files": [
       "decks/still-working-on-my-topic-2026-10-20/v1.0.0/source.html",
       "decks/why-research-hypotheses-2026-11-03/v1.0.0/source.html",
       "decks/from-sample-to-population-2026-11-10/v1.0.0/source.html",
-      "decks/p-value-and-hypotheses-2026-11-17/v1.0.0/source.html"
+      "decks/p-value-and-hypotheses-2026-11-17/v1.0.0/source.html",
+      "decks/correlation-vs-causation-2026-12-01/v1.1.0/source.html"
     ],
-    "sourceBytes": 146938681
+    "sourceBytes": 155627466
   }
 }

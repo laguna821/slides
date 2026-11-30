@@ -1,9 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { load } from 'cheerio';
+import { Resvg } from '@resvg/resvg-js';
 import {
   assetKey,
   cleanJson,
+  externalScholarlySources,
+  externalStudentKits,
+  isRemoved,
   replaceData,
+  resolveSvgCssVariables,
   transformText,
   webUrl,
   type Manifest,
@@ -24,6 +30,32 @@ const m: Manifest = {
   },
   paths: { '/images/a.png': 'https://cdn.example/a.png' },
 };
+test('SVG variable aliases, nested fallbacks and fonts become concrete Resvg input', () => {
+  const svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="8" class="pele" ' +
+    'style="--_s:var(--pele-surface,var(--missing,#f3f3f3));font:32px sans-serif;font-family:var(--pele-font,sans-serif)">' +
+    '<style>.pele{--pele-surface:#eef5fb;--pele-font:TestFont}.accent{fill:var(--missing,var(--pele-accent,#007f86))}</style>' +
+    '<rect width="8" height="8" fill="var(--_s)"/><rect x="8" width="8" height="8" class="accent"/></svg>';
+  const resolved = resolveSvgCssVariables(svg);
+  assert(!resolved.includes('var('));
+  assert(resolved.includes('font-family:TestFont'));
+  assert(resolved.includes('font-size:32px'));
+  assert(resolved.includes('font-size="32px"'));
+  const result = new Resvg(resolved, {
+    font: { loadSystemFonts: false },
+  }).render();
+  const pixel = (x: number, y: number) => [
+    ...result.pixels.slice(
+      (y * result.width + x) * 4,
+      (y * result.width + x) * 4 + 4,
+    ),
+  ];
+  assert.deepEqual(pixel(4, 4), [238, 245, 251, 255]);
+  assert.deepEqual(pixel(12, 4), [0, 127, 134, 255]);
+  const fixedSvg =
+    '<svg xmlns="http://www.w3.org/2000/svg"><rect fill="#eef5fb"/></svg>';
+  assert.equal(resolveSvgCssVariables(fixedSvg), fixedSvg);
+});
 test('unregistered embedded assets block publication instead of falling back', () => {
   assert.throws(
     () => replaceData('<img src="data:image/png;base64,bmV3">', m),
@@ -65,6 +97,7 @@ test('PDF metadata and archived downloads do not leak into public catalogues', (
     readingPdf: { url: '/read.pdf' },
     artifacts: [
       { type: 'pdf', url: '/a.pdf' },
+      ...[...externalScholarlySources].map((url) => ({ type: 'pdf', url })),
       { type: 'html', url: '/a.html' },
     ],
     files: { '/a.zip': 'hash', '/a.html': 'hash' },
@@ -73,6 +106,81 @@ test('PDF metadata and archived downloads do not leak into public catalogues', (
     artifacts: [{ type: 'html', url: '/a.html' }],
     files: { '/a.html': 'hash' },
   });
+});
+test('the two original scholarly PDF citations survive HTML source bars and source dialogs', () => {
+  const urls = [
+    'https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf',
+    'https://polisci.berkeley.edu/sites/default/files/people/u3827/2011%20Collier-Understanding%20Process%20Tracing%20with%20Addendum.pdf',
+  ];
+  assert.deepEqual([...externalScholarlySources], urls);
+  const sources = {
+    'asa.statement': { url: urls[0] },
+    'collier.paper': { url: urls[1] },
+  };
+  const links = urls
+    .map(
+      (url, i) =>
+        `<a href="${url}" target="_blank" rel="noopener">Source ${i + 1}</a>`,
+    )
+    .join('');
+  const result = transformText(
+    `<section class="slide"><footer class="slide-sources">${links}</footer></section>` +
+      `<dialog id="lesson-sources-dialog">${links}</dialog>` +
+      `<script id="lesson-data" type="application/json">${JSON.stringify({ sources })}</script>`,
+    'decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html',
+    m,
+  );
+  const $ = load(result);
+  for (const selector of ['.slide-sources a', '#lesson-sources-dialog a']) {
+    assert.deepEqual(
+      $(selector)
+        .map((_, e) => $(e).attr('href'))
+        .get(),
+      urls,
+    );
+    assert.equal($(selector).length, 2);
+    assert(
+      $(selector)
+        .toArray()
+        .every((e) => $(e).attr('target') === '_blank'),
+    );
+  }
+  assert.deepEqual(JSON.parse($('#lesson-data').text()), { sources });
+});
+test('PDF and ZIP removal remains in force outside the four exact external links', () => {
+  const source = [...externalScholarlySources][0];
+  const removed = [
+    'p-valuestatement.pdf',
+    '/asa/files/pdfs/p-valuestatement.pdf',
+    'https://achmage-slides.vercel.app/asa/files/pdfs/p-valuestatement.pdf',
+    '/decks/example/reading.pdf?v=1#page=2',
+    '../slides.PDF',
+    '/downloads/lesson.zip',
+    'archive.ZIP?download=1',
+    'https://www.amstat.org/asa/files/pdfs/another-paper.pdf',
+    'https://other.example/p-valuestatement.pdf',
+    source + '?download=1',
+    source + '#page=1',
+    source.replace('https:', 'http:'),
+    [...externalStudentKits][0] + '?download=1',
+  ];
+  for (const url of removed) assert.equal(isRemoved(url), true, url);
+  for (const url of [...externalScholarlySources, ...externalStudentKits]) {
+    assert.equal(isRemoved(url), false, url);
+  }
+  const html =
+    removed.map((url) => `<a href="${url}">Download</a>`).join('') +
+    [...externalStudentKits]
+      .map((url) => `<a class="student-kit" href="${url}">Student kit</a>`)
+      .join('');
+  const $ = load(transformText(html, 'index.html', m));
+  assert.equal($('a').length, 2);
+  assert.deepEqual(
+    $('a')
+      .map((_, e) => $(e).attr('href'))
+      .get(),
+    [...externalStudentKits],
+  );
 });
 test('unrelated JSON text and arrays remain intact', () => {
   const data = {

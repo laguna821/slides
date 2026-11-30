@@ -94,5 +94,101 @@
     "sha256": "83d5878d02f0179f93c7cbed6202f729da130fa5ee4fd25e273fbcb2757bd021",
     "translatedLines": 5,
     "fontBytes": 29332
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/breakfast-method.svg",
+    "sourceHash": "ed475d348d4be60e6baa5bbf93038263da084babdb6cb7e09dff2cabf6fd8249",
+    "target": "/reading/en/figures/correlation-causation-breakfast-method.svg",
+    "sha256": "51beee7d2e693bc4b784ebce5c26dfe9c35e485f95501fb3d1b3f91751ffea8e",
+    "translatedLines": 12,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/zero-timeline.svg",
+    "sourceHash": "c69724ab2a954b0d15c4c5c24c64859efedfe692f73bb109f96951fd04c4cb5c",
+    "target": "/reading/en/figures/correlation-causation-zero-timeline.svg",
+    "sha256": "80fd3a6067c0a1dcd816bcd76a290ec0f495d00ca10337ec8e525bf9ab03ccde",
+    "translatedLines": 14,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/toddler-method.svg",
+    "sourceHash": "a954de231259cab0c50d188106e85a065bc7aaa5f4ec6f6269ec409451cd4b87",
+    "target": "/reading/en/figures/correlation-causation-toddler-method.svg",
+    "sha256": "5e3325a75338c5b1f30b27e462091bc3d054d50e49cbfcb67cca00e3c04376a9",
+    "translatedLines": 15,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-forward.svg",
+    "sourceHash": "7e66372a1e40cb00e3051f6ad9d24cb3d90cd616c251d57d28ebe0d821d1be80",
+    "target": "/reading/en/figures/correlation-causation-story-forward.svg",
+    "sha256": "48de67de70673bba5dadb52378bf51cccf924090e1bcf7d0f378ecb9da953d1f",
+    "translatedLines": 9,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-reverse.svg",
+    "sourceHash": "5708ea989cc8e78fb1cdc7db34fac93bab42be27fb666b0cea26d29833561e0f",
+    "target": "/reading/en/figures/correlation-causation-story-reverse.svg",
+    "sha256": "db195ebca9f3b6fbd605c2ddaadffe880deec9bf309476ce5082b69bbd8918a1",
+    "translatedLines": 8,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-common.svg",
+    "sourceHash": "90ca7b3133c04ce3df8cc52e75cc98c416b30bb23ca29fbf5ebf4738e6a616c2",
+    "target": "/reading/en/figures/correlation-causation-story-common.svg",
+    "sha256": "d6ae28fff4a1732af28f34f0be0050441e9bd2b40eec9558313edeaa11923397",
+    "translatedLines": 9,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/sampling-assignment.svg",
+    "sourceHash": "f2482e2da738395557a480a04e01f5ec8d447b11edf757b45d1b336903907b4a",
+    "target": "/reading/en/figures/correlation-causation-sampling-assignment.svg",
+    "sha256": "85c27c5c73a305d101aad920e2ebdc833569aca97c34d51ef1ecbefd363395b1",
+    "translatedLines": 13,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/hybrid-method.svg",
+    "sourceHash": "27e13af661b8afc656f7d78ca7c869f1a09aff2e7b147832790e0a10df2b5f78",
+    "target": "/reading/en/figures/correlation-causation-hybrid-method.svg",
+    "sha256": "50b01bc202b059ec1d78fc9d7c2465d5baa690d5c0aadc2daa3742d73d098483",
+    "translatedLines": 14,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/vigen.svg",
+    "sourceHash": "4f91368782e50f2d20fc1603ba7edac05233decd4a433b9978fdd921f7c316ee",
+    "target": "/reading/en/figures/correlation-causation-vigen.svg",
+    "sha256": "c1e476e580d1872ae40177b0e20bf298647c843e761bc9bc4edb7fb6425bcd0d",
+    "translatedLines": 2,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/stories.svg",
+    "sourceHash": "04a4e985dd576eb56f034660f9ea9a301995782373a7a41ea1a9b6af0be94f6a",
+    "target": "/reading/en/figures/correlation-causation-stories.svg",
+    "sha256": "a64203009fa0d27272070eb69bf53d23b45e74f67e32243c26109948d8f2e3ff",
+    "translatedLines": 3,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/simulation.svg",
+    "sourceHash": "2ccb300655497f430e613820ed8885406cda3d055e30106f8a326a0c1fdb9516",
+    "target": "/reading/en/figures/correlation-causation-simulation.svg",
+    "sha256": "10a6fa21cfaa6aef1bf9884ff27b325f492d11155cc9955e5b564ff1ab04277d",
+    "translatedLines": 5,
+    "fontBytes": 39712
+  },
+  {
+    "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/hybrid.svg",
+    "sourceHash": "2c70a550ac5e05c2e464c933c2c21bccb086ce956d5ca95cc7661413a137dfa0",
+    "target": "/reading/en/figures/correlation-causation-hybrid.svg",
+    "sha256": "6a804a5b8a98085da2f106bb3ebc7ee867cca877c5d1093b674d751ac3ee48b7",
+    "translatedLines": 6,
+    "fontBytes": 39712
   }
 ]

@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { load } from 'cheerio';
+import { verifyReaderExportFiles } from './reader-exports';
 import {policy} from '../src/lib/policy';
 import {readFontRegistry,validateFontManifest,checkFontReceipt} from './font-cdn';
 import {readCollection,validateCollection,collectionRewrites} from './pele-collection';
@@ -15,6 +16,7 @@ import {
   regularFiles,
   siteOrigin,
   dataPattern,
+  transformText,
 } from './web-assets';
 export async function verifyWebOutput(root = 'web-dist', sourceRoot = 'dist') {
   const manifest = await readManifest();
@@ -98,19 +100,12 @@ export async function verifyWebOutput(root = 'web-dist', sourceRoot = 'dist') {
         JSON.parse(original('#lesson-data').text()),
         'Interactive lesson data changed: ' + file,
       );
-    if ($('#reader-exports').length) {
-      const payload = JSON.parse($('#reader-exports').text());
-      for (const kind of ['text', 'markdown']) {
-        const url = $('[data-copy-reader="' + kind + '"]').attr('data-url');
-        assert(url?.startsWith('/'), 'Missing reader export URL: ' + file);
-        const expected = await fs.readFile(path.join(root, url!), 'utf8');
-        assert.equal(
-          payload[kind].replaceAll('\r\n', '\n'),
-          expected.replaceAll('\r\n', '\n'),
-          'Reader copy/download mismatch: ' + file + '/' + kind,
-        );
-      }
-    }
+    if (original('#reader-exports').length || $('#reader-exports').length || $('[data-copy-reader]').length)
+      await verifyReaderExportFiles(text, transformText(source, file, manifest), file, async (url) => {
+        const target = path.resolve(root, '.' + url);
+        assert(target.startsWith(path.resolve(root) + path.sep), 'Reader export outside output: ' + file);
+        return fs.readFile(target, 'utf8');
+      });
     for (const e of $('img[src],picture source[src],video[poster]').toArray())
       checkMedia($(e).attr('src') || $(e).attr('poster')!, file);
     for (const e of $('[srcset]').toArray())

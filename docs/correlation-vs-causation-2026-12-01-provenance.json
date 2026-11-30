@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "original": {
+    "filename": "상관과인과_인터랙티브강의.html",
+    "sha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+    "slides": 35,
+    "version": "1.1.0"
+  },
+  "remake": {
+    "packageSha256": "234d5032fb53adb9268cbfee1bd4063ac12179999de5b8621a49e59a6ce15c4b",
+    "engineVersion": "2.2.0",
+    "htmlSha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+    "version": "1.1.0",
+    "slides": 35,
+    "peleVersion": "1.6.0",
+    "ztdChartsVersion": "0.5.0",
+    "sourceLinks": {
+      "slidesWithSources": 35,
+      "directLinks": 93,
+      "uniqueSources": 53
+    }
+  },
+  "adaptation": "The approved standalone HTML is preserved byte for byte. The site build replaces embedded image and font bytes with its verified shared URLs. Original source links, interactive data and slide order remain. Public reading pages present the full lesson and all 13 case analyses. No instructor guide or student responses are included.",
+  "notes": {
+    "state": "none",
+    "publicationMode": "pending-lock",
+    "explanation": "The approved source has a null notes envelope and no authored presenter notes. The existing pending-lock contract applies to this remotely requested upload."
+  },
+  "registration": {
+    "courseDate": "2026-12-01",
+    "registeredAt": "2026-11-30",
+    "week": 13,
+    "basis": "The existing course plan explicitly gives 2026-12-01 as the planned class date, and the lecture is registered according to that plan. Week 13 is calculated from the already registered 2026-11-17 lecture, which is week 11. The class date is not present in the slide HTML. The source verification date 2026-11-27 is retained separately."
+  },
+  "publication": "Prepared for repository publication; final release and deployment verification is recorded in validation/release-review.json and validation/published-baseline.json.",
+  "reading": {
+    "archiveSha256": "d715fb5c69a950bc10e8169d5702bc7cdede25101e9260136847e046ad0bdf9d",
+    "editorialSha256": "48c5525dc97ebc27c9ae91e2e2f277d973cf531cff78b0609f03c61195c6b33c",
+    "sourceWebProjection": {
+      "path": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html",
+      "sha256": "0f23be8d4c3b7dc06eebd735d49c5eef4eb76a770495ff398dc73e2d8bb1ea99",
+      "sourceLeafCount": 1417,
+      "missing": 0
+    },
+    "caseCount": 13,
+    "images": 12
+  },
+  "readingAdaptation": "All public lesson content retained. Editorial headings reorganised into the original nine teaching sections, with one stable unit per slide. Activity form fields become static questions and instructions with a link to the interactive deck. All 13 cases and their limitations remain. No private instructor-guide content or student answers are included. Original standalone HTML bytes are not modified. Reader image URLs are bound to the registered CDN asset records; the binding script checks local source hashes and source-text coverage. Release and production checks are recorded separately by the publishing workflow.",
+  "webDisplayAdaptation": {
+    "registry": "content/deck-web-styles.json",
+    "preservesOriginalHtml": true,
+    "scope": "The Vigen chart height in original-ratio presentation and its footer spacing in phone fit view. No source data, wording, links or presentation engine code changes."
+  },
+  "english": {
+    "translationEntries": 1037,
+    "figures": 12,
+    "evidence": "validation/correlation-causation-content.json",
+    "imageVerification": "validation/correlation-causation-images.json"
+  }
+}

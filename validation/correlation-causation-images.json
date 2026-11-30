@@ -1,0 +1,343 @@
+{
+  "workId": "correlation-vs-causation-2026-12-01",
+  "englishRemoteFigures": {
+    "checkedAt": "2026-11-30T11:07:45.942Z",
+    "scope": "Downloaded each actual public R2 PNG using Node fetch, then checked registered bytes, MIME, SHA-256, and 2x source size. Visual inspection is recorded separately.",
+    "remoteWritesPerformed": false,
+    "results": [
+      {
+        "sourceSvg": "correlation-causation-breakfast-method.svg",
+        "sourceSha256": "51beee7d2e693bc4b784ebce5c26dfe9c35e485f95501fb3d1b3f91751ffea8e",
+        "assetKey": "image/svg+xml:51beee7d2e693bc4b784ebce5c26dfe9c35e485f95501fb3d1b3f91751ffea8e",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036602806-09e44771-b94f-4394-a04c-f8e60c79e323.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "3f59ea177a09cb470b9146b4bba2e7da5313d09a3b01b5b059ddb64329ad08cf",
+        "registeredSha256": "3f59ea177a09cb470b9146b4bba2e7da5313d09a3b01b5b059ddb64329ad08cf",
+        "bytes": 59766,
+        "width": 1446,
+        "height": 496,
+        "expected2xSize": [
+          1446,
+          496
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-breakfast-method-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-zero-timeline.svg",
+        "sourceSha256": "80fd3a6067c0a1dcd816bcd76a290ec0f495d00ca10337ec8e525bf9ab03ccde",
+        "assetKey": "image/svg+xml:80fd3a6067c0a1dcd816bcd76a290ec0f495d00ca10337ec8e525bf9ab03ccde",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036738801-1d4fe68f-ff74-4137-9073-0a75b7e2118c.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "4fcc46f310f86ed0cc7d72e13a74a514e04e371cd1605e0c9d7faad90f2cd7ac",
+        "registeredSha256": "4fcc46f310f86ed0cc7d72e13a74a514e04e371cd1605e0c9d7faad90f2cd7ac",
+        "bytes": 55001,
+        "width": 1446,
+        "height": 368,
+        "expected2xSize": [
+          1446,
+          368
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-zero-timeline-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-toddler-method.svg",
+        "sourceSha256": "5e3325a75338c5b1f30b27e462091bc3d054d50e49cbfcb67cca00e3c04376a9",
+        "assetKey": "image/svg+xml:5e3325a75338c5b1f30b27e462091bc3d054d50e49cbfcb67cca00e3c04376a9",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036725213-04462305-4157-41ed-bfc0-11b3282a2aea.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "08679a12b6cf512d43c1fe81f54d3cb8c540aeb64f3cd6b9fb5dec8079daf979",
+        "registeredSha256": "08679a12b6cf512d43c1fe81f54d3cb8c540aeb64f3cd6b9fb5dec8079daf979",
+        "bytes": 78720,
+        "width": 1484,
+        "height": 592,
+        "expected2xSize": [
+          1484,
+          592
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-toddler-method-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-story-forward.svg",
+        "sourceSha256": "48de67de70673bba5dadb52378bf51cccf924090e1bcf7d0f378ecb9da953d1f",
+        "assetKey": "image/svg+xml:48de67de70673bba5dadb52378bf51cccf924090e1bcf7d0f378ecb9da953d1f",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036699269-cec3cd77-8938-47c9-b999-44dc6890eefc.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "2ec47246007399c27cbaaf44fb33ca5a493e2b6796b637276c2d59c513811d36",
+        "registeredSha256": "2ec47246007399c27cbaaf44fb33ca5a493e2b6796b637276c2d59c513811d36",
+        "bytes": 31844,
+        "width": 882,
+        "height": 440,
+        "expected2xSize": [
+          882,
+          440
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-story-forward-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-story-reverse.svg",
+        "sourceSha256": "db195ebca9f3b6fbd605c2ddaadffe880deec9bf309476ce5082b69bbd8918a1",
+        "assetKey": "image/svg+xml:db195ebca9f3b6fbd605c2ddaadffe880deec9bf309476ce5082b69bbd8918a1",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036712046-e109c7ea-3d78-454e-8321-001a86e757e8.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "c83f4ce7362f7e83940bb19aa3ee73a9eea54c68d8dab019f8a1f0e58873196c",
+        "registeredSha256": "c83f4ce7362f7e83940bb19aa3ee73a9eea54c68d8dab019f8a1f0e58873196c",
+        "bytes": 36085,
+        "width": 954,
+        "height": 440,
+        "expected2xSize": [
+          954,
+          440
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-story-reverse-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-story-common.svg",
+        "sourceSha256": "d6ae28fff4a1732af28f34f0be0050441e9bd2b40eec9558313edeaa11923397",
+        "assetKey": "image/svg+xml:d6ae28fff4a1732af28f34f0be0050441e9bd2b40eec9558313edeaa11923397",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036686111-32e5c7a4-9a4b-4742-b8f7-206a236e88b5.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "b064282d8d4a80b0d347be40c5c327f40cb55ad6424e42ecb34a541b886f3465",
+        "registeredSha256": "b064282d8d4a80b0d347be40c5c327f40cb55ad6424e42ecb34a541b886f3465",
+        "bytes": 39688,
+        "width": 812,
+        "height": 680,
+        "expected2xSize": [
+          812,
+          680
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-story-common-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-sampling-assignment.svg",
+        "sourceSha256": "85c27c5c73a305d101aad920e2ebdc833569aca97c34d51ef1ecbefd363395b1",
+        "assetKey": "image/svg+xml:85c27c5c73a305d101aad920e2ebdc833569aca97c34d51ef1ecbefd363395b1",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036645051-e4e0ce3b-7b3d-45db-81d1-097dbc17357b.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "8068d60111d5e04576760de5edf14d1b6a38144704b5de811daabee1d0265ad4",
+        "registeredSha256": "8068d60111d5e04576760de5edf14d1b6a38144704b5de811daabee1d0265ad4",
+        "bytes": 69651,
+        "width": 2050,
+        "height": 550,
+        "expected2xSize": [
+          2050,
+          550
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-sampling-assignment-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-hybrid-method.svg",
+        "sourceSha256": "50b01bc202b059ec1d78fc9d7c2465d5baa690d5c0aadc2daa3742d73d098483",
+        "assetKey": "image/svg+xml:50b01bc202b059ec1d78fc9d7c2465d5baa690d5c0aadc2daa3742d73d098483",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036616823-c2770d75-7ead-4c0d-be97-6bc20b48c81f.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "3fe3c231284f4b63fb75ebce607e053feb93886dbaf67c473c186f12cc89636c",
+        "registeredSha256": "3fe3c231284f4b63fb75ebce607e053feb93886dbaf67c473c186f12cc89636c",
+        "bytes": 67557,
+        "width": 1776,
+        "height": 478,
+        "expected2xSize": [
+          1776,
+          478
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-hybrid-method-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-vigen.svg",
+        "sourceSha256": "c1e476e580d1872ae40177b0e20bf298647c843e761bc9bc4edb7fb6425bcd0d",
+        "assetKey": "image/svg+xml:c1e476e580d1872ae40177b0e20bf298647c843e761bc9bc4edb7fb6425bcd0d",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796035375660-d62763d6-8c23-40f6-a028-47a9a5d8d431.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "8a35a716b64fac715a14903641e4d118f34f94da2b676e6de91861bead05091e",
+        "registeredSha256": "8a35a716b64fac715a14903641e4d118f34f94da2b676e6de91861bead05091e",
+        "bytes": 46526,
+        "width": 1360,
+        "height": 684,
+        "expected2xSize": [
+          1360,
+          684
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-vigen-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-stories.svg",
+        "sourceSha256": "a64203009fa0d27272070eb69bf53d23b45e74f67e32243c26109948d8f2e3ff",
+        "assetKey": "image/svg+xml:a64203009fa0d27272070eb69bf53d23b45e74f67e32243c26109948d8f2e3ff",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036673116-a4991fa3-67f3-4852-b9c5-4f752da4f354.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "f249dd924b80bb789676b9e60c074e49d1110d1e2f20eb5898db3037eb34d690",
+        "registeredSha256": "f249dd924b80bb789676b9e60c074e49d1110d1e2f20eb5898db3037eb34d690",
+        "bytes": 31746,
+        "width": 1360,
+        "height": 684,
+        "expected2xSize": [
+          1360,
+          684
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-stories-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-simulation.svg",
+        "sourceSha256": "10a6fa21cfaa6aef1bf9884ff27b325f492d11155cc9955e5b564ff1ab04277d",
+        "assetKey": "image/svg+xml:10a6fa21cfaa6aef1bf9884ff27b325f492d11155cc9955e5b564ff1ab04277d",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036659769-ed1531dc-d488-4c2c-a3b2-087a0e5f3a1a.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "f62f9c5303328cd78b09104efd4ea10cde81125eff0a4b15fd7ee07ced6c282b",
+        "registeredSha256": "f62f9c5303328cd78b09104efd4ea10cde81125eff0a4b15fd7ee07ced6c282b",
+        "bytes": 14229,
+        "width": 1360,
+        "height": 444,
+        "expected2xSize": [
+          1360,
+          444
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-simulation-remote@2x.png",
+        "registeredHashMatches": true
+      },
+      {
+        "sourceSvg": "correlation-causation-hybrid.svg",
+        "sourceSha256": "6a804a5b8a98085da2f106bb3ebc7ee867cca877c5d1093b674d751ac3ee48b7",
+        "assetKey": "image/svg+xml:6a804a5b8a98085da2f106bb3ebc7ee867cca877c5d1093b674d751ac3ee48b7",
+        "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796036630902-56ca440a-28cb-4c5a-898d-3cca6555a876.png",
+        "httpStatus": 200,
+        "contentType": "image/png",
+        "sha256": "cee14dacef8657689f07d545ecad64c92f7faf520170df77e1496c7393be0c18",
+        "registeredSha256": "cee14dacef8657689f07d545ecad64c92f7faf520170df77e1496c7393be0c18",
+        "bytes": 16468,
+        "width": 1360,
+        "height": 464,
+        "expected2xSize": [
+          1360,
+          464
+        ],
+        "localPng": "figures/remote-previews/correlation-causation-hybrid-remote@2x.png",
+        "registeredHashMatches": true
+      }
+    ]
+  },
+  "sourceSvgHashes": {
+    "sourceHtmlSha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+    "externalSvgCount": 16,
+    "embeddedSvgUniqueCount": 18,
+    "allExternalHashesPresentInHtml": true,
+    "files": [
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/breakfast-method-mobile.svg",
+        "sha256": "d4d4487e5b20cfbd4deaf3c8ed4f1cf647b06a2ceea390e821feeeb5e5a216af",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/breakfast-method.svg",
+        "sha256": "ed475d348d4be60e6baa5bbf93038263da084babdb6cb7e09dff2cabf6fd8249",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/hybrid-method-mobile.svg",
+        "sha256": "71e7f606f9da7fd3a6cd2e0255052e1bb989e536ad014ff3cfe1420cbce31ef7",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/hybrid-method.svg",
+        "sha256": "27e13af661b8afc656f7d78ca7c869f1a09aff2e7b147832790e0a10df2b5f78",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/sampling-assignment-mobile.svg",
+        "sha256": "323ad0c2a4d1fd47cbbc2b6d9604e21b8ea6639aa8d2a75a1796df69a043ac10",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/sampling-assignment.svg",
+        "sha256": "f2482e2da738395557a480a04e01f5ec8d447b11edf757b45d1b336903907b4a",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-common-mobile.svg",
+        "sha256": "d0b8ae040d709e35a9c8b533f78d57afd07834af653057aeb0050a4cd25eeb31",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-common.svg",
+        "sha256": "90ca7b3133c04ce3df8cc52e75cc98c416b30bb23ca29fbf5ebf4738e6a616c2",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-forward-mobile.svg",
+        "sha256": "d602cde008f32315c7149b564ba01e67b80a3d78c21d513e2b4dbef0f1d8b518",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-forward.svg",
+        "sha256": "7e66372a1e40cb00e3051f6ad9d24cb3d90cd616c251d57d28ebe0d821d1be80",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-reverse-mobile.svg",
+        "sha256": "74da340ac710d0359c2e3bb3be1d493f4f3e0124db163a066a90062a2f7bafc3",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-reverse.svg",
+        "sha256": "5708ea989cc8e78fb1cdc7db34fac93bab42be27fb666b0cea26d29833561e0f",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/toddler-method-mobile.svg",
+        "sha256": "58e5eaa78ae6d52b7ec28a1717883348bf650fce6014c524cdd467c2ecea78fb",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/toddler-method.svg",
+        "sha256": "a954de231259cab0c50d188106e85a065bc7aaa5f4ec6f6269ec409451cd4b87",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/zero-timeline-mobile.svg",
+        "sha256": "2f9f65a90a7ccf46437a87390c1ff837a0ca5edbedb5ff0c452fa392aa7ff9b9",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      },
+      {
+        "file": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/zero-timeline.svg",
+        "sha256": "c69724ab2a954b0d15c4c5c24c64859efedfe692f73bb109f96951fd04c4cb5c",
+        "matchesEmbeddedHtml": true,
+        "hasCssVariables": true
+      }
+    ]
+  },
+  "rasterization": "Exact embedded font, concrete CSS variables and root font properties, 2x PNG; source SVG and HTML preserved."
+}

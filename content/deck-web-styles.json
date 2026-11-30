@@ -1,0 +1,14 @@
+[
+  {
+    "file": "decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
+    "sourceSha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+    "stylesheet": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/web-layout.css",
+    "reason": "Keep the Vigen plot, caption and all source links fully visible in the original 16:9 presentation and phone fit view."
+  },
+  {
+    "file": "decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html",
+    "sourceSha256": "0f23be8d4c3b7dc06eebd735d49c5eef4eb76a770495ff398dc73e2d8bb1ea99",
+    "stylesheet": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/web-layout.css",
+    "reason": "Keep the Vigen plot, caption and all source links fully visible in the original 16:9 presentation and phone fit view."
+  }
+]

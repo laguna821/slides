@@ -1,12 +1,13 @@
-import {ui} from '../lib/locale-client';
+import {ui,isEnglish} from '../lib/locale-client';
+import {createReaderExportLoader} from '../lib/reader-exports';
 const body = document.querySelector<HTMLElement>('#reader-body');
 const status = document.querySelector<HTMLElement>('.reader-status');
 let noticeTimer: ReturnType<typeof setTimeout>;
-function notice(s: string) {
+function notice(s: string, duration = 3500) {
   if (status) {
     status.textContent = s;
     clearTimeout(noticeTimer);
-    noticeTimer = setTimeout(() => (status.textContent = ''), 3500);
+    noticeTimer = setTimeout(() => (status.textContent = ''), duration);
   }
 }
 const fallback = document.querySelector<HTMLDialogElement>(
@@ -25,20 +26,30 @@ async function copy(text: string) {
 document
   .querySelector('[data-close-copy]')
   ?.addEventListener('click', () => fallback.close());
-document
-  .querySelectorAll<HTMLButtonElement>('[data-copy-reader]')
-  .forEach((b) =>
+const inlineExports = document.querySelector('#reader-exports')?.textContent;
+const readExport = createReaderExportLoader(inlineExports);
+const copyButtons = document.querySelectorAll<HTMLButtonElement>('[data-copy-reader]');
+copyButtons.forEach((b) => {
+    // Warm the two existing files while online. Keep the result in memory so
+    // copying on this open page also works after the connection is lost.
+    if (!inlineExports?.trim())
+      void readExport(b.dataset.copyReader || '', b.dataset.url).catch(() => {});
     b.addEventListener('click', async () => {
+      b.disabled = true;
+      b.setAttribute('aria-busy', 'true');
       try {
-        const exports = JSON.parse(document.querySelector('#reader-exports')?.textContent || '{}');
-        const value = exports[b.dataset.copyReader!];
-        if (typeof value !== 'string') throw Error('Missing reading export');
+        notice(isEnglish() ? 'Loading the text to copy.' : '복사할 본문을 불러오는 중입니다.');
+        const value = await readExport(b.dataset.copyReader || '', b.dataset.url);
+        notice('');
         await copy(value);
       } catch {
-        notice(ui('본문을 불러오지 못했습니다. Markdown 저장을 이용해 주세요.'));
+        notice(isEnglish() ? 'Could not load the text. Check your connection and try again, or use Save Markdown.' : '본문을 불러오지 못했습니다. 연결을 확인한 뒤 다시 시도하거나 Markdown 저장을 이용해 주세요.', 7000);
+      } finally {
+        b.disabled = false;
+        b.removeAttribute('aria-busy');
       }
-    }),
-  );
+    });
+  });
 
 const backdrop = document.querySelector<HTMLElement>('.reader-backdrop')!;
 let opener: HTMLElement | null = null,

@@ -75,3 +75,39 @@ SVG 글꼴 검증: 변수 글꼴의 750 등 비표준 굵기는 정확한 정적
 소유자 지시(2026-11-09, 세션 d84382cc-a386-4a0d-a01c-033cca6a0604): “야 그걸 왜 일일히 또 대조해 패스하고 빨리 등록해”. `assets:sync`는 이미지를 올리거나 처음 등록할 때 공개 주소에서 받아 SHA256·크기·형식을 대조하고 `verifiedAt`을 남긴다. 이후 실행에서는 `verifiedAt`이 있는 이미지를 다시 내려받지 않고 그 대조를 이어받으며, `validation/asset-verification.json`에 새로 받은 수와 이어받은 수를 구분해 기록한다. 전체 재대조가 필요하면 `npx tsx scripts/assets-sync.ts --full`을 쓴다. r2.dev가 한 요청을 오래 붙잡는 경우가 있어 공개 주소 GET은 시간 초과·네트워크 오류에 한해 두 번 더 시도한다(HTTP 오류는 재시도하지 않음).
 
 같은 지시를 공용 폰트에도 적용한다. `fonts:publish`는 `validation/font-cdn-verification.json`이 지금 등록부(`content/font-cdn.json`)를 그대로 덮을 때(등록부 해시 일치·누락 0·모든 폰트와 CSS/라이선스 파일 기록, 즉 `fonts:check`의 영수증 검사 통과) 공개 폰트를 다시 내려받지 않고 그 확인을 이어받는다. 같은 날 바뀌지 않은 폰트 8개를 매번 전부 받다가 workers.dev 응답 한 건이 60초를 넘겨 업로드 준비 전체가 멈췄다(2MB 한 개에 약 9초). 새 폰트나 바뀐 등록부는 지금처럼 누락분 배포 뒤 전체 공개 응답을 확인하고, `npx tsx scripts/fonts-cli.ts publish --full`이나 `npm run fonts:verify`는 언제나 전체를 다시 받는다. 업로드와 자산 등록 규칙은 바뀌지 않는다.
+
+## 6.7.1 · 상관과 인과 강의의 외부 학술 출처 링크
+
+2026-11-30 게시 요청은 `correlation-vs-causation-2026-12-01` 강의의 모든 장에서 클릭할 수 있는 원본 출처를 보존한다는 사용자 지시를 이어받는다. 웹 파생본의 PDF 링크 제거가 장별 출처 줄에서 ASA 성명과 Collier 논문의 링크까지 지우지 않도록, 다음 두 **정확한 외부 URL**만 `scripts/web-assets.ts`의 `externalScholarlySources`에 등록한다.
+
+- ASA 성명 원문: https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf
+- Collier 논문과 보충판 원문: https://polisci.berkeley.edu/sites/default/files/people/u3827/2011%20Collier-Understanding%20Process%20Tracing%20with%20Addendum.pdf
+
+이 결정은 원문을 다른 문서나 소개 페이지로 바꾸지 않고, 장별 출처 줄과 출처 대화창에서 같은 원문 주소를 여는 데 한정한다. 원본 HTML과 공개 입력 HTML의 바이트 및 출처 데이터는 그대로 보존한다. 호스트 전체, 경로 접두사, 쿼리 문자열·fragment가 덧붙은 변형 URL은 허용하지 않는다.
+
+PDF·ZIP 파일 자체를 `web-dist`에 넣거나 새 다운로드 산출물로 등록하는 것은 계속 금지한다. 로컬 PDF·ZIP 링크와 일반 외부 PDF·ZIP 링크의 제거, PDF 산출물 메타데이터 제외, 기존 용량·자산·게시 검사는 유지한다. 기존 학생용 ZIP 링크 두 개의 허용 범위도 바꾸지 않는다. `tests/web-assets.test.ts`에서 두 학술 원문 링크의 HTML 보존과 그 밖의 PDF·ZIP 제거를 함께 검사한다.
+
+
+### 6.7.1 추가: SVG 색상 변수와 글꼴 크기 보존
+
+상관관계·인과관계 강의의 Pele 그림을 PNG로 옮길 때, Resvg가 CSS 변수와 루트 글꼴 크기를 적용하지 않아 색과 글자가 달라지는 현상을 확인했다. 변환 직전에 SVG 루트에 선언된 변수와 대체값을 실제 값으로 풀고, 같은 글꼴 크기·family를 SVG 속성에도 명시한다. 원본 SVG와 독립 HTML의 바이트는 보존한다.
+
+새 그림에는 이 변환을 적용한다. 이미 검토된 과거 그림은 자동으로 다시 올리지 않는다. 이번 강의의 기존 그림 16개만 `npm run assets:sync -- --refresh-svg-css-vars=validation/correlation-causation-raster-refresh.json`으로 갱신하며, 변환 기록에는 `css-vars-v1`을 붙인다. 갱신 뒤에는 원본에서 `source-web.html`과 읽기 자료의 이미지 주소를 다시 연결하고 실제 PNG의 색상·글자·크기를 확인한다.
+
+
+### 6.7.1 추가: 검색 파일의 공통 정보 공유
+
+검수용 `dist/search-index.json`과 `dist/en/search-index.json`은 기존 v1 형식으로 보존한다. 실제 배포용 `web-dist`의 두 검색 파일에서만 작품별로 반복되는 정보를 한 번 저장하는 v2 형식을 사용한다. 모든 문단 항목·본문·필드 값·항목 순서와 기존 검색 파일 주소는 유지한다.
+
+검색 클라이언트는 v1과 v2를 모두 읽고, v2를 기존 `SearchEntry[]`와 같은 배열로 복원한 뒤 기존 검색 알고리즘을 실행한다. 빌드에서는 저장 후 복원한 모든 항목을 원본과 대조하며 값·필드·순서가 다르면 실패한다. 검색어·태그·복합 필터·정렬에 따른 결과 점수·발췌문·문단 주소·순서도 회귀검사한다.
+
+작품 소개나 본문을 축약하거나 검색 대상에서 제외하는 방식으로 용량을 줄이지 않는다. 파일별 크기, 절감량, 입력·출력 해시는 `validation/storage-report.json`의 `searchIndexCompaction`에 기록한다.
+
+
+### 6.7.1 추가: 읽기 복사용 전문과 웹 표시 보완
+
+원본 `dist`의 읽기 HTML에는 일반 텍스트와 Markdown 전문을 계속 보존한다. `web-dist`에서는 중복 JSON 본문만 비우고, 복사 버튼이 이미 제공하던 `read.txt`·`read.md`의 같은 내용을 사용한다. 검증기는 원본 내장 값과 배포 파일을 대조하며, 본문이나 다운로드 주소가 달라지면 실패한다. 목차·본문·인쇄 스타일·기존 다운로드 주소는 바꾸지 않는다.
+
+읽기 화면을 열 때 두 파일을 미리 받고 현재 페이지 메모리에 보관한다. 받은 뒤 연결이 끊겨도 그 페이지에서 복사할 수 있다. 처음부터 파일을 받지 못하면 연결 확인과 재시도 안내를 표시한다. 복사 권한이 없을 때는 기존 직접 선택 대화창을 사용한다.
+
+배포 환경에서만 발생하거나 드러난 장표의 표시 문제는 `content/deck-web-styles.json`에 대상 HTML의 정확한 원본 해시와 별도 CSS를 등록하여 고친다. 원본 HTML·발표 엔진·문장·자료·링크는 보존하고, 원본 해시가 바뀌면 같은 CSS를 자동 적용하지 않는다. 이번 Vigen 장표의 16:9 그래프와 휴대폰 하단 출처 간격은 이 방식으로 검토한다.

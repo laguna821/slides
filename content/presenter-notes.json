@@ -254,5 +254,24 @@
       "sha256": "ae7c1b4b929545ffb16c1801213461c0632e7b52a713d4c77aeb4367244f48e2",
       "notesState": "absent"
     }
+  ],
+  "pendingLock": [
+    {
+      "workId": "correlation-vs-causation-2026-12-01",
+      "url": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
+      "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/source.html",
+      "sourceSha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+      "sha256": "6712c85ee6d94bb70ca4e05781eee18b2fc4dd5bf26adafc6da67ef00549094e",
+      "notesState": "none",
+      "enginePackageSha256": "234d5032fb53adb9268cbfee1bd4063ac12179999de5b8621a49e59a6ce15c4b",
+      "provenance": "docs/correlation-vs-causation-2026-12-01-provenance.json",
+      "ownerDecision": {
+        "quote": "그러면 지금 슬라이드를\nhttps://achmage-slides.vercel.app/ \n내 포트폴리오 사이트와 연동된 깃허브 slides의 규약에 맞게 업로드 해",
+        "sessionId": "6b093d9a-6798-83ec-98a3-dfa3203350b3",
+        "at": "2026-11-30T10:38:21.847723+00:00",
+        "timeBasis": "Request captured in this working session; this is the record creation time, not a reconstructed message timestamp.",
+        "scope": "Publish the existing note-free lecture under the current repository contract."
+      }
+    }
   ]
 }

@@ -2,38 +2,82 @@
 
 상태: **approved**
 
-- 정책: 6.7.0
+- 정책: 6.7.1
 - 서체: Achmage SameTone 1.000 Full /100–900
 - 언어: 한국어와 영어 동시
-- 변경 파일: 23개
-- 배포 입력 해시: `9d18d18c50567b5bc5641490162e9d6c2b59e226684052a564005509723479ea`
+- 변경 파일: 67개
+- 배포 입력 해시: `1c80be2a4e3454cda97e0a6b1ae4aba3139c81e3ba95efa0205257efee61f570`
 - 검토: 통과
 - 사용자 확인: 현재 해시와 일치
 
 ## 변경 파일
 
-- `content/editorial/p-value-and-hypotheses-2026-11-17.json`
-- `content/editorial/p-value-and-hypotheses-2026-11-17.md`
+- `content/deck-web-styles.json`
+- `content/editorial/correlation-vs-causation-2026-12-01.json`
+- `content/editorial/correlation-vs-causation-2026-12-01.md`
 - `content/i18n/en.json`
+- `content/i18n/figure-manifest.json`
+- `content/i18n/figures.json`
 - `content/presenter-notes.json`
+- `content/reading/correlation-vs-causation-2026-12-01.md`
 - `content/reading/manifest.json`
-- `content/reading/p-value-and-hypotheses-2026-11-17.md`
+- `content/site-policy.json`
 - `content/web-assets.json`
 - `content/web-source-only.json`
 - `content/works.json`
-- `docs/PRESENTER-NOTES-CONTRACT.md`
-- `docs/p-value-and-hypotheses-2026-11-17-provenance.json`
-- `docs/p-value-and-hypotheses-2026-11-17-publication.md`
-- `public/decks/p-value-and-hypotheses-2026-11-17/v1.0.0/index.html`
-- `public/decks/p-value-and-hypotheses-2026-11-17/v1.0.0/source-web.html`
-- `public/decks/p-value-and-hypotheses-2026-11-17/v1.0.0/source.html`
-- `public/images/p-value-and-hypotheses-2026-11-17.png`
-- `scripts/complete-p-value-english.ts`
-- `scripts/finalize-p-value-review.ts`
-- `scripts/notes-contract.ts`
-- `scripts/register-p-value-lecture.ts`
-- `scripts/source-only.ts`
-- `tests/notes-contract.test.ts`
+- `docs/STORAGE-CONTRACT.md`
+- `docs/correlation-vs-causation-2026-12-01-provenance.json`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/hybrid.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/simulation.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/stories.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/vigen.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/breakfast-method-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/breakfast-method.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/hybrid-method-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/hybrid-method.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/sampling-assignment-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/sampling-assignment.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-common-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-common.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-forward-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-forward.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-reverse-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-reverse.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/toddler-method-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/toddler-method.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/zero-timeline-mobile.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/zero-timeline.svg`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/source.html`
+- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/web-layout.css`
+- `public/images/correlation-vs-causation-2026-12-01.png`
+- `public/reading/en/figures/correlation-causation-breakfast-method.svg`
+- `public/reading/en/figures/correlation-causation-hybrid-method.svg`
+- `public/reading/en/figures/correlation-causation-hybrid.svg`
+- `public/reading/en/figures/correlation-causation-sampling-assignment.svg`
+- `public/reading/en/figures/correlation-causation-simulation.svg`
+- `public/reading/en/figures/correlation-causation-stories.svg`
+- `public/reading/en/figures/correlation-causation-story-common.svg`
+- `public/reading/en/figures/correlation-causation-story-forward.svg`
+- `public/reading/en/figures/correlation-causation-story-reverse.svg`
+- `public/reading/en/figures/correlation-causation-toddler-method.svg`
+- `public/reading/en/figures/correlation-causation-vigen.svg`
+- `public/reading/en/figures/correlation-causation-zero-timeline.svg`
+- `scripts/assets-sync.ts`
+- `scripts/build-web.ts`
+- `scripts/compact-search-index.ts`
+- `scripts/deck-web-styles.ts`
+- `scripts/reader-exports.ts`
+- `scripts/verify-web-output.ts`
+- `scripts/web-assets.ts`
+- `src/lib/reader-exports.ts`
+- `src/lib/search.ts`
+- `src/scripts/archive.ts`
+- `src/scripts/reader.ts`
+- `tests/reader-exports.test.ts`
+- `tests/search-index-compaction.test.ts`
+- `tests/web-assets.test.ts`
 - `vercel.json`
 
 ## 확인할 결과
@@ -63,5 +107,6 @@
 - 한 벌의 판단 · 디렉팅 재제작 · 한국어 `/motion/tailoring-director/` · 영어 `/en/motion/tailoring-director/`
 - 빛이 기억이 되는 순간 · 한국어 `/motion/light-memory/` · 영어 `/en/motion/light-memory/`
 - 첫 음이 울리기까지 · 한국어 `/motion/before-the-first-note/` · 영어 `/en/motion/before-the-first-note/`
+- 상관관계와 인과관계는 다르다. 다 아시죠? · 한국어 `/talks/correlation-vs-causation-2026-12-01/` · 영어 `/en/talks/correlation-vs-causation-2026-12-01/` · 양언어 웹 읽기/Markdown 포함
 
 Vercel 미리보기 주소는 해당 커밋의 배포 결과를 확인해 함께 제시합니다. 인증 보호로 확인하지 못한 항목은 미검증으로 표시합니다. 사용자 확인 후 승인 영수증을 기록하고 운영 배포·실제 응답 검증까지 진행합니다.

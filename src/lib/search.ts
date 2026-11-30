@@ -15,6 +15,74 @@ export type SearchEntry = HomeSearchEntry & {
   segmentKind?: string;
   hasPoster?: boolean;
 };
+export type CompactSearchIndex = {
+  version: 2;
+  bases: Record<string, unknown>[];
+  entries: [number, Record<string, unknown>][];
+};
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  value !== null && typeof value === 'object' && !Array.isArray(value);
+const owns = (value: object, key: string) =>
+  Object.prototype.hasOwnProperty.call(value, key);
+
+/** Store repeated metadata once; keep every entry, field and original position. */
+export function compactSearchIndex(entries: readonly SearchEntry[]): CompactSearchIndex {
+  const workIndexes = new Map<string, number>();
+  const groups: SearchEntry[][] = [];
+  for (const entry of entries) {
+    let index = workIndexes.get(entry.workId);
+    if (index === undefined) {
+      index = groups.length;
+      workIndexes.set(entry.workId, index);
+      groups.push([]);
+    }
+    groups[index].push(entry);
+  }
+  const bases = groups.map((group) =>
+    Object.fromEntries(
+      Object.entries(group[0]).filter(([key, value]) => {
+        const encoded = JSON.stringify(value);
+        return group.every((entry) =>
+          owns(entry, key) && JSON.stringify((entry as unknown as Record<string, unknown>)[key]) === encoded,
+        );
+      }),
+    ),
+  );
+  return {
+    version: 2,
+    bases,
+    entries: entries.map((entry) => {
+      const index = workIndexes.get(entry.workId)!;
+      return [index, Object.fromEntries(Object.entries(entry).filter(([key]) => !owns(bases[index], key)))];
+    }),
+  };
+}
+
+/** Both archived v1 and deployed v2 payloads become the same search input. */
+export function readSearchIndex(payload: unknown): SearchEntry[] {
+  if (!isRecord(payload) || !Array.isArray(payload.entries))
+    throw Error('Invalid search index');
+  const entry = (value: unknown): SearchEntry => {
+    if (!isRecord(value) ||
+      !['slug', 'title', 'docType', 'frontmatterText', 'plainBody', 'workId', 'href', 'kind', 'year', 'course'].every(key => typeof value[key] === 'string') ||
+      !['outputs', 'frontmatterTags', 'inlineTags', 'topics'].every(key => Array.isArray(value[key])) ||
+      typeof value.originalOrder !== 'number')
+      throw Error('Invalid search entry');
+    return value as SearchEntry;
+  };
+  if (payload.version === 1) return payload.entries.map(entry);
+  if (payload.version !== 2 || !Array.isArray(payload.bases) || !payload.bases.every(isRecord))
+    throw Error('Unsupported search index version');
+  const bases = payload.bases;
+  return payload.entries.map((row: unknown) => {
+    if (!Array.isArray(row) || row.length !== 2 || !Number.isInteger(row[0]) || row[0] < 0 || row[0] >= bases.length || !isRecord(row[1]))
+      throw Error('Invalid compact search entry');
+    // JSON parsing originally gives each entry its own metadata arrays/objects.
+    // Keep that independence when restoring shared metadata.
+    const base = JSON.parse(JSON.stringify(bases[row[0]]));
+    return entry({ ...base, ...row[1] });
+  });
+}
 export type Filters = {
   resource?: string;
   q: string;

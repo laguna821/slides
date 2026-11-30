@@ -1358,5 +1358,65 @@
     ],
     "resourceIds": [],
     "provenance": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_I._Molto_allegro_(Musopen_Symphony).flac"
+  },
+  {
+    "id": "correlation-vs-causation-2026-12-01",
+    "slug": "correlation-vs-causation-2026-12-01",
+    "title": "상관관계와 인과관계는 다르다. 다 아시죠?",
+    "summary": "델라웨어 투표와 그린란드 연료의 엉뚱한 상관관계에서 출발해, 실제 기사 13개와 원연구를 비교하는 35장 강의입니다. 같은 점에 다른 설명을 붙이고 가상 학생의 배정을 바꾸어 본 뒤, 자기 연구의 주장을 여섯 줄로 다시 씁니다.",
+    "date": "2026-12-01",
+    "registeredAt": "2026-11-30",
+    "kind": "lecture",
+    "topics": [
+      "연구방법론",
+      "상관관계",
+      "인과추론",
+      "미디어 리터러시"
+    ],
+    "visibility": "listed",
+    "seo": "index",
+    "status": "selected",
+    "poster": "/images/correlation-vs-causation-2026-12-01.png",
+    "posterAlt": "상관관계와 인과관계는 다르다. 다 아시죠? — 강의 첫 화면",
+    "audience": "기사와 논문에서 상관관계와 인과 주장을 구분하고, 자기 연구가 보여주는 범위를 정확하게 말하려는 대학원생",
+    "takeaways": [
+      "기사 제목과 원연구의 비교 방법을 대조해, 자료가 보여준 것과 내가 덧붙인 인과 주장을 구분합니다.",
+      "같은 상관관계에 가능한 다른 설명을 떠올리고, 무작위 표집과 무작위 배정의 역할을 구분합니다.",
+      "실험·자연실험·관찰연구의 근거와 적용 범위를 살펴 자기 연구의 주장을 여섯 줄로 씁니다."
+    ],
+    "event": "한림대학교 미디어스쿨 대학원 · 커뮤니케이션조사방법론 II · 2026년 12월 1일",
+    "body": "“상관관계와 인과관계는 다르다.” 말로는 쉽지만 건강이나 자녀 교육 기사를 읽을 때도 같은 기준을 쓰고 있을까요? 델라웨어의 민주당 대선 후보 득표율과 그린란드의 제트 연료 사용량을 비교한 그래프로 시작해, 제로 제품·아침밥·아이의 미디어 이용 등 실제 기사와 연구방법을 나란히 읽습니다.\n\n한림대학교 미디어스쿨 대학원 「커뮤니케이션조사방법론 II」 13주차 강의입니다. 35장 안에 기사 13개의 연구방법·해석·남는 질문을 담았습니다. 제목을 읽은 직후의 판단과 원연구를 읽은 뒤의 판단을 비교하고, 무작위 배정·자연실험·관찰연구가 각각 어떤 근거를 주는지 살펴봅니다.\n\n같은 점에 세 가지 설명을 붙이는 산점도와 가상 학생 60명을 나누는 배정 체험을 포함합니다. 이 두 활동의 점과 점수는 수업용 가상자료입니다. 실제 연구의 관측값과 구분해 표시하며, 마지막에는 자기 연구의 주장과 근거를 여섯 줄로 적습니다.\n\n한국어 발표 슬라이드와 한국어·영어 전체 읽기를 제공합니다. 각 장에서 기사·논문·개념 참고자료를 열 수 있습니다.",
+    "course": {
+      "id": "communication-research-methods-ii-2026-2",
+      "title": "커뮤니케이션조사방법론 II",
+      "term": "2026학년도 2학기",
+      "week": 13
+    },
+    "artifacts": [
+      {
+        "id": "correlation-causation-lecture-html",
+        "type": "html",
+        "role": "slides",
+        "url": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
+        "label": "강의 슬라이드 · 한국어 35장",
+        "version": "1.1.0",
+        "modes": [
+          "present",
+          "read"
+        ]
+      }
+    ],
+    "mediaIds": [],
+    "resourceIds": [],
+    "htmlSource": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html",
+    "reader": {
+      "version": "2.0.0",
+      "source": "content/reading/correlation-vs-causation-2026-12-01.md",
+      "sourceVersion": "1.1.0 · 2026-12-01",
+      "manifest": "content/reading/manifest.json",
+      "editorialSource": "content/editorial/correlation-vs-causation-2026-12-01.md",
+      "editorialManifest": "content/editorial/correlation-vs-causation-2026-12-01.json"
+    },
+    "provenance": "docs/correlation-vs-causation-2026-12-01-provenance.json"
   }
 ]

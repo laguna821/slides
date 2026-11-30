@@ -3,6 +3,7 @@ import {
   readFilters,
   writeFilters,
   runSearch,
+  readSearchIndex,
   type SearchEntry,
 } from '../lib/search';
 const root = document.querySelector<HTMLElement>('[data-archive]');
@@ -126,7 +127,7 @@ if (root) {
       return r.json();
     })
     .then((data) => {
-      entries = data.entries;
+      entries = readSearchIndex(data);
       ready = true;
       render();
     })

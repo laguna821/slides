@@ -14,6 +14,7 @@ import {
   manifestPath,
   readManifest,
   regularFiles,
+  resolveSvgCssVariables,
   sha,
   type Asset,
 } from './web-assets';
@@ -41,6 +42,22 @@ const manifest = await readManifest();
 let added = 0,
   reused = 0;
 const svgConversion = 'resvg-2.6.2-exact-family-weight-2x-v4';
+// Existing approved v4 records are migrated only by an explicit source-hash list.
+// New SVGs use the resolver immediately; old unrelated records keep their receipts.
+const refreshVariablesArg = process.argv.find((arg) =>
+  arg.startsWith('--refresh-svg-css-vars='),
+);
+const refreshSvgVariables = new Set<string>();
+if (refreshVariablesArg) {
+  const selected = JSON.parse(
+    await fs.readFile(refreshVariablesArg.slice('--refresh-svg-css-vars='.length), 'utf8'),
+  );
+  if (!Array.isArray(selected) || selected.some((hash) =>
+    typeof hash !== 'string' || !/^[a-f0-9]{64}$/.test(hash) ||
+    !manifest.assets['image/svg+xml:' + hash],
+  )) throw Error('SVG variable refresh requires an array of registered SVG source SHA256 values');
+  for (const hash of selected) refreshSvgVariables.add(hash);
+}
 const mimeByExt: Record<string, string> = {
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
@@ -108,9 +125,13 @@ async function register(bytes: Buffer, mime: string): Promise<Asset> {
   const specimen =
     sha(bytes) ===
     '97a39d48cc53cdd6117a0d082f822524866ab3764e8a5ea77e8fdd78be91f6f0';
-  const conversion =
+  const legacyConversion =
     svgConversion + (specimen ? '-source-symbol-fallback' : '');
-  if (prior && (!rasterSvg || prior.conversion === conversion)) {
+  const variableSvg = rasterSvg && /var\(\s*--/.test(bytes.toString());
+  const conversion = legacyConversion + (variableSvg ? '-css-vars-v1' : '');
+  const carryLegacyVariables = variableSvg &&
+    prior?.conversion === legacyConversion && !refreshSvgVariables.has(sha(bytes));
+  if (prior && (!rasterSvg || prior.conversion === conversion || carryLegacyVariables)) {
     reused++;
     return prior;
   }
@@ -213,6 +234,7 @@ async function register(bytes: Buffer, mime: string): Promise<Asset> {
         "font-weight:400;font-family:'" + family + "'",
       );
     }
+    stripped = resolveSvgCssVariables(stripped);
     const glyphInput = path.resolve('.local/asset-fonts', sourceHash + '.svg');
     await fs.writeFile(glyphInput, stripped);
     const glyphCheck = spawnSync(
