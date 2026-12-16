@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "workId": "cmds-harness-engineering-2026-12-19",
+  "checkedAt": "2026-12-16T07:31:28.346Z",
+  "production": "https://achmage-slides.vercel.app",
+  "commit": "d6bf341b1037318967b0613a9a07620530f4ab07",
+  "digest": "716b4f42be100e3926fdea199088029568120e12aa4b824acc55abaca527b131",
+  "routes": {
+    "total": 212,
+    "identical": 212,
+    "method": "SHA-256 of each production route HTML equals the reviewed web-dist HTML"
+  },
+  "changedRoutesAndAssets": [
+    {
+      "route": "/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/archive/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/en/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/en/archive/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read.md",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read.md",
+      "status": 200,
+      "same": true
+    },
+    {
+      "asset": "https://achmage-fonts.laguna821-c08.workers.dev/…7a0c022e108d7aa64dd0d1bb0ed44f3282d900b4.",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 2057688
+    },
+    {
+      "asset": "https://achmage-slides.vercel.app/…cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.wof",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 36980
+    },
+    {
+      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/…87-9523-11d3366fd58a.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 146674
+    },
+    {
+      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/…0b-ac2d-039050315a19.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 129297
+    },
+    {
+      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/…90-9bc9-e6fe157dc4ae.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 585016
+    }
+  ],
+  "deckRender": {
+    "url": "https://achmage-slides.vercel.app/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
+    "result": "Opened in headless Chromium: 2/2 screenshots decoded at 1600 px, Pretendard Variable loaded, no Content-Security-Policy violation and no page error; slide 24 shows the Mono redraw of Achmage MCP drawing 1."
+  },
+  "history": [
+    {
+      "commit": "0fe2a129e19554fa3cb0952a47febdc07a323cf3",
+      "note": "First publication (deck 1.0.0). The deck showed no images in production because its own CSP allowed only embedded bytes."
+    },
+    {
+      "commit": "cef1a6530b0a9e487be496ab6954a883fffb0b0a",
+      "note": "CSP widened in the web copy; production deck rendered 8/8 images."
+    },
+    {
+      "commit": "d6bf341b1037318967b0613a9a07620530f4ab07",
+      "note": "Deck 1.1.0: Archify drawings redrawn as Mono diagrams; 1.0.0 path retired."
+    }
+  ],
+  "ci": "https://github.com/laguna821/slides/actions/runs/49743498447",
+  "unrelated": "GitHub Pages \"pages build and deployment\" fails on every push since at least 2026-11-16; the site is served by Vercel."
+}
