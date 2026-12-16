@@ -2,8 +2,8 @@
   "version": 1,
   "status": "approved",
   "policyVersion": "6.8.0",
-  "digest": "22554faa948437e957908f7d827fb70afee09df4cf2a11cbfb73532089496a55",
-  "reviewHash": "9c7d379b59c28596e474415a963b63243fb32d5b6cde3e3e4faaa548f32a9300",
+  "digest": "ae11ddce5c8fd691120aa04a78cc1b37d6f7af83345ad188e3567f34b04861f1",
+  "reviewHash": "6e34b655867cbb56e8c26e3850da591e54c32f820b790be409151bfbc02bfea6",
   "baselineCommit": "2e14ab27f1b48e8a8aa8e3f16a116810d34b9034",
   "changedFiles": [
     "AGENTS.md",
@@ -45,8 +45,10 @@
     "scripts/notes-contract.ts",
     "scripts/register-cmds-harness-talk.ts",
     "scripts/verify-web-output.ts",
+    "scripts/web-assets.ts",
     "tests/font-cdn.test.ts",
     "tests/notes-contract.test.ts",
+    "tests/web-assets.test.ts",
     "tests/web-output.test.ts",
     "vercel.json"
   ],

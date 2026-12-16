@@ -5,8 +5,8 @@
 - 정책: 6.8.0
 - 서체: Achmage SameTone 1.000 Full /100–900
 - 언어: 한국어와 영어 동시
-- 변경 파일: 43개
-- 배포 입력 해시: `22554faa948437e957908f7d827fb70afee09df4cf2a11cbfb73532089496a55`
+- 변경 파일: 45개
+- 배포 입력 해시: `ae11ddce5c8fd691120aa04a78cc1b37d6f7af83345ad188e3567f34b04861f1`
 - 검토: 통과
 - 사용자 확인: 현재 해시와 일치
 
@@ -51,8 +51,10 @@
 - `scripts/notes-contract.ts`
 - `scripts/register-cmds-harness-talk.ts`
 - `scripts/verify-web-output.ts`
+- `scripts/web-assets.ts`
 - `tests/font-cdn.test.ts`
 - `tests/notes-contract.test.ts`
+- `tests/web-assets.test.ts`
 - `tests/web-output.test.ts`
 - `vercel.json`
 

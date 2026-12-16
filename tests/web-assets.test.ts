@@ -192,3 +192,16 @@ test('unrelated JSON text and arrays remain intact', () => {
   };
   assert.deepEqual(cleanJson(data), data);
 });
+test('a deck policy that allowed only embedded bytes admits exactly the rewritten asset origins', async () => {
+  const { widenCspForSharedAssets } = await import('../scripts/web-assets');
+  const csp = (h: string) => /content="([^"]*)"/.exec(/<meta[^>]*Content-Security-Policy[^>]*>/.exec(h)![0])![1];
+  const html = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data:; font-src data:; script-src \'unsafe-inline\'">' +
+    '<style>@font-face{src:url(/fonts/exceptions/x.woff2)}@font-face{src:url(https://fonts.example.org/a.woff2)}.s{--plate:url("https://pub-x.r2.dev/p.webp")}</style>' +
+    '<img src="https://pub-x.r2.dev/a.png"><img src="data:image/png;base64,AA==">';
+  const out = widenCspForSharedAssets(html, 'decks/d/index.html');
+  assert.equal(csp(out), "default-src 'none'; img-src data: https://pub-x.r2.dev; font-src data: 'self' https://fonts.example.org; script-src 'unsafe-inline'");
+  assert.equal(out.replace(/<meta[^>]*>/, ''), html.replace(/<meta[^>]*>/, ''));
+  assert.equal(widenCspForSharedAssets(out, 'decks/d/index.html'), out);
+  const plain = '<p><img src="https://pub-x.r2.dev/a.png"></p>';
+  assert.equal(widenCspForSharedAssets(plain), plain);
+});

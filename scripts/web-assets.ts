@@ -316,5 +316,59 @@ export function transformText(text: string, file: string, manifest: Manifest) {
     /url\(\s*(["']?)([^)'"\s]+)\1\s*\)/g,
     (_, q, url) => 'url(' + q + webUrl(url, file, manifest) + q + ')',
   );
+  if (file.endsWith('.html')) result = widenCspForSharedAssets(result, file);
   return result;
+}
+/**
+ * A standalone deck may carry its own Content-Security-Policy that only allows embedded bytes
+ * (Slides Ultra 1920: `img-src data:; font-src data:`). After the web build replaces those bytes
+ * with verified R2, font-CDN or same-origin URLs, the policy must admit exactly the origins the
+ * document now references, or the browser blocks every image and font. Only img-src and font-src
+ * are widened, only with origins actually used by <img>/srcset and CSS url(); nothing else changes.
+ */
+export function widenCspForSharedAssets(html: string, file = 'index.html') {
+  const meta = /<meta\b[^>]*http-equiv=(["'])Content-Security-Policy\1[^>]*>/i.exec(html);
+  if (!meta) return html;
+  const quoted = /\scontent=(?:"([^"]*)"|'([^']*)')/i.exec(meta[0]);
+  if (!quoted) return html;
+  const quote = quoted[1] !== undefined ? '"' : "'";
+  const content = [quoted[0], quote, quoted[1] ?? quoted[2]] as const;
+  const base = new URL('/' + file, siteOrigin);
+  const origin = (value: string) => {
+    if (/^(?:data:|blob:|#)/i.test(value)) return null;
+    try {
+      const u = new URL(value, base);
+      if (u.protocol !== 'https:' && u.origin !== siteOrigin) return null;
+      return u.origin === siteOrigin ? "'self'" : u.origin;
+    } catch {
+      return null;
+    }
+  };
+  const images = new Set<string>(), fonts = new Set<string>();
+  for (const m of html.matchAll(/<img\b[^>]*?\ssrc=(["'])([^"']+)\1/gi)) { const o = origin(m[2]); if (o) images.add(o); }
+  for (const m of html.matchAll(/\ssrcset=(["'])([^"']+)\1/gi))
+    for (const part of m[2].split(',')) { const o = origin(part.trim().split(/\s+/)[0] || ''); if (o) images.add(o); }
+  for (const m of html.matchAll(/url\(\s*(["']?)([^)'"\s]+)\1\s*\)/g)) {
+    const o = origin(m[2]);
+    if (o) (/\.(?:woff2?|ttf|otf)(?:[?#]|$)/i.test(m[2]) ? fonts : images).add(o);
+  }
+  const directives = content[2].split(';').map((d) => d.trim()).filter(Boolean).map((d) => d.split(/\s+/));
+  const find = (name: string) => directives.find((d) => d[0].toLowerCase() === name);
+  const fallback = find('default-src');
+  const widen = (name: string, origins: Set<string>) => {
+    if (!origins.size) return;
+    let d = find(name);
+    if (!d) {
+      if (!fallback) return;
+      d = [name, ...fallback.slice(1).filter((v) => v !== "'none'")];
+      directives.push(d);
+    }
+    if (d.length === 2 && d[1] === "'none'") d.pop();
+    for (const o of [...origins].sort()) if (!d.includes(o)) d.push(o);
+  };
+  widen('img-src', images);
+  widen('font-src', fonts);
+  const policy = directives.map((d) => d.join(' ')).join('; ');
+  if (policy === content[2]) return html;
+  return html.replace(meta[0], meta[0].replace(content[0], ' content=' + content[1] + policy + content[1]));
 }

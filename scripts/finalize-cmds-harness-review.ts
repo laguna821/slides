@@ -19,12 +19,13 @@ for (const route of routes) assert(comparison.some((c: any) => c.route === route
 const same = new Set<string>(comparison.filter((c: any) => c.same).map((c: any) => c.route));
 const fresh = new Set<string>(comparison.filter((c: any) => !c.same).map((c: any) => c.route));
 const dir = '.local/i18n/review/';
-const freshViews = (await read(dir + 'views.json')).map((v: any) => ({ route: v.route, width: v.width, theme: v.theme, actualWidth: v.actualWidth, actualTheme: v.actualTheme, overflow: v.overflow, brokenImages: v.brokenImages }));
+const freshViews = !fresh.size ? [] : (await read(dir + 'views.json')).map((v: any) => ({ route: v.route, width: v.width, theme: v.theme, actualWidth: v.actualWidth, actualTheme: v.actualTheme, overflow: v.overflow, brokenImages: v.brokenImages }));
 const errors = await read(dir + 'errors.json');
 assert.equal(errors.length, 0, 'Fresh view review has errors');
 for (const v of freshViews) assert(fresh.has(v.route), 'Fresh view outside the changed routes: ' + v.route);
 assert.equal(freshViews.length, fresh.size * 6, 'Every changed route needs 375/768/1440 × light/dark');
-const features = await read(dir + 'features.json');
+// A follow-up release with no changed review route (for example a deck-only web fix) measures nothing fresh.
+const features = fresh.size ? await read(dir + 'features.json') : { readers: [], navigation: [], extra: [], search: old.functional?.evidence?.search };
 const day = new Date().toISOString().slice(0, 10);
 const evidence = 'Headless Chromium (Playwright 1.62.1) against the npm run preview web-dist server on ' + day + '; clipboard read, completed Markdown download, keyboard Enter/Escape and theme toggles exercised by scripts/review-reader-features.ts.';
 const kept = (rows: any[]) => rows.filter((x: any) => same.has(x.route));
@@ -54,7 +55,7 @@ const review = {
     reason:
       'Pinned poster and experiment sources are byte-identical to the previous review, so their detailed poster geometry and series receipts are kept as prior evidence, not relabelled as fresh. Routes whose web-dist HTML is byte-identical to the published release keep their previous view, reader, navigation and editorial rows; every changed or new route was measured fresh.',
     unchangedRoutes: {
-      comparedAgainst: 'https://achmage-slides.vercel.app (published main 4953fd4, content of 2e14ab2, reviewed digest ' + old.digest + ')',
+      comparedAgainst: 'https://achmage-slides.vercel.app (published main ' + (process.env.PUBLISHED_REF || '4953fd4, content of 2e14ab2') + ', reviewed digest ' + old.digest + ')',
       method: 'SHA-256 of each web-dist route HTML against the production response',
       comparedAt,
       count: same.size,
@@ -71,6 +72,8 @@ const review = {
     retiredFromFeatured: 'achmage-sametone',
     visualReview:
       'The Korean home page (new 2×2 featured order, 27 public projects), the new Korean detail page and the English reading page at 375 px dark were inspected in screenshots; every new and changed route was measured at 375/768/1440 in both themes. The deck itself was captured frame by frame at 1600×900 (50 frames) in its remake folder; the deployed copy carries no embedded bytes and links its fonts to the shared CDN (Pretendard Variable) and the same-origin exception (JetBrains Mono).',
+    deployedDeckFix:
+      'After the first deployment (main 0fe2a12) the owner saw that the deck showed no images. Cause: the Slides Ultra export carries its own Content-Security-Policy (img-src data:; font-src data:), so the web copy’s R2 images, the Pretendard CDN font and the same-origin JetBrains Mono file were blocked. scripts/web-assets.ts now widens only img-src and font-src with the origins the rewritten document actually references; the archived deck bytes are unchanged. The rebuilt web-dist deck was opened in Chromium through the preview server: 8/8 images decoded at 1600 px, Pretendard Variable loaded, no CSP violation or page error.',
     contracts: ['STORAGE 6.8.0: total deployment cap removed as a soft target; JetBrains Mono same-origin font exception', 'PRESENTER-NOTES: notesUnsupported for Slides Ultra exports', 'SITE 6.8.0: featured slots'],
   },
   sourceFiles: current,

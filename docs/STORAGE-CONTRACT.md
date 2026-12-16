@@ -123,3 +123,5 @@ PDF·ZIP 파일 자체를 `web-dist`에 넣거나 새 다운로드 산출물로 
 - `storage.fontExceptions`에 SHA256 `5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab`, MIME `font/woff2`, 주소 `/fonts/exceptions/<sha256>.woff2`, 보관 경로 `public/fonts/exceptions/<sha256>.woff2`, 라이선스 `public/fonts/licenses/<sha256>.txt`(SIL OFL 1.1 전문), 출처와 사용 작품을 적는다.
 - `assets:sync`는 이 해시의 내장 글꼴을 R2나 공용 서비스에 올리지 않고 위 주소로 연결한다. `build-web`은 이 파일 하나만 web-dist에 복사하고, `verify-web-output`은 같은 해시일 때만 배포 파일과 글꼴 주소를 허용한다. 목록에 없는 글꼴 바이너리·내장 글꼴·미등록 글꼴 주소는 기존처럼 실패한다.
 - 예외는 바이트 해시 단위다. 다른 해시나 다른 글꼴을 같은 방식으로 추가하려면 소유자 확인을 새로 받는다. 나중에 공용 서비스에 등록하면 이 예외를 지우고 공용 주소로 옮긴다.
+
+**덱 자체 보안 정책.** Slides Ultra 내보내기는 HTML 안에 `img-src data:; font-src data:`인 Content-Security-Policy를 넣는다. 웹 빌드가 내장 바이트를 R2·글꼴 CDN·같은 출처 주소로 바꾸면 이 정책 때문에 이미지와 글꼴이 막힌다(2026-12-16 첫 게시에서 소유자가 발견). `transformText`는 웹 파생본에서만 `img-src`와 `font-src`에 문서가 실제로 참조하는 출처(`<img>`·`srcset`·CSS `url()`)를 더한다. 다른 지시어와 보관 원본 바이트는 바꾸지 않는다. 이런 덱은 게시 전에 web-dist 사본을 브라우저로 열어 이미지 디코딩·글꼴 로드·CSP 위반 0을 확인한다.
