@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "original": {
+    "filename": "12-19 CMDS 하네스 엔지니어링 컨퍼런스_안창현.md",
+    "sha256": "fd73fae8de0208b4e535f7dc349f246912636f9af8f316fff5fd8caff8cb9b2a",
+    "sections": 29,
+    "author": "안창현"
+  },
+  "engine": {
+    "name": "Achmage Slides Ultra 1920",
+    "version": "5.1.0",
+    "commit": "5c1f7cd",
+    "mainJsSha256": "5fec5f59c17474b9cb272d562d606e796547b98deace9f151c325ef511d8eb61",
+    "release": "https://github.com/laguna821/achmage-slides-ultra/releases/tag/5.1.0"
+  },
+  "export": {
+    "htmlSha256": "a6a205cf7f20d2daa8de988d941b53894b718a4b58cbd1af31278a4a82657fc4",
+    "bytes": 5525861,
+    "frames": 50,
+    "settings": {
+      "theme": "mono",
+      "tone": "light",
+      "density": "dense",
+      "headingDivider": [
+        1,
+        2
+      ],
+      "composition": "Document 5.1 semantic"
+    },
+    "method": "The plugin’s own compose() run in headless Chromium with the vault plugin settings (migrate()), changing only theme, tone, density and heading divider; the same code path as the plugin’s HTML export.",
+    "embedded": {
+      "fonts": [
+        {
+          "family": "Pretendard Variable",
+          "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+          "delivery": "shared font CDN (registered)"
+        },
+        {
+          "family": "JetBrains Mono",
+          "sha256": "5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab",
+          "delivery": "same-origin font exception (site policy 6.8.0)"
+        }
+      ],
+      "images": 9
+    }
+  },
+  "ownerDecisions": [
+    {
+      "quote": "아 이렇게 하자, html 덱을 그냥 올리지 말고, 내가 지금 방금 achmage 옵시디언 볼트에 achmage slides ultra 1920을 5.1.0으로 업데이트 했는데, 이거의 mono html (라이트) 테마로 이 플러그인 문법을 (반응형 등등) 총동원해서 리메이크해서 그걸로 올리는 걸로 하자 훨씬 멋있으니까",
+      "sessionId": "9000becd-d26e-40dd-8660-a554df97d6d7",
+      "at": "2026-12-16T02:53:10.301Z"
+    },
+    {
+      "quote": "예외를 붙여서 jet brains mono와 pretendard variable 로 올라가도록 하고,\n\n24mb 제한 해제 (이거는 무료 vercel 용량 최대한 아끼면서 중복 버셀 백업 안만들면서 이미지류는 죄다 cloudflare r2링크로 따게 - cmds eagle 플러그인 cloudflare r2 업로드 기능 빌려서 그걸로 이미지 링크 딴거로 해서 - 한거였지, 하드 캡그런건 아니야)",
+      "sessionId": "9000becd-d26e-40dd-8660-a554df97d6d7",
+      "at": "2026-12-16T03:38:45.209Z"
+    }
+  ],
+  "adaptation": "The approved Slides Ultra export is published byte for byte. The site build replaces its embedded images with the verified R2 URLs, Pretendard Variable with the shared font CDN URL and the JetBrains Mono subset with the same-origin exception file. Slide order, layout and text are unchanged.",
+  "notes": {
+    "state": "unsupported",
+    "explanation": "Slides Ultra 1920 has no presenter-notes runtime; the deck carries no notes envelope. The notesUnsupported contract pins its bytes, engine release and this owner decision."
+  },
+  "registration": {
+    "eventDate": "2026-12-19",
+    "registeredAt": "2026-12-16",
+    "basis": "The talk is scheduled for the CMDS Harness Engineering Conference on 2026-12-19, the date on the title slide; it is registered on 2026-12-16 at the owner’s request."
+  },
+  "reading": {
+    "archiveSha256": "2c718fa9830f352e4aca1bc26e4d73ad6ef2bfa1dbe234091bd09f438914ab47",
+    "editorialSha256": "4f4da9b5142b5e00a6d6dd3f910087209e88495a5eeb0790e83a47cd09d9acb6",
+    "coverageProjection": {
+      "path": "content/reading/sources/cmds-harness-engineering-2026-12-19.html",
+      "sha256": "b41db60a7a428da04db5e17f0e5cb0032e900896afbc9c112c846e87bfb2050e",
+      "method": "Deck HTML with embedded base64 payloads replaced by the site inspection stub and the hidden attribute removed from every frame, so all 50 frames are checked. Not deployed.",
+      "sourceLeafCount": 733,
+      "missing": 0
+    },
+    "figures": 11,
+    "images": 19
+  },
+  "publication": "Prepared for repository publication; release and production verification are recorded in validation/release-review.json and validation/published-baseline.json."
+}

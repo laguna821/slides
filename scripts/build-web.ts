@@ -20,13 +20,14 @@ import {dedupeWebHtml} from './dedupe-web-html';
 import {compactSearchIndexes} from './compact-search-index';
 import {validateSourceOnly} from './source-only';
 import {readCollection,verifyCollectionSources,collectionRewrites,collectionFontConsumers} from './pele-collection';
-import {readFontRegistry,validateFontArchives,validateFontManifest,checkFontReceipt} from './font-cdn';
+import {readFontRegistry,validateFontArchives,validateFontManifest,checkFontReceipt,fontExceptions,validateFontExceptions} from './font-cdn';
 const collection=await readCollection();
 await verifyCollectionSources(collection);
 const collectionAssets=new Set(collection.files.filter(f=>f.delivery==='proxy'&&!collectionFontConsumers.has(f.path)).map(f=>f.path.slice(1)));
 const manifest = await readManifest();
 const fontRegistry=await readFontRegistry();
 await validateFontArchives(fontRegistry);
+await validateFontExceptions();
 validateFontManifest(manifest,fontRegistry);
 await checkFontReceipt(fontRegistry);
 if (!Object.keys(manifest.assets).length)
@@ -73,9 +74,12 @@ for (const file of inputs) {
   if(collectionAssets.has(file))continue;
   if(sourceOnly.has(file)){sourceOnlyBytes+=bytes.length;continue;}
   if (isRemoved(file)) continue;
+  const exceptionFont = fontExceptions.find((e) => e.path === '/' + file);
+  if (exceptionFont && sha(bytes) !== exceptionFont.sha256)
+    throw Error('Font exception bytes changed: ' + file);
   if (
     (isMedia(file) && !isBrandAsset(file)) ||
-    /\.(?:woff2?|ttf|otf)$/i.test(file)
+    (/\.(?:woff2?|ttf|otf)$/i.test(file) && !exceptionFont)
   ) {
     const asset = Object.values(manifest.assets).find(
       (a) =>

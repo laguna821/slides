@@ -47,3 +47,30 @@ test('notes-only outputs retain every slide, style and runtime byte',async()=>{
     assert.throws(()=>inspectNotes(after.replace('"AES-256-GCM"','"plaintext"')),/Invalid/);
   }
 });
+test('a Slides Ultra deck without a notes runtime is pinned to its bytes, engine release, provenance and owner decision',async()=>{
+ const {createHash}=await import('node:crypto');const os=await import('node:os');const path=await import('node:path');
+ const sha=(s:string)=>createHash('sha256').update(s).digest('hex');
+ const real=JSON.parse(await fs.readFile('content/presenter-notes.json','utf8'));
+ const deck='<!doctype html><main id="stage"><div class="slide" data-title="t"><section class="sheet"><h2>t</h2></section></div></main>';
+ const engine={name:'Achmage Slides Ultra 1920',version:'5.1.0',mainJsSha256:'a'.repeat(64),release:'https://github.com/laguna821/achmage-slides-ultra/releases/tag/5.1.0'};
+ const setup=async(index:string,entry:Record<string,unknown>={},provenance:Record<string,unknown>={})=>{
+  const root=await fs.mkdtemp(path.join(os.tmpdir(),'notes-unsupported-'));
+  await fs.mkdir(path.join(root,'content'),{recursive:true});await fs.mkdir(path.join(root,'public/d'),{recursive:true});await fs.mkdir(path.join(root,'docs'));
+  await fs.writeFile(path.join(root,'public/d/index.html'),index);
+  await fs.writeFile(path.join(root,'docs/d-provenance.json'),JSON.stringify({engine:{mainJsSha256:engine.mainJsSha256,version:engine.version},export:{htmlSha256:sha(deck)},...provenance}));
+  await fs.writeFile(path.join(root,'producer.txt'),'producer');
+  await fs.writeFile(path.join(root,'content/presenter-notes.json'),JSON.stringify({legacy:real.legacy,decks:[],producer:{path:'producer.txt',sha256:sha('producer')},
+   notesUnsupported:[{workId:'d',url:'/d/index.html',sha256:sha(deck),notesState:'unsupported',engine,provenance:'docs/d-provenance.json',
+    ownerDecision:{quote:'mono html (라이트) 테마로 리메이크해서 그걸로 올리는 걸로 하자',sessionId:'s',at:'2026-12-16T02:53:10.301Z'},...entry}]}));
+  return root;
+ };
+ const work=[{id:'d',visibility:'listed',artifacts:[{type:'html',role:'slides',url:'/d/index.html'}]}];
+ await verifyNotes(work,await setup(deck));
+ await assert.rejects(verifyNotes(work,await setup(deck+'<!-- changed -->')),/bytes changed/);
+ const withNotes=deck+'<script type="application/json" id="speaker-notes-enc">null</script>';
+ await assert.rejects(verifyNotes(work,await setup(withNotes,{sha256:sha(withNotes)},{export:{htmlSha256:sha(withNotes)}})),/must use the notes lock/);
+ await assert.rejects(verifyNotes(work,await setup(deck,{engine:{...engine,name:'Achmage Presentation'}})),/pinned Slides Ultra release/);
+ await assert.rejects(verifyNotes(work,await setup(deck,{},{engine:{mainJsSha256:'b'.repeat(64),version:'5.1.0'}})),/provenance mismatch/);
+ await assert.rejects(verifyNotes(work,await setup(deck,{ownerDecision:undefined})),/owner decision/);
+ await assert.rejects(verifyNotes(work,await setup(deck,{notesState:'none'})),/must be unsupported/);
+});

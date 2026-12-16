@@ -2,10 +2,10 @@
   "version": 1,
   "status": "approved",
   "scope": "portfolio-production",
-  "policyVersion": "6.7.1",
-  "digest": "1c80be2a4e3454cda97e0a6b1ae4aba3139c81e3ba95efa0205257efee61f570",
-  "reviewHash": "67b7b7bec175a2655c50990f6b7ce10a69e25e675e035106ff045aaf82c637e6",
-  "boundAt": "2026-11-30T11:42:16.088Z",
+  "policyVersion": "6.8.0",
+  "digest": "22554faa948437e957908f7d827fb70afee09df4cf2a11cbfb73532089496a55",
+  "reviewHash": "9c7d379b59c28596e474415a963b63243fb32d5b6cde3e3e4faaa548f32a9300",
+  "boundAt": "2026-12-16T04:46:03.303Z",
   "decision": {
     "by": "user",
     "quote": "막히먄 사이트 규약 고쳐 내 사이트인데 내 집인데 내가 불편하면 안되지\n업로드도 굳이 왜 내허락 일일히 받는거야?\n이건 당장 규약 고쳐",
@@ -15,14 +15,15 @@
     "requestScope": "standing-owner-delegation"
   },
   "ownerRequest": {
-    "quote": "그러면 지금 슬라이드를\nhttps://achmage-slides.vercel.app/ \n내 포트폴리오 사이트와 연동된 깃허브 slides의 규약에 맞게 업로드 해",
-    "sessionId": "6b093d9a-6798-83ec-98a3-dfa3203350b3",
-    "recordedAt": "2026-11-30T11:42:16.088Z",
-    "workId": "correlation-vs-causation-2026-12-01"
+    "quote": "https://achmage-slides.vercel.app/ 에 업로드 하기 위해 깃허브 laguna821/slides에 업로드 하면서 내 웹사이트 규약에 따라 업로드 하고, 먼저 만나볼 작업 페이지 4칸에서 \"인간중심 읽기와 쓰기\" 칸에 12-19 슬라읻드 내용을 업로드 하고 나머지를 한칸씩 밀기 (sametone은 먼저 만나볼 작업 4칸에서 리타이어)",
+    "sessionId": "9000becd-d26e-40dd-8660-a554df97d6d7",
+    "at": "2026-12-16T02:48:19.924Z",
+    "recordedAt": "2026-12-16T04:46:03.303Z",
+    "workId": "cmds-harness-engineering-2026-12-19"
   },
   "preview": {
     "status": "local-reviewed",
     "reason": "The existing Vercel project limits automatic deployment to main and two named branches. The exact web-dist was reviewed with the repository preview server.",
-    "reviewedAt": "2026-11-30T11:42:12.580Z"
+    "reviewedAt": "2026-12-16T04:45:38.878Z"
   }
 }

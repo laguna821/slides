@@ -273,5 +273,25 @@
         "scope": "Publish the existing note-free lecture under the current repository contract."
       }
     }
+  ],
+  "notesUnsupported": [
+    {
+      "workId": "cmds-harness-engineering-2026-12-19",
+      "url": "/decks/cmds-harness-engineering-2026-12-19/v1.0.0/index.html",
+      "sha256": "a6a205cf7f20d2daa8de988d941b53894b718a4b58cbd1af31278a4a82657fc4",
+      "notesState": "unsupported",
+      "engine": {
+        "name": "Achmage Slides Ultra 1920",
+        "version": "5.1.0",
+        "mainJsSha256": "5fec5f59c17474b9cb272d562d606e796547b98deace9f151c325ef511d8eb61",
+        "release": "https://github.com/laguna821/achmage-slides-ultra/releases/tag/5.1.0"
+      },
+      "provenance": "docs/cmds-harness-engineering-2026-12-19-provenance.json",
+      "ownerDecision": {
+        "quote": "아 이렇게 하자, html 덱을 그냥 올리지 말고, 내가 지금 방금 achmage 옵시디언 볼트에 achmage slides ultra 1920을 5.1.0으로 업데이트 했는데, 이거의 mono html (라이트) 테마로 이 플러그인 문법을 (반응형 등등) 총동원해서 리메이크해서 그걸로 올리는 걸로 하자 훨씬 멋있으니까",
+        "sessionId": "9000becd-d26e-40dd-8660-a554df97d6d7",
+        "at": "2026-12-16T02:53:10.301Z"
+      }
+    }
   ]
 }

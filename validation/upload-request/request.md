@@ -2,86 +2,63 @@
 
 상태: **approved**
 
-- 정책: 6.7.1
+- 정책: 6.8.0
 - 서체: Achmage SameTone 1.000 Full /100–900
 - 언어: 한국어와 영어 동시
-- 변경 파일: 67개
-- 배포 입력 해시: `1c80be2a4e3454cda97e0a6b1ae4aba3139c81e3ba95efa0205257efee61f570`
+- 변경 파일: 43개
+- 배포 입력 해시: `22554faa948437e957908f7d827fb70afee09df4cf2a11cbfb73532089496a55`
 - 검토: 통과
 - 사용자 확인: 현재 해시와 일치
 
 ## 변경 파일
 
-- `content/deck-web-styles.json`
-- `content/editorial/correlation-vs-causation-2026-12-01.json`
-- `content/editorial/correlation-vs-causation-2026-12-01.md`
+- `AGENTS.md`
+- `content/editorial/cmds-harness-engineering-2026-12-19.json`
+- `content/editorial/cmds-harness-engineering-2026-12-19.md`
 - `content/i18n/en.json`
-- `content/i18n/figure-manifest.json`
-- `content/i18n/figures.json`
 - `content/presenter-notes.json`
-- `content/reading/correlation-vs-causation-2026-12-01.md`
+- `content/reading/cmds-harness-engineering-2026-12-19.md`
 - `content/reading/manifest.json`
+- `content/reading/sources/cmds-harness-engineering-2026-12-19.html`
 - `content/site-policy.json`
 - `content/web-assets.json`
-- `content/web-source-only.json`
 - `content/works.json`
+- `docs/BILINGUAL-CONTRACT.md`
+- `docs/PRESENTER-NOTES-CONTRACT.md`
+- `docs/SITE-CONTRACT.md`
 - `docs/STORAGE-CONTRACT.md`
-- `docs/correlation-vs-causation-2026-12-01-provenance.json`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/hybrid.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/simulation.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/stories.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/vigen.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/breakfast-method-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/breakfast-method.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/hybrid-method-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/hybrid-method.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/sampling-assignment-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/sampling-assignment.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-common-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-common.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-forward-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-forward.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-reverse-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/story-reverse.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/toddler-method-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/toddler-method.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/zero-timeline-mobile.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/diagrams/zero-timeline.svg`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/source-web.html`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/source.html`
-- `public/decks/correlation-vs-causation-2026-12-01/v1.1.0/web-layout.css`
-- `public/images/correlation-vs-causation-2026-12-01.png`
-- `public/reading/en/figures/correlation-causation-breakfast-method.svg`
-- `public/reading/en/figures/correlation-causation-hybrid-method.svg`
-- `public/reading/en/figures/correlation-causation-hybrid.svg`
-- `public/reading/en/figures/correlation-causation-sampling-assignment.svg`
-- `public/reading/en/figures/correlation-causation-simulation.svg`
-- `public/reading/en/figures/correlation-causation-stories.svg`
-- `public/reading/en/figures/correlation-causation-story-common.svg`
-- `public/reading/en/figures/correlation-causation-story-forward.svg`
-- `public/reading/en/figures/correlation-causation-story-reverse.svg`
-- `public/reading/en/figures/correlation-causation-toddler-method.svg`
-- `public/reading/en/figures/correlation-causation-vigen.svg`
-- `public/reading/en/figures/correlation-causation-zero-timeline.svg`
+- `docs/UPLOAD-CONTRACT.md`
+- `docs/cmds-harness-engineering-2026-12-19-provenance.json`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/index.html`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-01.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-02.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-03.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-04.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-05.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-06.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-07.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-08.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-09.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-10.png`
+- `public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-11.png`
+- `public/fonts/exceptions/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.woff2`
+- `public/fonts/licenses/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.txt`
+- `public/images/cmds-harness-engineering-2026-12-19.webp`
 - `scripts/assets-sync.ts`
 - `scripts/build-web.ts`
-- `scripts/compact-search-index.ts`
-- `scripts/deck-web-styles.ts`
-- `scripts/reader-exports.ts`
+- `scripts/finalize-cmds-harness-review.ts`
+- `scripts/font-cdn.ts`
+- `scripts/notes-contract.ts`
+- `scripts/register-cmds-harness-talk.ts`
 - `scripts/verify-web-output.ts`
-- `scripts/web-assets.ts`
-- `src/lib/reader-exports.ts`
-- `src/lib/search.ts`
-- `src/scripts/archive.ts`
-- `src/scripts/reader.ts`
-- `tests/reader-exports.test.ts`
-- `tests/search-index-compaction.test.ts`
-- `tests/web-assets.test.ts`
+- `tests/font-cdn.test.ts`
+- `tests/notes-contract.test.ts`
+- `tests/web-output.test.ts`
 - `vercel.json`
 
 ## 확인할 결과
 
+- 기록과 시행착오로 읽는 Achmage의 발전 · 한국어 `/talks/cmds-harness-engineering-2026-12-19/` · 영어 `/en/talks/cmds-harness-engineering-2026-12-19/` · 양언어 웹 읽기/Markdown 포함
 - 내 말이 틀릴 확률은 얼마일까요? — p-value와 가설검정, 그리고 가설 세우기 · 한국어 `/talks/p-value-and-hypotheses-2026-11-17/` · 영어 `/en/talks/p-value-and-hypotheses-2026-11-17/` · 양언어 웹 읽기/Markdown 포함
 - 노먼 도어 · 또 틀렸다, 그런데 누가? · 한국어 `/motion/norman-door/` · 영어 `/en/motion/norman-door/`
 - 에스프레소는 크레마보다 오래되었다 · 한국어 `/motion/espresso/` · 영어 `/en/motion/espresso/`

@@ -11,7 +11,8 @@
     "why-research-hypotheses-2026-11-03": "41a2192ce9c0a662d48eb389900eef89b58259cbc8bc3e2f0f2947ea502ef208",
     "from-sample-to-population-2026-11-10": "87f0a85c09937d369317983566500b12498645a42746c5a905d6135a8fafcda2",
     "p-value-and-hypotheses-2026-11-17": "eabc2575458437f7f2c6c0d362e8c7c1da1c1c3a239544ee45170a84ff11e7c7",
-    "correlation-vs-causation-2026-12-01": "48c5525dc97ebc27c9ae91e2e2f277d973cf531cff78b0609f03c61195c6b33c"
+    "correlation-vs-causation-2026-12-01": "48c5525dc97ebc27c9ae91e2e2f277d973cf531cff78b0609f03c61195c6b33c",
+    "cmds-harness-engineering-2026-12-19": "4f4da9b5142b5e00a6d6dd3f910087209e88495a5eeb0790e83a47cd09d9acb6"
   },
   "links": [
     {
@@ -1544,6 +1545,17 @@
       "targetPath": "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/index.html",
       "fragment": "worksheet",
       "elapsedMs": 0
+    },
+    {
+      "workId": "cmds-harness-engineering-2026-12-19",
+      "href": "https://achmage-fieldguide.achmage2.chatgpt.site/ko",
+      "checkedAt": "2026-12-16T04:23:26.716Z",
+      "method": "GET",
+      "status": "reachable",
+      "httpStatus": 200,
+      "finalUrl": "https://achmage-fieldguide.achmage2.chatgpt.site/ko",
+      "elapsedMs": 1046,
+      "verification": "HTTP 2xx response received"
     }
   ]
 }

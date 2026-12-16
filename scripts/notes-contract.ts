@@ -45,7 +45,8 @@ export async function verifyNotes(works:any[],root=process.cwd()) {
     const legacy=manifest.legacy.find((e:any)=>e.url===a.url&&e.workId===w.id);
     if(legacy){if(sha(b)!==legacy.sha256)throw Error('Legacy notes exception changed');continue;}
     if(!manifest.decks.some((e:any)=>e.url===a.url&&e.workId===w.id)&&
-      !(manifest.pendingLock||[]).some((e:any)=>e.url===a.url&&e.workId===w.id))throw Error('Missing presenter notes contract: '+w.id);
+      !(manifest.pendingLock||[]).some((e:any)=>e.url===a.url&&e.workId===w.id)&&
+      !(manifest.notesUnsupported||[]).some((e:any)=>e.url===a.url&&e.workId===w.id))throw Error('Missing presenter notes contract: '+w.id);
   }
   // Pending lock (docs/PRESENTER-NOTES-CONTRACT.md, 2026-11-16): a new deck with NO authored notes may be published
   // before its lock when the owner cannot enter the configured credential. Nothing is added to the engine output: the
@@ -66,6 +67,27 @@ export async function verifyNotes(works:any[],root=process.cwd()) {
     const d=e.ownerDecision;
     if(!d||typeof d.quote!=='string'||!d.quote.trim()||typeof d.sessionId!=='string'||!d.sessionId||Number.isNaN(Date.parse(d.at)))
       throw Error('Pending lock requires the owner decision (quote, session, time)');
+  }
+  // Engine without a presenter-notes feature (site policy 6.8.0, docs/PRESENTER-NOTES-CONTRACT.md, 2026-12-16):
+  // an Achmage Slides Ultra export has no notes runtime, so there is nothing to lock. The exact HTML bytes, the
+  // engine release and its main.js hash, the provenance and the owner's decision are pinned; any notes envelope
+  // or byte change fails. This never applies to Achmage Presentation (CMDS) decks.
+  for(const e of manifest.notesUnsupported||[]){
+    const b=await read(e.url),html=b.toString('utf8');
+    if(manifest.decks.some((d:any)=>d.url===e.url)||(manifest.pendingLock||[]).some((d:any)=>d.url===e.url))throw Error('Deck listed under two notes states: '+e.url);
+    if(sha(b)!==e.sha256)throw Error('Notes-unsupported deck bytes changed: '+e.url);
+    if(/id="speaker-notes-enc"|AchmageNotes\.attach/.test(html))throw Error('A deck with a notes runtime must use the notes lock: '+e.url);
+    if(e.notesState!=='unsupported')throw Error('Notes state must be unsupported: '+e.url);
+    const engine=e.engine;
+    if(!engine||engine.name!=='Achmage Slides Ultra 1920'||!/^\d+\.\d+\.\d+$/.test(engine.version||'')||!/^[a-f0-9]{64}$/.test(engine.mainJsSha256||'')||!/^https:\/\/github\.com\/laguna821\/achmage-slides-ultra\//.test(engine.release||''))
+      throw Error('Notes-unsupported deck needs the pinned Slides Ultra release: '+e.url);
+    if(!/^docs\/[a-z0-9-]+\.json$/.test(e.provenance))throw Error('Approved deck provenance required');
+    const provenance=JSON.parse(await fs.readFile(path.join(root,e.provenance),'utf8'));
+    if(provenance.engine?.mainJsSha256!==engine.mainJsSha256||provenance.engine?.version!==engine.version||provenance.export?.htmlSha256!==e.sha256)
+      throw Error('Notes-unsupported deck provenance mismatch: '+e.url);
+    const d=e.ownerDecision;
+    if(!d||typeof d.quote!=='string'||!d.quote.trim()||typeof d.sessionId!=='string'||!d.sessionId||Number.isNaN(Date.parse(d.at)))
+      throw Error('Notes-unsupported deck requires the owner decision (quote, session, time)');
   }
   for(const e of manifest.decks){
     const b=await read(e.url),original=await read(e.source);

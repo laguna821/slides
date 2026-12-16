@@ -1,5 +1,60 @@
 [
   {
+    "id": "cmds-harness-engineering-2026-12-19",
+    "slug": "cmds-harness-engineering-2026-12-19",
+    "title": "기록과 시행착오로 읽는 Achmage의 발전",
+    "summary": "휴먼볼트에서 스킬스, Achmage OS, Achmage MCP, Orca, Workbench, 봇 팀원까지, 실제로 막혔던 지점과 그때 만든 도구를 남은 기록으로 따라가는 50장 발표입니다.",
+    "date": "2026-12-19",
+    "registeredAt": "2026-12-16",
+    "kind": "talk",
+    "topics": [
+      "하네스 엔지니어링",
+      "워크플로우 엔지니어링",
+      "AI 활용",
+      "지식관리"
+    ],
+    "visibility": "listed",
+    "seo": "index",
+    "status": "selected",
+    "poster": "/images/cmds-harness-engineering-2026-12-19.webp",
+    "posterAlt": "‘기록과 시행착오로 읽는 Achmage의 발전’ 발표 첫 화면 — 2026년 12월 19일 CMDS 하네스 엔지니어링 컨퍼런스 · 안창현",
+    "audience": "AI 도구를 여럿 쓰면서 작업 기록·스킬·실행 환경을 어떻게 이어 갈지 고민하는 연구자와 지식노동자",
+    "takeaways": [
+      "막힐 때마다 다음 도구가 생긴 순서를 따라 휴먼볼트·스킬스·Achmage OS·Achmage MCP·Orca·Workbench의 역할을 구분합니다.",
+      "‘AI가 작업을 마쳤다’와 ‘사람이 읽고 쓸 만하다고 판단했다’를 나누고, 사람이 거칠 단계의 수를 설계 기준으로 삼은 이유를 봅니다.",
+      "Archify 도면 6장과 실제 화면으로 Achmage MCP의 구조와 Workbench ‘팀 꾸리기’의 첫 답이 나온 경로를 확인합니다."
+    ],
+    "event": "CMDS 하네스 엔지니어링 컨퍼런스 · 2026년 12월 19일",
+    "body": "실제로 막혔던 지점과 그때 만든 것을 남은 기록으로 따라갑니다. 사람의 메모 볼트에서 시작해 AI가 일하는 방법을 저장한 스킬, 세 컴퓨터를 잇는 Achmage OS, 새 Chat에서 지난 작업을 찾는 Achmage MCP, 여러 AI를 한자리에 모은 Orca와 Workbench, 봇 팀원까지 일곱 정거장을 지납니다. 발표 순서는 문제가 이어지는 순서이며 실제 날짜와 다릅니다.\n\n2026년 12월 19일 CMDS 하네스 엔지니어링 컨퍼런스 발표입니다. Achmage Slides Ultra 1920 5.1.0의 Mono 밝은 테마와 고밀도 배치로 만든 50장 슬라이드에 Achmage MCP 구조를 그린 Archify 도면 6장, Field Guide 첫 화면, Workbench ‘팀 꾸리기’ 화면과 그 첫 답이 나온 경로를 담았습니다.\n\n부록에는 장마다 기록이 확인해 주는 범위를 적었습니다. 점수·시각·수치는 남은 기록의 표기 그대로이며, 실측하지 않은 RAM 절감이나 확인되지 않은 연표로 넓혀 말하지 않습니다.\n\n한국어 발표 슬라이드와 한국어·영어 전체 읽기를 제공합니다.",
+    "artifacts": [
+      {
+        "id": "cmds-harness-talk-html",
+        "type": "html",
+        "role": "slides",
+        "url": "/decks/cmds-harness-engineering-2026-12-19/v1.0.0/index.html",
+        "label": "발표 슬라이드 · 한국어 50장",
+        "version": "1.0.0",
+        "modes": [
+          "present",
+          "read"
+        ]
+      }
+    ],
+    "mediaIds": [],
+    "resourceIds": [],
+    "reader": {
+      "version": "2.0.0",
+      "source": "content/reading/cmds-harness-engineering-2026-12-19.md",
+      "sourceVersion": "1.0.0 · 2026-12-19",
+      "manifest": "content/reading/manifest.json",
+      "editorialSource": "content/editorial/cmds-harness-engineering-2026-12-19.md",
+      "editorialManifest": "content/editorial/cmds-harness-engineering-2026-12-19.json"
+    },
+    "provenance": "docs/cmds-harness-engineering-2026-12-19-provenance.json",
+    "featuredOrder": 1,
+    "featuredReason": "막힐 때마다 다음 도구를 만든 과정을 실제 기록으로 따라가는 하네스 엔지니어링 발표."
+  },
+  {
     "id": "p-value-and-hypotheses-2026-11-17",
     "slug": "p-value-and-hypotheses-2026-11-17",
     "title": "내 말이 틀릴 확률은 얼마일까요? — p-value와 가설검정, 그리고 가설 세우기",
@@ -76,7 +131,7 @@
     "visibility": "listed",
     "seo": "index",
     "status": "selected",
-    "featuredOrder": 2,
+    "featuredOrder": 3,
     "featuredReason": "화면 문장만으로 한 편을 끌고 가는 90초 모션. 대본을 먼저 쓰고 만든 첫 작품입니다.",
     "poster": "/images/norman-door.jpg",
     "posterAlt": "어둑한 복도, 열린 문 두 개를 지나 유리문 손잡이를 쥔 사람과 화면 가운데의 두 줄 문장 “또 틀렸다 / 왜 이 문 앞에서만 이럴까”",
@@ -134,7 +189,7 @@
     "visibility": "listed",
     "seo": "index",
     "status": "selected",
-    "featuredOrder": 3,
+    "featuredOrder": 4,
     "featuredReason": "실사 영상과 특허 도면, 도해를 섞어 영어 화면 문장으로 완결한 150초 모션.",
     "poster": "/images/espresso.jpg",
     "posterAlt": "어두운 배경에서 에스프레소 머신의 추출구 두 곳으로 흘러내리는 커피 두 줄기와 문장 “by more than fifty years.”",
@@ -1022,7 +1077,7 @@
       "editorialSource": "content/editorial/human-reading-writing-2026.md",
       "editorialManifest": "content/editorial/human-reading-writing-2026.json"
     },
-    "featuredOrder": 1,
+    "featuredOrder": 2,
     "featuredReason": "AI 요약에서 원문 확인·판단 기록·내 문장 쓰기로 이어지는 발표와 포스터."
   },
   {
@@ -1180,8 +1235,6 @@
     "visibility": "listed",
     "seo": "index",
     "status": "selected",
-    "featuredOrder": 4,
-    "featuredReason": "직접 만든 서체를 실제 웹사이트의 읽기 경험으로 연결합니다.",
     "poster": "/images/sametone-specimen.svg",
     "posterAlt": "Achmage SameTone 1.000 · 한글과 영문, 아홉 가지 굵기",
     "body": "Achmage SameTone 1.000은 Display 디자인을 바탕으로 만든 한글·영문 가변 서체입니다. 완성판은 현대 한글 11,172자를, Lite는 KS X1001 한글 2,350자를 제공합니다. 두 버전 모두 100–900 굵기를 지원합니다.\n\n한자를 제외하고 문자 범위를 정리하여 용량을 줄였습니다. 완성판 WOFF2는 2,140,332바이트, Lite WOFF2는 705,280바이트입니다. 한자와 일부 문자·기호는 다른 글꼴이 보완해야 합니다.\n\n이 포트폴리오는 완성판 웹폰트를 사용합니다. 배포 사이트에서 직접 입력하고 굵기를 비교하거나, 사용 범위·라이선스·다운로드를 확인할 수 있습니다.",

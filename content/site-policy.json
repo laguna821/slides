@@ -1,5 +1,5 @@
 {
-  "version": "6.7.1",
+  "version": "6.8.0",
   "contentVersion": 2,
   "minimumPosterViewer": "1.0.0-rc.6",
   "cardActions": 3,
@@ -72,12 +72,25 @@
   },
   "storage": {
     "outputDirectory": "web-dist",
-    "maxBytes": 25165824,
     "maxHtmlBytes": 1048576,
     "embeddedAssets": false,
     "publishPdf": false,
     "publishZip": false,
     "assetManifest": "content/web-assets.json",
-    "fontDelivery": "cloudflare-static-assets"
+    "fontDelivery": "cloudflare-static-assets",
+    "fontExceptions": [
+      {
+        "sha256": "5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab",
+        "mime": "font/woff2",
+        "family": "JetBrains Mono",
+        "path": "/fonts/exceptions/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.woff2",
+        "sourcePath": "public/fonts/exceptions/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.woff2",
+        "license": "public/fonts/licenses/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.txt",
+        "origin": "Achmage Slides Ultra 1920 5.1.0 bundled subset (src/assets/jbmono-subset.woff2)",
+        "workIds": [
+          "cmds-harness-engineering-2026-12-19"
+        ]
+      }
+    ]
   }
 }

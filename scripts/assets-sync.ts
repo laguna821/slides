@@ -3,7 +3,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { Resvg } from '@resvg/resvg-js';
 import {readCollection,verifyCollectionSources} from './pele-collection';
-import {registerFontBytes,fontSourcePath} from './font-cdn';
+import {registerFontBytes,fontSourcePath,fontException,validateFontExceptions} from './font-cdn';
 import {
   assetKey,
   dataPattern,
@@ -113,6 +113,14 @@ async function register(bytes: Buffer, mime: string): Promise<Asset> {
   const key = assetKey(mime, bytes);
   const prior = manifest.assets[key];
   if (/^(font\/|application\/(?:x-font|font))/.test(mime) || (mime==='application/octet-stream' && /^(wOF2|wOFF|OTTO|\x00\x01\x00\x00)$/.test(bytes.subarray(0,4).toString()))) {
+    const exception=fontException(sha(bytes));
+    if(exception){
+      // Owner-approved same-origin exception (site policy 6.8.0): served from web-dist, not the font service.
+      if(sha(await fs.readFile(exception.sourcePath))!==exception.sha256)throw Error('Font exception archive mismatch: '+exception.path);
+      manifest.assets[key]={sourceHash:exception.sha256,sha256:exception.sha256,url:exception.path,sourcePath:exception.sourcePath,bytes:bytes.length,mime:exception.mime,kind:'font',verifiedAt:prior?.verifiedAt||new Date().toISOString()};
+      if(prior)reused++;else added++;
+      await save();return manifest.assets[key];
+    }
     const font=await registerFontBytes(bytes);
     manifest.assets[key]={...font,verifiedAt:prior?.verifiedAt||''};
     manifest.paths['/'+font.sourcePath!.slice('public/'.length)]=font.url;
@@ -319,6 +327,7 @@ async function register(bytes: Buffer, mime: string): Promise<Asset> {
   );
   return asset;
 }
+await validateFontExceptions();
 const existingRemoteUrls = new Set<string>();
 const collection=await readCollection();await verifyCollectionSources(collection);
 const collectionAssets=new Set(collection.files.filter(f=>f.delivery==='proxy').map(f=>f.path.slice(1)));

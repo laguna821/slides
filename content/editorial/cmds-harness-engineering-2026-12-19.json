@@ -1,0 +1,256 @@
+{
+  "version": "2.0.0",
+  "workId": "cmds-harness-engineering-2026-12-19",
+  "status": "reviewed",
+  "sourceSha256": "2c718fa9830f352e4aca1bc26e4d73ad6ef2bfa1dbe234091bd09f438914ab47",
+  "editorialSha256": "4f4da9b5142b5e00a6d6dd3f910087209e88495a5eeb0790e83a47cd09d9acb6",
+  "review": {
+    "reviewer": "Claude Code (Opus 5.5) in the Achmage Workbench session that made the Slides Ultra remake, 2026-12-16",
+    "date": "2026-12-16",
+    "claims": "Every section keeps the wording of the author’s note that produced the 50 frames, including dates, times, scores, quoted requests and the appendix of record limits; the 15 limit statements were compared with the reviewed source data. Mermaid figures are restated as their own nodes and edges. No new factual claims are added and nothing is presented as newly verified.",
+    "images": "Eleven Mermaid figures are captures of the deck’s own rendering on a flat paper background; the six Archify drawings, the Field Guide front page and the Workbench team-building screenshot are the exact image bytes embedded in the deck. Each image keeps a short alternative text and its full description as body text.",
+    "links": "The only external link is the author’s Achmage MCP Field Guide site; its HTTP response is recorded in validation/editorial-links.json. No internal fragments are added."
+  },
+  "units": [
+    {
+      "id": "unit-1",
+      "sourceSha256": "2f8d8b818f44a0c1f81c1194e6d6d79c152e7cda64d960a75fe495b19311438b",
+      "legacyIds": [],
+      "disposition": "metadata",
+      "reason": "The work description introduces the talk before its text.",
+      "editedSha256": "8acf73810863d43ae44bd3b6cf97ea5a123d9b8972c7e50004ae50aa5be993a3"
+    },
+    {
+      "id": "unit-2",
+      "sourceSha256": "8ef9f591c333bbc7ea9576de0ffdcf1d63c695848dcd631c9fa8695c764a1258",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "6df8c6cb4cbf72cf31d5b447722b9371420b8b781dab28d349fd54e0448689fe"
+    },
+    {
+      "id": "unit-3",
+      "sourceSha256": "55da2596df24855fde3f36b312ac3291b82f299d86f94178f8c30896adb4b840",
+      "legacyIds": [],
+      "disposition": "retain",
+      "reason": "Section text, tables, figures and limits are kept as written.",
+      "editedSha256": "70291007c59774682c64c15576e56c024d55134f829ebabf397dbb8928043547"
+    },
+    {
+      "id": "unit-4",
+      "sourceSha256": "eb118b53ba4c010a1b96b953bbf106d5f7e5a46acd1d5aee0a4a506483b07afa",
+      "legacyIds": [],
+      "disposition": "retain",
+      "reason": "Section text, tables, figures and limits are kept as written.",
+      "editedSha256": "ed7591557fef0ccffdf85746d8dcdc6e52d92c103952c4e644bd3142f4e094d8"
+    },
+    {
+      "id": "unit-5",
+      "sourceSha256": "e84a990085375caa3f1a5d7622dc6a44e163f0cda6677829bc8b01dbbb9623be",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "1e9a8075b1d8d52dc7cfcedef852c682e1f7764f936ebfc7afdf61c02a1dea3f"
+    },
+    {
+      "id": "unit-6",
+      "sourceSha256": "7e204ab5b4f44427b06e2a7111a1b675b984ae452c9957999ce692db94db376a",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "abe7763a3a8dc79b821700a6e0d42ca77bc76b6d6658e8a37163bfe2611040d1"
+    },
+    {
+      "id": "unit-7",
+      "sourceSha256": "a45cbeff96869d40fd5a2f19c1452e01b2f2c5b12a2471965f7549ed6e79d9d2",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "96f6d4a25290ff4e0cd57a1b06be169cb99bd4793e21a40c7d9210fbdd366da1"
+    },
+    {
+      "id": "unit-8",
+      "sourceSha256": "ee907b670993bbfacd09bc96896ae7e27d3ff1ff7b3210b9b81bd50c380112e1",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "550954b22b1db7ac9eaf9ac24b14ca660f20024bc894a00127f6103529dbbb98"
+    },
+    {
+      "id": "unit-9",
+      "sourceSha256": "fc945073eef1896b372e5c49bc36e6a8afc5bc86f376a47dd9c128c53c8f312e",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "f0f0fc1390e6bbf1a7793406610fa0fad0fac503fdc532109605954637e32202"
+    },
+    {
+      "id": "unit-10",
+      "sourceSha256": "d3413753ffcc01b15ffb694a2775b1c9c92dd92ea8c60b1795b1eb6087eb1961",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "1701df22e0b056f2949542451b2e11894f5c76c5ed2f45d41c9f827480128ff3"
+    },
+    {
+      "id": "unit-11",
+      "sourceSha256": "8a428634375c57c0baddccda56031ebb1915f72c2bdbf60b8b7aa5fb32cbe8f3",
+      "legacyIds": [],
+      "disposition": "retain",
+      "reason": "Section text, tables, figures and limits are kept as written.",
+      "editedSha256": "51ed0d1b3f17a7ba37a01fe08e2ac94f245e35c3be80daa1777ac86b25c56c7b"
+    },
+    {
+      "id": "unit-12",
+      "sourceSha256": "0878d2bb082cfc0945a25d6e66a5e00fd18420d54763aad40902bf18c100eda1",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "1b6ee9541eb19e47299583e60ad1b05d1a6a14c66fb12f60d752bb5664e3fe6d"
+    },
+    {
+      "id": "unit-13",
+      "sourceSha256": "e4ce8caa3ebfa50bb0ffe702b7702f2b7476adc4043cde876ed8361b504f1787",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "01a55ce437e9fd23f2dee539a812b52916ba6b1810bda3af00206f4973ca883a"
+    },
+    {
+      "id": "unit-14",
+      "sourceSha256": "3973e06e3f2df2d00fbeefecc562f45531644002b16ea8a00df26dfe9dcf4664",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "ce0faf737a7f6c81d7a4c898e15e0ca7bcf11260bf9494077b78a464f26240bb"
+    },
+    {
+      "id": "unit-15",
+      "sourceSha256": "b2d411244ea39eaea65e366836f1f6a158827cdd4508cbf9b272e295243bb87e",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "06970764c31c66cda523d58ee30d5f5f9ce2a9e71b090d5993ab9150ffb07e24"
+    },
+    {
+      "id": "unit-16",
+      "sourceSha256": "51f6df70083cd83d8ee2b61ad56d0be99cf1d97be99b06eb023b289f14ccb8fd",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "11e1a77b1b8f52990c51841e41cae526174ffb75d23f887430fe3ae0b070bb54"
+    },
+    {
+      "id": "unit-17",
+      "sourceSha256": "f9c5f42e637c4505c7a8bb007761429b249982b945f70afc566601c84dbae97f",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "2fca39789406033e3e8756e4c9a776e8268ee6872e9759b6114ce4df77728394"
+    },
+    {
+      "id": "unit-18",
+      "sourceSha256": "b72e225481c8953d8ffbe93a926f1767f201b0c27e2894eda5c336efde151e9e",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "ccd34309372db534a022fda2492dc42204c772e007ef2e5f7cccb04132252219"
+    },
+    {
+      "id": "unit-19",
+      "sourceSha256": "5c55d14f8c6f178a7e17a71667cdf688e1bbdbe00e96a62b61fd1d83f59c8497",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "e619cb35c100378eacabe2fb7c7fb84660898b31d72aea01cf72423bcc090280"
+    },
+    {
+      "id": "unit-20",
+      "sourceSha256": "e5a5c50ec8305ddab0c6f77404c5bd9eea2420697214ae6df25683312a98b92c",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "34941971c26933445ee57bcb1b3c8e01c624d51a2ebee573a9c61653e6a7fcd2"
+    },
+    {
+      "id": "unit-21",
+      "sourceSha256": "50bb6eb920547db9e37e885ab977573699e14ff80dcd6f42582826c1e5c3853a",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "b49e41d9e830dcb23286ecfaedda89e26e42a5856634893123b36520eb51e6d6"
+    },
+    {
+      "id": "unit-22",
+      "sourceSha256": "649c24ff7b7fdbe83dca2ad5f3141f49de424620a64f9e8c52297b99115074b3",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "f3a3e569a304ac8088c40ab5664978397adb2e58719f2280a274e80e0a8bc844"
+    },
+    {
+      "id": "unit-23",
+      "sourceSha256": "42dfc79b3645540daca264fa4dfc61734c0a3812009eb5ab0c8f0a0abf8b3932",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "816e93f2a6aa4b2b8ad0cbba3790528c4bd40ecbde4f4754cf33483b67440a3e"
+    },
+    {
+      "id": "unit-24",
+      "sourceSha256": "434db6198cf0f6dd4fcb7dd67307fce14e69bb0462b14bdc39a853e4d77761d7",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "4849d03aa273d94b858a6168e20a9234654eecc096428f5b79a5893d3f0136a3"
+    },
+    {
+      "id": "unit-25",
+      "sourceSha256": "0f1366e8da8723b0dbff84a66af47b48a460282c9b48e7c227a1be95dab91130",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "b0831816f95436dabe003d99d71926c459a86a5d28d1a722f881eaaba612654f"
+    },
+    {
+      "id": "unit-26",
+      "sourceSha256": "e5223600235d1a440dc2f0e408003857a1edd110c1baee0d1a3850dfc818b7db",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "bb17941ec405a84cbd7bc1fffb21b07742bb78f9ff35e7edbf7c768b1a74fa8f"
+    },
+    {
+      "id": "unit-27",
+      "sourceSha256": "90553c3e1b2e0aa20cbac20ebb332b92195e3a8d76901555e97f45cdf8e17c5e",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "50577d8b6ec101672c3846eca561e2a7142f760ea1597def1b7c5d0104607868"
+    },
+    {
+      "id": "unit-28",
+      "sourceSha256": "09fb0ff9605e5b69eea24426e12321adbb085d40e5a6b9c5b8704109c06d4cf1",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "d521591e41b8fcca98e705ad519f5e2cb5459855303d7960b7979468495a55ee"
+    },
+    {
+      "id": "unit-29",
+      "sourceSha256": "4fc047f95af5fb46ea161cd98b3f95ef6f1a620db9c43e51a606baafaa5a4e26",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "e25fa870989a6e4a87a9c87f84fa43ec04ca045db47efae7471ddf956a02b3a4"
+    },
+    {
+      "id": "unit-30",
+      "sourceSha256": "5138a024fd8a7710fe38c54be1f9f238679d116f7ce21273ecf78b7f48b8d8a0",
+      "legacyIds": [],
+      "disposition": "edit",
+      "reason": "Slide folio numbers are removed from the supplementary on-screen text; every other word is kept.",
+      "editedSha256": "7343b9aecd0e114039c15c82aeddeb21a8d8f57d7d17203663505809f0fe06ed"
+    }
+  ]
+}

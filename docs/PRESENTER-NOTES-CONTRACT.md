@@ -42,3 +42,17 @@
 - N 입력창, 잘못된 암호 거부, 새로고침 잠금, 새 탭, 팝업 차단 시 내장 패널은 새 파일에서 PIN 없이 직접 확인한다. 해제와 재잠금은 봉투, 덱 ID(AAD), 노트 런타임이 바이트 단위로 같을 때만 소유자 기기 확인을 쓴다. 영수증에는 이를 `ownerDevice`와 `ownerDeviceChecks`로 밝힌다(확인된 봉투의 이월과 같은 원리). 이 파일의 노트 창 안에서 PIN으로 다시 열어 본 것은 아니라는 점도 함께 적는다.
 
 게시 확인은 docs/UPLOAD-CONTRACT.md의 상시 게시 위임을 따른다.
+
+## 노트 기능이 없는 엔진 · 2026-12-16 (사이트 정책 6.8.0)
+
+Achmage Slides Ultra 1920으로 내보낸 HTML은 발표자 노트 런타임과 노트 봉투가 없다. 잠글 노트가 없으므로 `decks`나 `pendingLock`이 아니라 `content/presenter-notes.json`의 `notesUnsupported`에 등록한다. 소유자 결정: “아 이렇게 하자, html 덱을 그냥 올리지 말고, … achmage slides ultra 1920을 5.1.0으로 업데이트 했는데, 이거의 mono html (라이트) 테마로 이 플러그인 문법을 (반응형 등등) 총동원해서 리메이크해서 그걸로 올리는 걸로 하자 훨씬 멋있으니까”(2026-12-16T02:53:10.301Z, 세션 9000becd-d26e-40dd-8660-a554df97d6d7).
+
+`scripts/notes-contract.ts`는 다음 중 하나라도 어긋나면 빌드를 막는다.
+
+- 공개 HTML의 SHA256이 등록값과 같고, 같은 주소가 `decks`나 `pendingLock`에 중복 등록되지 않는다.
+- `speaker-notes-enc`나 `AchmageNotes.attach`가 있으면 노트 런타임이 있는 덱이므로 이 범주를 쓸 수 없고 일반 잠금 절차를 따른다. Achmage Presentation(CMDS) 덱에는 적용하지 않는다.
+- `notesState`는 `unsupported`이고, 엔진 이름 `Achmage Slides Ultra 1920`, 판(semver), 플러그인 `main.js` SHA256, `github.com/laguna821/achmage-slides-ultra` 배포 주소를 고정한다.
+- `docs/<id>-provenance.json`의 엔진 판·`main.js` 해시·내보낸 HTML 해시가 등록값과 같다.
+- 소유자 결정(원문·세션·시각)이 있다.
+
+이 범주의 덱을 노트를 제공하거나 잠근 자료로 소개하지 않는다. 같은 덱을 다시 내보내면 해시가 바뀌므로 등록값과 provenance를 함께 갱신한다.

@@ -3983,6 +3983,313 @@
       "wiki": {},
       "leafCount": 1417,
       "missing": 0
+    },
+    "cmds-harness-engineering-2026-12-19": {
+      "source": "content/reading/sources/cmds-harness-engineering-2026-12-19.html",
+      "sourceSha256": "b41db60a7a428da04db5e17f0e5cb0032e900896afbc9c112c846e87bfb2050e",
+      "markdownSha256": "2c718fa9830f352e4aca1bc26e4d73ad6ef2bfa1dbe234091bd09f438914ab47",
+      "units": [
+        {
+          "id": "intro",
+          "sha256": "2f8d8b818f44a0c1f81c1194e6d6d79c152e7cda64d960a75fe495b19311438b",
+          "characters": 566,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-01",
+          "sha256": "8ef9f591c333bbc7ea9576de0ffdcf1d63c695848dcd631c9fa8695c764a1258",
+          "characters": 129,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-02",
+          "sha256": "55da2596df24855fde3f36b312ac3291b82f299d86f94178f8c30896adb4b840",
+          "characters": 382,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-03",
+          "sha256": "eb118b53ba4c010a1b96b953bbf106d5f7e5a46acd1d5aee0a4a506483b07afa",
+          "characters": 693,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-04",
+          "sha256": "e84a990085375caa3f1a5d7622dc6a44e163f0cda6677829bc8b01dbbb9623be",
+          "characters": 590,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-05",
+          "sha256": "7e204ab5b4f44427b06e2a7111a1b675b984ae452c9957999ce692db94db376a",
+          "characters": 1067,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-06",
+          "sha256": "a45cbeff96869d40fd5a2f19c1452e01b2f2c5b12a2471965f7549ed6e79d9d2",
+          "characters": 1042,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-07",
+          "sha256": "ee907b670993bbfacd09bc96896ae7e27d3ff1ff7b3210b9b81bd50c380112e1",
+          "characters": 1001,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-08",
+          "sha256": "fc945073eef1896b372e5c49bc36e6a8afc5bc86f376a47dd9c128c53c8f312e",
+          "characters": 1112,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-09",
+          "sha256": "d3413753ffcc01b15ffb694a2775b1c9c92dd92ea8c60b1795b1eb6087eb1961",
+          "characters": 1111,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-10",
+          "sha256": "8a428634375c57c0baddccda56031ebb1915f72c2bdbf60b8b7aa5fb32cbe8f3",
+          "characters": 773,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-11",
+          "sha256": "0878d2bb082cfc0945a25d6e66a5e00fd18420d54763aad40902bf18c100eda1",
+          "characters": 961,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-12",
+          "sha256": "e4ce8caa3ebfa50bb0ffe702b7702f2b7476adc4043cde876ed8361b504f1787",
+          "characters": 346,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-13",
+          "sha256": "3973e06e3f2df2d00fbeefecc562f45531644002b16ea8a00df26dfe9dcf4664",
+          "characters": 284,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-14",
+          "sha256": "b2d411244ea39eaea65e366836f1f6a158827cdd4508cbf9b272e295243bb87e",
+          "characters": 271,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-15",
+          "sha256": "51f6df70083cd83d8ee2b61ad56d0be99cf1d97be99b06eb023b289f14ccb8fd",
+          "characters": 257,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-16",
+          "sha256": "f9c5f42e637c4505c7a8bb007761429b249982b945f70afc566601c84dbae97f",
+          "characters": 265,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-17",
+          "sha256": "b72e225481c8953d8ffbe93a926f1767f201b0c27e2894eda5c336efde151e9e",
+          "characters": 266,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-18",
+          "sha256": "5c55d14f8c6f178a7e17a71667cdf688e1bbdbe00e96a62b61fd1d83f59c8497",
+          "characters": 389,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-19",
+          "sha256": "e5a5c50ec8305ddab0c6f77404c5bd9eea2420697214ae6df25683312a98b92c",
+          "characters": 1072,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-20",
+          "sha256": "50bb6eb920547db9e37e885ab977573699e14ff80dcd6f42582826c1e5c3853a",
+          "characters": 805,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-21",
+          "sha256": "649c24ff7b7fdbe83dca2ad5f3141f49de424620a64f9e8c52297b99115074b3",
+          "characters": 258,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-22",
+          "sha256": "42dfc79b3645540daca264fa4dfc61734c0a3812009eb5ab0c8f0a0abf8b3932",
+          "characters": 1101,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-23",
+          "sha256": "434db6198cf0f6dd4fcb7dd67307fce14e69bb0462b14bdc39a853e4d77761d7",
+          "characters": 799,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-24",
+          "sha256": "0f1366e8da8723b0dbff84a66af47b48a460282c9b48e7c227a1be95dab91130",
+          "characters": 1136,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-25",
+          "sha256": "e5223600235d1a440dc2f0e408003857a1edd110c1baee0d1a3850dfc818b7db",
+          "characters": 824,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-26",
+          "sha256": "90553c3e1b2e0aa20cbac20ebb332b92195e3a8d76901555e97f45cdf8e17c5e",
+          "characters": 1070,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-27",
+          "sha256": "09fb0ff9605e5b69eea24426e12321adbb085d40e5a6b9c5b8704109c06d4cf1",
+          "characters": 895,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-28",
+          "sha256": "4fc047f95af5fb46ea161cd98b3f95ef6f1a620db9c43e51a606baafaa5a4e26",
+          "characters": 404,
+          "contiguousOrderPreserved": true
+        },
+        {
+          "id": "section-29",
+          "sha256": "5138a024fd8a7710fe38c54be1f9f238679d116f7ce21273ecf78b7f48b8d8a0",
+          "characters": 1563,
+          "contiguousOrderPreserved": true
+        }
+      ],
+      "images": [
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394307938-7745be84-c07d-4a7e-a35d-93e0e4408270.png",
+          "sha256": "3c8fa4e55d3e00cd095b8575faa3c179fd4903316a6a3a8a954b1fe75f7e4a1c",
+          "width": 1776,
+          "height": 415
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394309288-bc6f98af-1d96-4254-a08b-905baccc7fc9.png",
+          "sha256": "be6c7163a859a1e51723c3b2c5acb022d8140065ddbd035b45ce4356443d50d6",
+          "width": 1776,
+          "height": 904
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394310737-0e33a43f-8f05-4134-94b4-4985ae3ee8ac.png",
+          "sha256": "99cb7602b038888bcaf862459bc290d09e026c2c79a0a11f60af4df0853c0e42",
+          "width": 1776,
+          "height": 831
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394311917-b53d498e-fdd1-446b-a117-61a1d10d164a.png",
+          "sha256": "8c0305bc823851b56ceee8657a3e28775a7a6600d81230c58980f1361de037b7",
+          "width": 1776,
+          "height": 831
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394313404-3214d9f5-3d25-467c-b8d1-9786cdda4bfc.png",
+          "sha256": "dba54354266fbe46d481432fef8a25b36533272d83b85e16c7816bc3bde6eeb5",
+          "width": 1776,
+          "height": 336
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394314646-5ed7a32f-2c29-488e-b140-86bc81d8700d.png",
+          "sha256": "7477343919a4112ae26a1d4867bbf8c645f773d965e5fe2d1589ed5cacf96bcd",
+          "width": 1776,
+          "height": 831
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394294763-8a707742-3fff-4218-b173-292a01c3bc00.png",
+          "sha256": "de741f539339136923a67ac162e61b763242bb4644dec9024c0254d6e821c387",
+          "width": 1600,
+          "height": 902
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394296120-c87b9bbe-2168-4b22-a01c-2cc0ead6d068.png",
+          "sha256": "3705ad6992ddeb6ff1a147f63af3f8414957999f765a4280a6b321b384fde736",
+          "width": 1600,
+          "height": 726
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394297504-5e4935a2-a69f-42f0-9f0e-22077b6262e2.png",
+          "sha256": "e8899b0afcb906c77555b1866d281a977c54c8d930a7496dbabf15522eb0ca0d",
+          "width": 1600,
+          "height": 1036
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394298917-f14065c3-0965-471a-94db-4a7ce98d62f9.png",
+          "sha256": "bbe350bb51b2f7b9fa368cdc4da99d2e97654a329a9b5f1451f405f09140834a",
+          "width": 1600,
+          "height": 809
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394300275-93d120a2-8fc7-45a6-bc75-a7dded7b8cad.png",
+          "sha256": "33ae09b7910eeeb5eef5e326fb26bac4916e350cc019688fd309979178b6e69d",
+          "width": 1600,
+          "height": 885
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394302144-d0a2b79a-75dd-4748-9819-19177f48f645.png",
+          "sha256": "efa1a710823a6f987d8837704d8a6810d0ebe706a4f90e83ac7c18f990aadfb8",
+          "width": 1600,
+          "height": 1347
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394304408-03eff58e-b5bd-4e0b-ac2d-039050315a19.png",
+          "sha256": "a7e6f2c90041ab87afcbe3416c527e230627b2e069ac3e74bcf593eda4dac33d",
+          "width": 1600,
+          "height": 1000
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394306101-13a766ea-5b1f-4690-9bc9-e6fe157dc4ae.png",
+          "sha256": "5776791ebb28f2d0e14323e54e8750454afc4983131b40724e36dd373acdfd28",
+          "width": 1600,
+          "height": 915
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394315852-9d9ab9e7-a7e1-44d0-865b-74e621c778ce.png",
+          "sha256": "95eafd31abd9cb4d8b425eef58b82070383dd6ac0ae4a2f74d310fd0a6b9bf10",
+          "width": 1776,
+          "height": 682
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394317067-2d8f2eeb-e979-4721-abfb-22ac574d4fbd.png",
+          "sha256": "1c648f147e5e772fc1d7edb2e49ae7db53c74868d8e8d1cacb65bb0c4c9e6889",
+          "width": 1776,
+          "height": 606
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394318388-0eb42cd8-910e-4e24-a994-6fd90fb41360.png",
+          "sha256": "f5b6e6a3030b3d8fb82fc88d62abb62a4a00c0b8f2498ad4aa754c367d9935ea",
+          "width": 1776,
+          "height": 590
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394319775-489534b6-64b3-4cf9-a8d8-34c5bc75a11c.png",
+          "sha256": "a8e0da42e8c21e75a12fd114673444f116edfae1bfebc1bd7aa91244b898ff70",
+          "width": 1776,
+          "height": 831
+        },
+        {
+          "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394321049-6c07db66-300d-451f-b75e-c488056f0855.png",
+          "sha256": "009d1fafa2004d4a7f31c3222bbf17993a69dff6616d2c74739b4c1858508dd2",
+          "width": 1776,
+          "height": 606
+        }
+      ],
+      "aliases": {},
+      "wiki": {},
+      "leafCount": 733,
+      "missing": 0
     }
   }
 }

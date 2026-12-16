@@ -111,3 +111,15 @@ PDF·ZIP 파일 자체를 `web-dist`에 넣거나 새 다운로드 산출물로 
 읽기 화면을 열 때 두 파일을 미리 받고 현재 페이지 메모리에 보관한다. 받은 뒤 연결이 끊겨도 그 페이지에서 복사할 수 있다. 처음부터 파일을 받지 못하면 연결 확인과 재시도 안내를 표시한다. 복사 권한이 없을 때는 기존 직접 선택 대화창을 사용한다.
 
 배포 환경에서만 발생하거나 드러난 장표의 표시 문제는 `content/deck-web-styles.json`에 대상 HTML의 정확한 원본 해시와 별도 CSS를 등록하여 고친다. 원본 HTML·발표 엔진·문장·자료·링크는 보존하고, 원본 해시가 바뀌면 같은 CSS를 자동 적용하지 않는다. 이번 Vigen 장표의 16:9 그래프와 휴대폰 하단 출처 간격은 이 방식으로 검토한다.
+
+## 6.8.0 · 전체 용량 상한 해제와 Slides Ultra 글꼴 예외 · 2026-12-16
+
+사이트 소유자 지시(2026-12-16T03:38:45.209Z, 세션 9000becd-d26e-40dd-8660-a554df97d6d7): “예외를 붙여서 jet brains mono와 pretendard variable 로 올라가도록 하고, 24mb 제한 해제 (이거는 무료 vercel 용량 최대한 아끼면서 중복 버셀 백업 안만들면서 이미지류는 죄다 cloudflare r2링크로 따게 - cmds eagle 플러그인 cloudflare r2 업로드 기능 빌려서 그걸로 이미지 링크 딴거로 해서 - 한거였지, 하드 캡그런건 아니야)”.
+
+**전체 배포 한도.** 24MiB(`storage.maxBytes`)는 하드 캡이 아니라 무료 Vercel 용량을 아끼려는 목표였다. `content/site-policy.json`에서 이 값을 지우고, `scripts/verify-web-output.ts`는 값이 다시 설정된 경우에만 전체 합계를 검사한다. 용량을 아끼는 실제 규칙은 그대로 강제한다: 이미지·SVG 래스터는 CMDS Eagle의 R2 업로드 설정으로 올린 해시 검증 URL만 쓰고, web-dist에 미디어·PDF·ZIP·내장 바이트를 넣지 않으며, 개별 HTML 1MiB(`maxHtmlBytes`), `web-source-only.json`의 보관 전용 원본, 검색·읽기 중복 제거를 유지한다. 전체 크기는 계속 `validation/storage-report.json`에 기록한다.
+
+**글꼴 예외.** Achmage Slides Ultra 1920 5.1.0은 HTML마다 Pretendard Variable과 JetBrains Mono 부분 글꼴(36,980바이트, 플러그인 고정 파일 `src/assets/jbmono-subset.woff2`)을 내장한다. Pretendard Variable은 공용 글꼴 서비스에 이미 등록된 해시(`9599f12f…`)를 그대로 쓴다. JetBrains Mono 부분 글꼴은 공용 서비스에 새로 등록하려면 Wrangler 로그인이 필요해, 소유자 승인 예외로 같은 출처 파일을 사용한다.
+
+- `storage.fontExceptions`에 SHA256 `5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab`, MIME `font/woff2`, 주소 `/fonts/exceptions/<sha256>.woff2`, 보관 경로 `public/fonts/exceptions/<sha256>.woff2`, 라이선스 `public/fonts/licenses/<sha256>.txt`(SIL OFL 1.1 전문), 출처와 사용 작품을 적는다.
+- `assets:sync`는 이 해시의 내장 글꼴을 R2나 공용 서비스에 올리지 않고 위 주소로 연결한다. `build-web`은 이 파일 하나만 web-dist에 복사하고, `verify-web-output`은 같은 해시일 때만 배포 파일과 글꼴 주소를 허용한다. 목록에 없는 글꼴 바이너리·내장 글꼴·미등록 글꼴 주소는 기존처럼 실패한다.
+- 예외는 바이트 해시 단위다. 다른 해시나 다른 글꼴을 같은 방식으로 추가하려면 소유자 확인을 새로 받는다. 나중에 공용 서비스에 등록하면 이 예외를 지우고 공용 주소로 옮긴다.

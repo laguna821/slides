@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { load } from 'cheerio';
 import { verifyReaderExportFiles } from './reader-exports';
 import {policy} from '../src/lib/policy';
-import {readFontRegistry,validateFontManifest,checkFontReceipt} from './font-cdn';
+import {readFontRegistry,validateFontManifest,checkFontReceipt,fontExceptions,validateFontExceptions} from './font-cdn';
 import {readCollection,validateCollection,collectionRewrites} from './pele-collection';
 import {
   isBrandAsset,
@@ -17,12 +17,15 @@ import {
   siteOrigin,
   dataPattern,
   transformText,
+  sha,
 } from './web-assets';
 export async function verifyWebOutput(root = 'web-dist', sourceRoot = 'dist') {
   const manifest = await readManifest();
   const fontRegistry=await readFontRegistry();
   validateFontManifest(manifest,fontRegistry);await checkFontReceipt(fontRegistry);
   const fontUrls=new Set(Object.values(fontRegistry.fonts).map(f=>fontRegistry.origin+f.path));
+  await validateFontExceptions();
+  for(const e of fontExceptions)fontUrls.add(new URL(e.path,siteOrigin).href);
   const checkFont=(value:string,file:string)=>{const u=new URL(value,new URL('/'+file,siteOrigin));u.search='';u.hash='';assert(fontUrls.has(u.href),'Unregistered font URL in '+file+': '+value);};
   const collection=await readCollection();validateCollection(collection);
   for(const file of collection.files.filter(f=>f.mime.startsWith('font/')))assert(manifest.paths[file.path]===fontRegistry.origin+fontRegistry.fonts[file.sha256]?.path,'Collection font must share the verified public URL');
@@ -60,7 +63,11 @@ export async function verifyWebOutput(root = 'web-dist', sourceRoot = 'dist') {
     );
   };
   for (const file of list) {
-    assert(!/\.(woff2?|ttf|otf)$/i.test(file),'Font binary in Vercel deployment: '+file);
+    const exceptionFont=fontExceptions.find(e=>e.path==='/'+file);
+    if(exceptionFont){
+      const fontBytes=await fs.readFile(path.join(root,file));
+      assert(sha(fontBytes)===exceptionFont.sha256,'Font exception bytes changed in deployment: '+file);
+    } else assert(!/\.(woff2?|ttf|otf)$/i.test(file),'Font binary in Vercel deployment: '+file);
     assert(!isRemoved(file), 'PDF/ZIP in deployment: ' + file);
     assert(
       !isMedia(file) || isBrandAsset(file),
@@ -187,7 +194,10 @@ export async function verifyWebOutput(root = 'web-dist', sourceRoot = 'dist') {
         });
       }
   }
-  assert(bytes <= policy.storage.maxBytes, 'Deployment exceeds '+(policy.storage.maxBytes/1048576)+' MiB');
+  // Site policy 6.8.0: the former 24 MiB total was a soft quota target, not a hard cap (owner, 2026-12-16).
+  // A total is enforced only if one is configured again; per-HTML size and R2-only media still apply.
+  const maxBytes=(policy.storage as {maxBytes?:number}).maxBytes;
+  if(typeof maxBytes==='number')assert(bytes <= maxBytes, 'Deployment exceeds '+(maxBytes/1048576)+' MiB');
   return {
     version: 1,
     bytes,

@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { sha, type Manifest, type Asset } from './web-assets';
+import sitePolicy from '../content/site-policy.json';
 
 export const registryPath = 'content/font-cdn.json';
 export const receiptPath = 'validation/font-cdn-verification.json';
@@ -9,6 +10,34 @@ export const bundleDirectory = '.local/font-cdn/assets';
 export type FontFile = { sha256: string; bytes: number; mime: string; sourcePath: string; path: string; licenses: string[] };
 export type TextFile = { path: string; content: string; mime: string };
 export type FontRegistry = { version: 1; service: string; origin: string; fonts: Record<string, FontFile>; texts: TextFile[]; sameToneCss: string };
+/**
+ * Owner-approved same-origin font exceptions (site policy 6.8.0, docs/STORAGE-CONTRACT.md).
+ * A listed font is served from web-dist at its hash-pinned /fonts/exceptions/ path instead of
+ * the Cloudflare font service. Only the exact SHA256, MIME, archive path and license listed in
+ * content/site-policy.json are accepted; every other font still requires the public registry.
+ */
+export type FontException = { sha256: string; mime: string; family: string; path: string; sourcePath: string; license: string; origin: string; workIds: string[] };
+export const fontExceptions: FontException[] = ((sitePolicy as any).storage?.fontExceptions ?? []) as FontException[];
+export function fontException(digest: string): FontException | undefined {
+  return fontExceptions.find((e) => e.sha256 === digest);
+}
+export function isFontExceptionAsset(asset: Asset): boolean {
+  const e = fontException(asset.sha256);
+  return !!e && asset.kind === 'font' && asset.sourceHash === e.sha256 && asset.url === e.path &&
+    asset.sourcePath === e.sourcePath && asset.mime === e.mime;
+}
+export async function validateFontExceptions(root = process.cwd()) {
+  for (const e of fontExceptions) {
+    assert(/^[a-f0-9]{64}$/.test(e.sha256), 'Invalid font exception hash');
+    assert(e.path === '/fonts/exceptions/' + e.sha256 + '.woff2' && e.mime === 'font/woff2', 'Font exception must be a hash-named WOFF2 under /fonts/exceptions/');
+    assert(e.sourcePath === 'public' + e.path, 'Font exception archive path mismatch');
+    assert(e.family?.trim() && e.origin?.trim() && e.workIds?.length, 'Font exception needs family, origin and works');
+    const bytes = await fs.readFile(path.join(root, e.sourcePath));
+    assert(sha(bytes) === e.sha256 && fontMime(bytes) === e.mime, 'Font exception bytes changed: ' + e.path);
+    assert(/^public\/fonts\/licenses\/[a-f0-9]{64}\.txt$/.test(e.license), 'Font exception license path required');
+    assert((await fs.readFile(path.join(root, e.license), 'utf8')).trim().length > 200, 'Font exception license text required');
+  }
+}
 export async function readFontRegistry(): Promise<FontRegistry> {
   return JSON.parse(await fs.readFile(registryPath, 'utf8'));
 }
@@ -79,6 +108,7 @@ export async function validateFontArchives(registry: FontRegistry) {
 }
 export function validateFontManifest(manifest: Manifest, registry: FontRegistry) {
   for(const asset of Object.values(manifest.assets).filter(a=>a.kind==='font')) {
+    if(isFontExceptionAsset(asset))continue;
     const font=registry.fonts[asset.sha256];
     assert(font && asset.sourceHash===font.sha256 && asset.sourcePath===font.sourcePath && asset.bytes===font.bytes && asset.mime===font.mime && asset.url===registry.origin+font.path,'Unregistered/unpublished font; run upload:prepare: '+asset.sha256);
     assert(manifest.paths['/'+font.sourcePath.slice('public/'.length)]===asset.url,'Missing historical font redirect');
@@ -87,6 +117,7 @@ export function validateFontManifest(manifest: Manifest, registry: FontRegistry)
 export function connectFonts(manifest: Manifest, registry: FontRegistry) {
   const oldToNew: Record<string,string> = {};
   for(const asset of Object.values(manifest.assets).filter(a=>a.kind==='font')) {
+    if(isFontExceptionAsset(asset))continue;
     const font=registry.fonts[asset.sha256];
     assert(font,'Register font license before publication: '+asset.sha256);
     const url=registry.origin+font.path;

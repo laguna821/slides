@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {fontPath,fontMime,fontSourcePath,connectFonts,validateFontManifest,validateRegistry,type FontRegistry} from '../scripts/font-cdn';
+import {fontPath,fontMime,fontSourcePath,connectFonts,validateFontManifest,validateRegistry,fontExceptions,isFontExceptionAsset,validateFontExceptions,type FontRegistry} from '../scripts/font-cdn';
 import {sha,assetKey,transformText,type Manifest} from '../scripts/web-assets';
 const bytes=Buffer.from('wOF2fixture');const digest=sha(bytes);
 const css="@font-face{font-family:SameTone; font-weight:100 900}";
@@ -29,4 +29,18 @@ test('archive paths and public file addresses cannot escape or change content',(
   validateRegistry(registry);
   const mutated=structuredClone(registry);mutated.texts[0].content+='changed';assert.throws(()=>validateRegistry(mutated),/immutable/);
   const noLicense=structuredClone(registry);noLicense.fonts[digest].licenses=[];assert.throws(()=>validateRegistry(noLicense),/license/);
+});
+test('only the exact owner-approved font exception may bypass the shared font registry',async()=>{
+  await validateFontExceptions();
+  assert.equal(fontExceptions.length,1);
+  const e=fontExceptions[0];
+  assert.equal(e.family,'JetBrains Mono');assert.equal(e.path,'/fonts/exceptions/'+e.sha256+'.woff2');
+  const asset={sourceHash:e.sha256,sha256:e.sha256,bytes:1,mime:e.mime,kind:'font' as const,url:e.path,sourcePath:e.sourcePath,verifiedAt:'fixture'};
+  assert(isFontExceptionAsset(asset));
+  assert(!isFontExceptionAsset({...asset,url:'https://example.org'+e.path}));
+  assert(!isFontExceptionAsset({...asset,sourcePath:'public/fonts/shared/'+e.sha256+'.woff2'}));
+  const m=fixture();m.assets['font/woff2:'+e.sha256]=asset;
+  assert.throws(()=>validateFontManifest(m,registry),/Unregistered/);
+  const other=fixture();connectFonts(other,registry);other.assets['font/woff2:'+e.sha256]=asset;
+  validateFontManifest(other,registry);
 });
