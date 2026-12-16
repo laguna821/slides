@@ -14,7 +14,7 @@ import { readManifest } from './web-assets';
 // kept under content/ and never deployed. English comes from <from>/site/english.json (reviewed sentence dictionary).
 // Usage: tsx scripts/register-cmds-harness-talk.ts --from=<remake folder> [--collect]
 const id = 'cmds-harness-engineering-2026-12-19';
-const version = '1.0.0';
+const version = '1.1.0';
 const base = '/decks/' + id + '/v' + version;
 const stem = '12-19 CMDS 하네스 엔지니어링 컨퍼런스_안창현';
 const from = process.argv.find((a) => a.startsWith('--from='))?.slice(7);
@@ -45,22 +45,22 @@ const engine = {
 // Work metadata (Korean source; English in the reviewed dictionary).
 const title = '기록과 시행착오로 읽는 Achmage의 발전';
 const summary =
-  '휴먼볼트에서 스킬스, Achmage OS, Achmage MCP, Orca, Workbench, 봇 팀원까지, 실제로 막혔던 지점과 그때 만든 도구를 남은 기록으로 따라가는 50장 발표입니다.';
+  '휴먼볼트에서 스킬스, Achmage OS, Achmage MCP, Orca, Workbench, 봇 팀원까지, 실제로 막혔던 지점과 그때 만든 도구를 남은 기록으로 따라가는 57장 발표입니다.';
 const audience = 'AI 도구를 여럿 쓰면서 작업 기록·스킬·실행 환경을 어떻게 이어 갈지 고민하는 연구자와 지식노동자';
 const event = 'CMDS 하네스 엔지니어링 컨퍼런스 · 2026년 12월 19일';
 const body = [
   '실제로 막혔던 지점과 그때 만든 것을 남은 기록으로 따라갑니다. 사람의 메모 볼트에서 시작해 AI가 일하는 방법을 저장한 스킬, 세 컴퓨터를 잇는 Achmage OS, 새 Chat에서 지난 작업을 찾는 Achmage MCP, 여러 AI를 한자리에 모은 Orca와 Workbench, 봇 팀원까지 일곱 정거장을 지납니다. 발표 순서는 문제가 이어지는 순서이며 실제 날짜와 다릅니다.',
-  '2026년 12월 19일 CMDS 하네스 엔지니어링 컨퍼런스 발표입니다. Achmage Slides Ultra 1920 5.1.0의 Mono 밝은 테마와 고밀도 배치로 만든 50장 슬라이드에 Achmage MCP 구조를 그린 Archify 도면 6장, Field Guide 첫 화면, Workbench ‘팀 꾸리기’ 화면과 그 첫 답이 나온 경로를 담았습니다.',
+  '2026년 12월 19일 CMDS 하네스 엔지니어링 컨퍼런스 발표입니다. Achmage Slides Ultra 1920 5.1.0의 Mono 밝은 테마와 고밀도 배치로 만든 57장 슬라이드입니다. Archify로 그렸던 Achmage MCP 구조 도면 6장을 같은 Mono 도해로 다시 그렸고, Field Guide 첫 화면, Workbench ‘팀 꾸리기’ 화면과 그 첫 답이 나온 경로를 담았습니다.',
   '부록에는 장마다 기록이 확인해 주는 범위를 적었습니다. 점수·시각·수치는 남은 기록의 표기 그대로이며, 실측하지 않은 RAM 절감이나 확인되지 않은 연표로 넓혀 말하지 않습니다.',
   '한국어 발표 슬라이드와 한국어·영어 전체 읽기를 제공합니다.',
 ];
 const takeaways = [
   '막힐 때마다 다음 도구가 생긴 순서를 따라 휴먼볼트·스킬스·Achmage OS·Achmage MCP·Orca·Workbench의 역할을 구분합니다.',
   '‘AI가 작업을 마쳤다’와 ‘사람이 읽고 쓸 만하다고 판단했다’를 나누고, 사람이 거칠 단계의 수를 설계 기준으로 삼은 이유를 봅니다.',
-  'Archify 도면 6장과 실제 화면으로 Achmage MCP의 구조와 Workbench ‘팀 꾸리기’의 첫 답이 나온 경로를 확인합니다.',
+  'Mono 도해로 다시 그린 Achmage MCP 도면 6장과 실제 화면으로 Achmage MCP의 구조와 Workbench ‘팀 꾸리기’의 첫 답이 나온 경로를 확인합니다.',
 ];
 const topics = ['하네스 엔지니어링', '워크플로우 엔지니어링', 'AI 활용', '지식관리'];
-const label = '발표 슬라이드 · 한국어 50장';
+const label = '발표 슬라이드 · 한국어 57장';
 const posterAlt =
   '‘기록과 시행착오로 읽는 Achmage의 발전’ 발표 첫 화면 — 2026년 12월 19일 CMDS 하네스 엔지니어링 컨퍼런스 · 안창현';
 const featuredReason = '막힐 때마다 다음 도구를 만든 과정을 실제 기록으로 따라가는 하네스 엔지니어링 발표.';
@@ -74,6 +74,13 @@ const figureAlt = [
   'PKM·raw·wiki·실행·inbox·cache 사이의 흐름 도해',
   '03:15 프롬프트가 요구한 다섯 단계 도해',
   '새 Chat의 요청이 Tunnel과 Achmage 도구를 지나 workId 맥락에서 돌아오는 순서도',
+  'Achmage MCP 전체 구조 도해',
+  '기록 검색과 스킬 선택 구조 도해',
+  '다른 대화에서 초안 읽기와 Workbench에서 세션 잇기 도해',
+  '연구실과 노트북 사이의 단발 왕복 순서도',
+  'Chat에서 한글 표가 바뀌기까지의 도해',
+  '작업 보존과 재사용 도해',
+  '런타임의 자원·예산·검토 다섯 갈래 도해',
   'YAML을 채우고 누른 뒤 첫 답과 사람의 승인까지 이어지는 경로 도해',
   '한글 문서가 완성된 뒤 사람이 다시 요청하기까지 거치는 단계 도해',
   '사람과 문서 AI가 메인 세션으로 이어지는 왕복 도해',
@@ -125,7 +132,8 @@ const frames = $('.slide')
       });
     return { title: $(el).attr('data-title')!, leaves };
   });
-if (frames.length !== 50) throw Error('Expected 50 frames, found ' + frames.length);
+const expectedFrames = (deck.toString('utf8').match(/<div class="slide" data-title=/g) || []).length;
+if (!frames.length || frames.length !== expectedFrames) throw Error('Frame count mismatch: ' + frames.length + ' of ' + expectedFrames);
 
 // 2. Note sections, matched to frames by heading.
 const note = (await fs.readFile(path.join(from, stem + '.md'), 'utf8')).replace(/^---\n[\s\S]*?\n---\n/, '');
@@ -165,37 +173,55 @@ const image = async (file: string) => {
   if (!images.some((i) => i.url === a.url)) images.push({ url: a.url, sha256: a.sha256, ...pngSize(bytes) });
   return a.url;
 };
-function mermaid(src: string): string[] {
-  const lines = src.split('\n').map((l) => l.trim()).filter(Boolean);
+function mermaid(src: string): { groups: string[]; edges: string[] } {
+  const lines = src.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('%%'));
   const labels: Record<string, string> = {};
+  // Joined label lines read as one label: a line ending in "·" continues the list, one ending in "_" continues the word.
+  const clean = (t: string) =>
+    t.split(/<br\s*\/?>/i).map((x) => x.trim()).filter(Boolean)
+      .reduce((acc, part) => (!acc ? part : acc.endsWith('_') ? acc + part : acc.endsWith('·') ? acc + ' ' + part : acc + ' · ' + part), '')
+      .replace(/\s+/g, ' ').trim();
   const node = (token: string) => {
-    const m = /^(\w+)(?:\[(.+)\]|\{(.+)\}|\((.+)\))?$/.exec(token.trim());
+    const m = /^(\w+)(?:\[\((.+)\)\]|\(\[(.+)\]\)|\{\{(.+)\}\}|\[\/(.+)\/\]|\[(.+)\]|\{(.+)\}|\((.+)\))?$/.exec(token.trim());
     if (!m) throw Error('Unreadable Mermaid node: ' + token);
-    const label = m[2] ?? m[3] ?? m[4];
-    if (label) labels[m[1]] = label;
+    const label = m.slice(2).find((x) => x !== undefined);
+    if (label) labels[m[1]] = clean(label);
     return m[1];
   };
   if (lines[0].startsWith('flowchart')) {
-    const edges = lines.slice(1).map((l) => {
-      const m = /^(.+?)\s*-->\s*(?:\|(.+?)\|\s*)?(.+)$/.exec(l);
-      if (!m) throw Error('Unreadable Mermaid edge: ' + l);
-      return { a: node(m[1]), label: m[2], b: node(m[3]) };
-    });
-    return edges.map((e) => labels[e.a] + ' → ' + labels[e.b] + (e.label ? ': ' + e.label : ''));
+    const groups: { title: string; members: string[] }[] = [];
+    const edges: { a: string; b: string; label?: string }[] = [];
+    let open: { title: string; members: string[] } | null = null;
+    for (const l of lines.slice(1)) {
+      if (/^(?:classDef|class|style|direction|linkStyle)\b/.test(l)) continue;
+      const sub = /^subgraph\s+\w+\s*\[(.+)\]$/.exec(l);
+      if (sub) { open = { title: clean(sub[1]), members: [] }; groups.push(open); continue; }
+      if (l === 'end') { open = null; continue; }
+      const m = /^(.+?)\s*(?:-->|==>|-\.->)\s*(?:\|(.+?)\|\s*)?(.+)$/.exec(l);
+      if (m) {
+        const a = node(m[1]), b = node(m[3]);
+        for (const id of [a, b]) if (open && /\[|\(|\{/.test(id === a ? m[1] : m[3]) && !open.members.includes(id)) open.members.push(id);
+        edges.push({ a, b, label: m[2] ? clean(m[2]) : undefined });
+        continue;
+      }
+      const id = node(l);
+      if (open && !open.members.includes(id)) open.members.push(id);
+    }
+    return {
+      groups: groups.map((g) => g.title + ' — ' + g.members.map((id) => labels[id]).join(', ')),
+      edges: edges.map((e) => labels[e.a] + ' → ' + labels[e.b] + (e.label ? ': ' + e.label : '')),
+    };
   }
   if (lines[0] === 'sequenceDiagram') {
     const out: string[] = [];
     for (const l of lines.slice(1)) {
       const p = /^participant (\w+) as (.+)$/.exec(l);
-      if (p) {
-        labels[p[1]] = p[2];
-        continue;
-      }
+      if (p) { labels[p[1]] = p[2]; continue; }
       const m = /^(\w+)\s*(?:-->>|->>)\s*(\w+):\s*(.+)$/.exec(l);
       if (!m) throw Error('Unreadable sequence message: ' + l);
       out.push(labels[m[1]] + ' → ' + labels[m[2]] + ': ' + m[3]);
     }
-    return out;
+    return { groups: [], edges: out };
   }
   throw Error('Unsupported Mermaid diagram: ' + lines[0]);
 }
@@ -213,9 +239,15 @@ async function convert(md: string): Promise<string> {
       const alt = figureAlt[figure - 1];
       tr(alt);
       out.push('![' + altText(alt) + '](' + url + ')', '');
-      for (const item of mermaid(src.join('\n'))) {
+      const { groups, edges } = mermaid(src.join('\n'));
+      for (const g of groups) {
+        tr(g);
+        out.push('- ' + lit(g));
+      }
+      if (groups.length) out.push('');
+      for (const item of edges) {
         tr(item);
-        out.push('- ' + lit(item));
+        out.push((groups.length ? '* ' : '- ') + lit(item));
       }
       continue;
     }
@@ -460,7 +492,7 @@ await write(provenancePath, {
         { family: 'Pretendard Variable', sha256: '9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4', delivery: 'shared font CDN (registered)' },
         { family: 'JetBrains Mono', sha256: '5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab', delivery: 'same-origin font exception (site policy 6.8.0)' },
       ],
-      images: 9,
+      images: (deck.toString('utf8').match(/data:image\/[a-z+.-]+;base64,/g) || []).length,
     },
   },
   ownerDecisions: [
@@ -471,9 +503,19 @@ await write(provenancePath, {
       sessionId: session,
       at: '2026-12-16T03:38:45.209Z',
     },
+    {
+      quote: '스크린샷 들어간것들 혹시  archify로 그린 도표들인가? 그렇다면 achmage ultra 5.1 mono 테마에 맞게 세련되게  깔맞춤해서 그리는게 나을거 같은데 반응형으로.',
+      sessionId: session,
+      at: '2026-12-16T06:33:41.249Z',
+    },
+    {
+      quote: '지금 그리는 도표에서 회색 박스 안에 회색 박스가 또 들어가니까 밋밋하고 대비가 떨어지는데 디자인적으로 좀 맛없달까',
+      sessionId: session,
+      at: '2026-12-16T06:39:52.777Z',
+    },
   ],
   adaptation:
-    'The approved Slides Ultra export is published byte for byte. The site build replaces its embedded images with the verified R2 URLs, Pretendard Variable with the shared font CDN URL and the JetBrains Mono subset with the same-origin exception file. Slide order, layout and text are unchanged.',
+    'Version 1.1.0 redraws the six Archify drawings of Achmage MCP as Mono Mermaid diagrams in the deck (same components, groups, connection labels and summary cards, now responsive and text-based) and gives every flowchart the same contrast style: light boxes with dark outlines, dashed transparent groups and one inverted key node. The export is published byte for byte; the site build replaces its embedded images with verified R2 URLs, Pretendard Variable with the shared font CDN URL and the JetBrains Mono subset with the same-origin exception file, and admits exactly those origins in the deck’s own security policy. Version 1.0.0 (Archify images) is retired from the site.',
   notes: {
     state: 'unsupported',
     explanation: 'Slides Ultra 1920 has no presenter-notes runtime; the deck carries no notes envelope. The notesUnsupported contract pins its bytes, engine release and this owner decision.',

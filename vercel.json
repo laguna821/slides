@@ -183,6 +183,96 @@
       "permanent": false
     },
     {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-01.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404150808-9b373dca-74bc-4913-b95e-26c26f9c6dec.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-02.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404152778-0632fcef-b70a-48d7-8002-52fb500b499d.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-03.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404154424-38c2a101-5519-413f-8879-e929c48e1999.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-04.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404155936-cc832841-4cea-448d-9e58-9d1432d7c5e1.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-05.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404157477-cba94fda-0c0d-45db-b733-b7bda684a395.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-06.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394314646-5ed7a32f-2c29-488e-b140-86bc81d8700d.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-07.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404159122-0c2c694d-7cd6-4d63-ac4d-b933713c1d46.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-08.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404161076-57a95ccf-e5b5-4675-a569-40c24514e765.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-09.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404162729-8f0600e4-ac57-4665-aeb4-3b89fc946b90.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-10.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404164338-878b65f8-894f-47db-8926-d7c559503c7d.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-11.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404404894-79f94d8e-89a2-4f88-85cc-9929d549335a.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-12.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404167790-9af46385-2bb2-4b27-97ec-6442796ccaf8.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-13.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404169637-fc26b163-5537-4b69-8a2a-247e635d92df.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-14.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404171048-b7fad293-4c5a-49b7-8708-34e1916cf440.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-15.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404172451-25361554-aa99-4ea6-9630-6d0b48ed23df.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-16.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404173950-57eab3b9-091a-44eb-9daa-cb19ee0babb3.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-17.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404175291-49c15fe6-40ca-4321-ae8c-4f166a580f5a.png",
+      "permanent": false
+    },
+    {
+      "source": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-18.png",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404176795-54e8226f-1c0c-474a-a93b-0bcc1b44871e.png",
+      "permanent": false
+    },
+    {
       "source": "/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/hybrid.svg",
       "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1796035342808-bdcec24b-032a-4ba1-a749-bc754b69d06e.png",
       "permanent": false

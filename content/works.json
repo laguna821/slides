@@ -3,7 +3,7 @@
     "id": "cmds-harness-engineering-2026-12-19",
     "slug": "cmds-harness-engineering-2026-12-19",
     "title": "기록과 시행착오로 읽는 Achmage의 발전",
-    "summary": "휴먼볼트에서 스킬스, Achmage OS, Achmage MCP, Orca, Workbench, 봇 팀원까지, 실제로 막혔던 지점과 그때 만든 도구를 남은 기록으로 따라가는 50장 발표입니다.",
+    "summary": "휴먼볼트에서 스킬스, Achmage OS, Achmage MCP, Orca, Workbench, 봇 팀원까지, 실제로 막혔던 지점과 그때 만든 도구를 남은 기록으로 따라가는 57장 발표입니다.",
     "date": "2026-12-19",
     "registeredAt": "2026-12-16",
     "kind": "talk",
@@ -22,18 +22,18 @@
     "takeaways": [
       "막힐 때마다 다음 도구가 생긴 순서를 따라 휴먼볼트·스킬스·Achmage OS·Achmage MCP·Orca·Workbench의 역할을 구분합니다.",
       "‘AI가 작업을 마쳤다’와 ‘사람이 읽고 쓸 만하다고 판단했다’를 나누고, 사람이 거칠 단계의 수를 설계 기준으로 삼은 이유를 봅니다.",
-      "Archify 도면 6장과 실제 화면으로 Achmage MCP의 구조와 Workbench ‘팀 꾸리기’의 첫 답이 나온 경로를 확인합니다."
+      "Mono 도해로 다시 그린 Achmage MCP 도면 6장과 실제 화면으로 Achmage MCP의 구조와 Workbench ‘팀 꾸리기’의 첫 답이 나온 경로를 확인합니다."
     ],
     "event": "CMDS 하네스 엔지니어링 컨퍼런스 · 2026년 12월 19일",
-    "body": "실제로 막혔던 지점과 그때 만든 것을 남은 기록으로 따라갑니다. 사람의 메모 볼트에서 시작해 AI가 일하는 방법을 저장한 스킬, 세 컴퓨터를 잇는 Achmage OS, 새 Chat에서 지난 작업을 찾는 Achmage MCP, 여러 AI를 한자리에 모은 Orca와 Workbench, 봇 팀원까지 일곱 정거장을 지납니다. 발표 순서는 문제가 이어지는 순서이며 실제 날짜와 다릅니다.\n\n2026년 12월 19일 CMDS 하네스 엔지니어링 컨퍼런스 발표입니다. Achmage Slides Ultra 1920 5.1.0의 Mono 밝은 테마와 고밀도 배치로 만든 50장 슬라이드에 Achmage MCP 구조를 그린 Archify 도면 6장, Field Guide 첫 화면, Workbench ‘팀 꾸리기’ 화면과 그 첫 답이 나온 경로를 담았습니다.\n\n부록에는 장마다 기록이 확인해 주는 범위를 적었습니다. 점수·시각·수치는 남은 기록의 표기 그대로이며, 실측하지 않은 RAM 절감이나 확인되지 않은 연표로 넓혀 말하지 않습니다.\n\n한국어 발표 슬라이드와 한국어·영어 전체 읽기를 제공합니다.",
+    "body": "실제로 막혔던 지점과 그때 만든 것을 남은 기록으로 따라갑니다. 사람의 메모 볼트에서 시작해 AI가 일하는 방법을 저장한 스킬, 세 컴퓨터를 잇는 Achmage OS, 새 Chat에서 지난 작업을 찾는 Achmage MCP, 여러 AI를 한자리에 모은 Orca와 Workbench, 봇 팀원까지 일곱 정거장을 지납니다. 발표 순서는 문제가 이어지는 순서이며 실제 날짜와 다릅니다.\n\n2026년 12월 19일 CMDS 하네스 엔지니어링 컨퍼런스 발표입니다. Achmage Slides Ultra 1920 5.1.0의 Mono 밝은 테마와 고밀도 배치로 만든 57장 슬라이드입니다. Archify로 그렸던 Achmage MCP 구조 도면 6장을 같은 Mono 도해로 다시 그렸고, Field Guide 첫 화면, Workbench ‘팀 꾸리기’ 화면과 그 첫 답이 나온 경로를 담았습니다.\n\n부록에는 장마다 기록이 확인해 주는 범위를 적었습니다. 점수·시각·수치는 남은 기록의 표기 그대로이며, 실측하지 않은 RAM 절감이나 확인되지 않은 연표로 넓혀 말하지 않습니다.\n\n한국어 발표 슬라이드와 한국어·영어 전체 읽기를 제공합니다.",
     "artifacts": [
       {
         "id": "cmds-harness-talk-html",
         "type": "html",
         "role": "slides",
-        "url": "/decks/cmds-harness-engineering-2026-12-19/v1.0.0/index.html",
-        "label": "발표 슬라이드 · 한국어 50장",
-        "version": "1.0.0",
+        "url": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
+        "label": "발표 슬라이드 · 한국어 57장",
+        "version": "1.1.0",
         "modes": [
           "present",
           "read"
@@ -45,7 +45,7 @@
     "reader": {
       "version": "2.0.0",
       "source": "content/reading/cmds-harness-engineering-2026-12-19.md",
-      "sourceVersion": "1.0.0 · 2026-12-19",
+      "sourceVersion": "1.1.0 · 2026-12-19",
       "manifest": "content/reading/manifest.json",
       "editorialSource": "content/editorial/cmds-harness-engineering-2026-12-19.md",
       "editorialManifest": "content/editorial/cmds-harness-engineering-2026-12-19.json"

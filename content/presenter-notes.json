@@ -277,8 +277,8 @@
   "notesUnsupported": [
     {
       "workId": "cmds-harness-engineering-2026-12-19",
-      "url": "/decks/cmds-harness-engineering-2026-12-19/v1.0.0/index.html",
-      "sha256": "a6a205cf7f20d2daa8de988d941b53894b718a4b58cbd1af31278a4a82657fc4",
+      "url": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
+      "sha256": "d51c14da56845763739a5f444b31fa7e60ccda1401cf51044901ce9de31f344e",
       "notesState": "unsupported",
       "engine": {
         "name": "Achmage Slides Ultra 1920",

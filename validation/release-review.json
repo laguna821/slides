@@ -1,7 +1,7 @@
 {
   "policyVersion": "6.8.0",
   "status": "passed",
-  "environment": "Headless Chromium via Playwright on the actual web-dist preview (port 4331). Fresh on 2026-12-16: 0 route views of 0 changed routes (375/768/1440 × light/dark), 0 reader feature flows, 0 reader navigation rows and 0 narrow/wide editorial measurements. Retained from the published review: 1272 views of 212 byte-identical routes and their reader rows.",
+  "environment": "Headless Chromium via Playwright on the actual web-dist preview (port 4331). Fresh on 2026-12-16: 48 route views of 8 changed routes (375/768/1440 × light/dark), 2 reader feature flows, 12 reader navigation rows and 8 narrow/wide editorial measurements. Retained from the published review: 1224 views of 204 byte-identical routes and their reader rows.",
   "outputDirectory": "web-dist",
   "webAssets": {
     "status": "passed",
@@ -10539,330 +10539,6 @@
       "brokenImages": []
     },
     {
-      "route": "/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
       "route": "/en/talks/human-reading-writing-2026/read/",
       "width": 768,
       "theme": "light",
@@ -10971,114 +10647,6 @@
       "brokenImages": []
     },
     {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
       "route": "/talks/human-reading-writing-2026/read/",
       "width": 375,
       "theme": "light",
@@ -11179,6 +10747,438 @@
     },
     {
       "route": "/talks/media-colloquium-2026-06-10/read/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
       "width": 1440,
       "theme": "dark",
       "actualWidth": 1440,
@@ -12112,23 +12112,6 @@
       "evidence": "Actual web-dist preview through scripts/preview-web.ts; Playwright 1.62.1 and Chromium 158.0.8127.0. The isolated test browser uses the workspace HTTP proxy and trusts only the public keys of its existing Node CA certificate. Clipboard text/Markdown, downloads, image zoom, keyboard, language switching and theme persistence were exercised by scripts/review-reader-features.ts."
     },
     {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "version": "2.0.0",
-      "toc": true,
-      "anchors": true,
-      "copyText": true,
-      "copyMarkdown": true,
-      "copySection": true,
-      "download": true,
-      "graph": true,
-      "imageCount": 19,
-      "imageZoom": true,
-      "imageZoomApplicable": true,
-      "print": true,
-      "languageSwitch": true,
-      "evidence": "Headless Chromium (Playwright 1.62.1) against the npm run preview web-dist server on 2026-12-16; clipboard read, completed Markdown download, keyboard Enter/Escape and theme toggles exercised by scripts/review-reader-features.ts."
-    },
-    {
       "route": "/en/talks/human-reading-writing-2026/read/",
       "version": "2.0.0",
       "toc": true,
@@ -12163,23 +12146,6 @@
       "evidence": "Headless Chromium (Playwright 1.62.1) against the npm run preview web-dist server on 2026-12-16; clipboard read, completed Markdown download, keyboard Enter/Escape and theme toggles exercised by scripts/review-reader-features.ts."
     },
     {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "version": "2.0.0",
-      "toc": true,
-      "anchors": true,
-      "copyText": true,
-      "copyMarkdown": true,
-      "copySection": true,
-      "download": true,
-      "graph": true,
-      "imageCount": 19,
-      "imageZoom": true,
-      "imageZoomApplicable": true,
-      "print": true,
-      "languageSwitch": true,
-      "evidence": "Headless Chromium (Playwright 1.62.1) against the npm run preview web-dist server on 2026-12-16; clipboard read, completed Markdown download, keyboard Enter/Escape and theme toggles exercised by scripts/review-reader-features.ts."
-    },
-    {
       "route": "/talks/human-reading-writing-2026/read/",
       "version": "2.0.0",
       "toc": true,
@@ -12207,6 +12173,40 @@
       "download": true,
       "graph": true,
       "imageCount": 25,
+      "imageZoom": true,
+      "imageZoomApplicable": true,
+      "print": true,
+      "languageSwitch": true,
+      "evidence": "Headless Chromium (Playwright 1.62.1) against the npm run preview web-dist server on 2026-12-16; clipboard read, completed Markdown download, keyboard Enter/Escape and theme toggles exercised by scripts/review-reader-features.ts."
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "version": "2.0.0",
+      "toc": true,
+      "anchors": true,
+      "copyText": true,
+      "copyMarkdown": true,
+      "copySection": true,
+      "download": true,
+      "graph": true,
+      "imageCount": 20,
+      "imageZoom": true,
+      "imageZoomApplicable": true,
+      "print": true,
+      "languageSwitch": true,
+      "evidence": "Headless Chromium (Playwright 1.62.1) against the npm run preview web-dist server on 2026-12-16; clipboard read, completed Markdown download, keyboard Enter/Escape and theme toggles exercised by scripts/review-reader-features.ts."
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "version": "2.0.0",
+      "toc": true,
+      "anchors": true,
+      "copyText": true,
+      "copyMarkdown": true,
+      "copySection": true,
+      "download": true,
+      "graph": true,
+      "imageCount": 20,
       "imageZoom": true,
       "imageZoomApplicable": true,
       "print": true,
@@ -15960,240 +15960,6 @@
       ]
     },
     {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -12,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -12,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
       "route": "/en/talks/human-reading-writing-2026/read/",
       "width": 375,
       "theme": "light",
@@ -16662,240 +16428,6 @@
       ]
     },
     {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -12,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -12,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "themeSwitch": true,
-      "themeSync": true,
-      "themePersisted": true,
-      "tocReachable": true,
-      "keyboard": true,
-      "scrollShift": 0,
-      "automationFocusScrollShift": -472,
-      "positions": [
-        {
-          "position": "start",
-          "toolbarTop": 88,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "middle",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        },
-        {
-          "position": "end",
-          "toolbarTop": 0,
-          "controlsVisible": true,
-          "sameRow": true,
-          "noOverlap": true,
-          "minTarget": 45
-        }
-      ]
-    },
-    {
       "route": "/talks/human-reading-writing-2026/read/",
       "width": 375,
       "theme": "light",
@@ -17326,6 +16858,474 @@
     },
     {
       "route": "/talks/media-colloquium-2026-06-10/read/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -12,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -12,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -12,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -12,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "themeSwitch": true,
+      "themeSync": true,
+      "themePersisted": true,
+      "tocReachable": true,
+      "keyboard": true,
+      "scrollShift": 0,
+      "automationFocusScrollShift": -472,
+      "positions": [
+        {
+          "position": "start",
+          "toolbarTop": 88,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "middle",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        },
+        {
+          "position": "end",
+          "toolbarTop": 0,
+          "controlsVisible": true,
+          "sameRow": true,
+          "noOverlap": true,
+          "minTarget": 45
+        }
+      ]
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
       "width": 1440,
       "theme": "dark",
       "actualWidth": 1440,
@@ -17878,38 +17878,6 @@
       "columnWidth": 720
     },
     {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 320,
-      "theme": "light",
-      "actualWidth": 320,
-      "overflow": false,
-      "columnWidth": 284
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 320,
-      "theme": "dark",
-      "actualWidth": 320,
-      "overflow": false,
-      "columnWidth": 284
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1920,
-      "theme": "light",
-      "actualWidth": 1920,
-      "overflow": false,
-      "columnWidth": 720
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1920,
-      "theme": "dark",
-      "actualWidth": 1920,
-      "overflow": false,
-      "columnWidth": 720
-    },
-    {
       "route": "/en/talks/human-reading-writing-2026/read/",
       "width": 320,
       "theme": "light",
@@ -17974,38 +17942,6 @@
       "columnWidth": 720
     },
     {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 320,
-      "theme": "light",
-      "actualWidth": 320,
-      "overflow": false,
-      "columnWidth": 284
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 320,
-      "theme": "dark",
-      "actualWidth": 320,
-      "overflow": false,
-      "columnWidth": 284
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1920,
-      "theme": "light",
-      "actualWidth": 1920,
-      "overflow": false,
-      "columnWidth": 720
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
-      "width": 1920,
-      "theme": "dark",
-      "actualWidth": 1920,
-      "overflow": false,
-      "columnWidth": 720
-    },
-    {
       "route": "/talks/human-reading-writing-2026/read/",
       "width": 320,
       "theme": "light",
@@ -18063,6 +17999,70 @@
     },
     {
       "route": "/talks/media-colloquium-2026-06-10/read/",
+      "width": 1920,
+      "theme": "dark",
+      "actualWidth": 1920,
+      "overflow": false,
+      "columnWidth": 720
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 320,
+      "theme": "light",
+      "actualWidth": 320,
+      "overflow": false,
+      "columnWidth": 284
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 320,
+      "theme": "dark",
+      "actualWidth": 320,
+      "overflow": false,
+      "columnWidth": 284
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1920,
+      "theme": "light",
+      "actualWidth": 1920,
+      "overflow": false,
+      "columnWidth": 720
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1920,
+      "theme": "dark",
+      "actualWidth": 1920,
+      "overflow": false,
+      "columnWidth": 720
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 320,
+      "theme": "light",
+      "actualWidth": 320,
+      "overflow": false,
+      "columnWidth": 284
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 320,
+      "theme": "dark",
+      "actualWidth": 320,
+      "overflow": false,
+      "columnWidth": 284
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
+      "width": 1920,
+      "theme": "light",
+      "actualWidth": 1920,
+      "overflow": false,
+      "columnWidth": 720
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read/",
       "width": 1920,
       "theme": "dark",
       "actualWidth": 1920,
@@ -18078,7 +18078,7 @@
     "quizOptions": 45,
     "sourceEqual": true
   },
-  "digest": "ae11ddce5c8fd691120aa04a78cc1b37d6f7af83345ad188e3567f34b04861f1",
+  "digest": "716b4f42be100e3926fdea199088029568120e12aa4b824acc55abaca527b131",
   "sourceFiles": {
     ".gitattributes": "07b9ec080b7f5e2c4924cd916a22e5a3277b9b2837dd610102bf44a7c6b118e8",
     ".github/workflows/pele-source-preview.yml": "0fe99007faa9afdbfb41b52aa27002b643398f5d8d40f679047cf916ba729fa8",
@@ -18089,8 +18089,8 @@
     "content/deck-web-styles.json": "878318d38174fd95eb1eefe19207a3c9f9ebae84cefb77323524e07639c52488",
     "content/editorial/ai-reading-pilot.json": "dc48be91651a7a2cd54be84b04ba0f38ad95eacf452a169f7042f9ace0049109",
     "content/editorial/ai-reading-pilot.md": "ba539cefa084ba5c6ca4cbede9d91b65d7bb9f039c505ab8e66d8b77e7e94644",
-    "content/editorial/cmds-harness-engineering-2026-12-19.json": "dddf34b7e8a4d48dca559ec5e02c27ec18e39ba5fdc3060db63a99cdc393fdc2",
-    "content/editorial/cmds-harness-engineering-2026-12-19.md": "4f4da9b5142b5e00a6d6dd3f910087209e88495a5eeb0790e83a47cd09d9acb6",
+    "content/editorial/cmds-harness-engineering-2026-12-19.json": "dbb8ee95b1afe3cb0d14c2497b673cc427a61b3aca3b548ed2b8c8354bb67030",
+    "content/editorial/cmds-harness-engineering-2026-12-19.md": "50f229c743570a1fb520cc6375204da0b8292c2d8183fc1ca2771b29c7da665c",
     "content/editorial/correlation-vs-causation-2026-12-01.json": "7d6249025182a188588d5cbd85f6cdace5193ceb96629cc2b13485277595e75d",
     "content/editorial/correlation-vs-causation-2026-12-01.md": "48c5525dc97ebc27c9ae91e2e2f277d973cf531cff78b0609f03c61195c6b33c",
     "content/editorial/educational-harness-workshop-2026-07-06.json": "76e878203e13a13a401d22bc9b459ccbb6f28ed6abc74d14b8c2fd130fda063b",
@@ -18111,7 +18111,7 @@
     "content/editorial/why-research-hypotheses-2026-11-03.md": "41a2192ce9c0a662d48eb389900eef89b58259cbc8bc3e2f0f2947ea502ef208",
     "content/experiments.json": "1ff5afa1732be5c3f46feff2f3929f75e50d87f2cd18b966403feb9534a3ee69",
     "content/font-cdn.json": "b3836bcffe8967fe875f2dfdc6ce295bf2bd8ad91f74fa81b7732e148c96c8df",
-    "content/i18n/en.json": "66afc7b6655c5a3c30a79785eeae2686e53306cf66c87f6291b22b8e8848227b",
+    "content/i18n/en.json": "9633192261ca47eab5fd5253d2b23c5761f6e4b0b3efaeeb6d9111671a1bb831",
     "content/i18n/figure-manifest.json": "521f9e4691a3ec30a917605049531d2efcdada03dc4c6e549b3234a907eaad2f",
     "content/i18n/figure-strings.json": "baf483d35c0cd0a1c80d6636ae77ad453422cb9f6e4188f98ee4f862b4eca682",
     "content/i18n/figures.json": "056d8ecac958e32ab1ccd14b61dee6291e15d9c83cfc1d083b5ea5bc80916c31",
@@ -18121,31 +18121,31 @@
     "content/pele-collection.json": "63f169683c05276c0edb5d8b61ec009f8e5fec4a4cfa171156ad9207e7a95d7c",
     "content/pele-examples.json": "820ae19070b4d235cdf781cb4767f3cda7ce873de78a134f676ec99e0efd5c76",
     "content/pele-researchers.json": "181f55dc98bb78608d4dad2da529011f37a935cbf7d303e05643c2cf01e2fe92",
-    "content/presenter-notes.json": "152e1ca7aa2255d79be36dbe2aa8caf3adeeaf19e7501e72dfbb8c2cd97c14f7",
+    "content/presenter-notes.json": "33fe210583f83f87761b0c57b2a9215a7e06e222268c2e65863a04b3dc7b051a",
     "content/print-manifest.json": "0b1be8fecff95bde2828809b861ddca459a7b55d33f319b0a6c6abb6c878bf1e",
     "content/print.json": "96a1a2f2a71110fc8784d2b513a42a5eb1631db6c62df15f65fd36b1bae446cf",
     "content/reading/ai-reading-pilot.md": "11f75a0b2a24026ac2bf073d960b12c43896597d1ef89e4a584deb3b92c199b7",
-    "content/reading/cmds-harness-engineering-2026-12-19.md": "2c718fa9830f352e4aca1bc26e4d73ad6ef2bfa1dbe234091bd09f438914ab47",
+    "content/reading/cmds-harness-engineering-2026-12-19.md": "37c181c849682cf55de52655f362cfdb52dbe1b8502d00cf85558db55f95a98d",
     "content/reading/correlation-vs-causation-2026-12-01.md": "d715fb5c69a950bc10e8169d5702bc7cdede25101e9260136847e046ad0bdf9d",
     "content/reading/educational-harness-workshop-2026-07-06.md": "98883f750f4d37ebaf319f6f0a55c4fbb55338b9a2cd60e83d4c12edba93c138",
     "content/reading/educational-harness-workshop-2026-07-06.previous.md": "8a436523630e2d57232f1b4055895cf130ea010595451290e3ed1f64dbba4769",
     "content/reading/from-sample-to-population-2026-11-10.md": "fae63dd41182f1b2c99e346d162c85fb72cf8ab809e729d0fa3ef4339a2cb807",
     "content/reading/human-reading-writing-2026.md": "1e6ef6fa2ae156a80fd45725cb0e471429e52788a717fb501b3425e0875f2535",
     "content/reading/human-reading-writing-2026.previous.md": "4abdf7ca27c068d16477154ca6a5001925c7f095ae8018bd890c734fbeea549f",
-    "content/reading/manifest.json": "b8a99d6a6fbbc11b079476254dc40fc5a1f49f8545a91d4872988acc295263fa",
+    "content/reading/manifest.json": "722080336a02b9b42529b1c7bae2082a546374696c723bcae6b739118717d995",
     "content/reading/media-colloquium-2026-06-10.md": "1558c045f1756352f9f7ac269d66e24fa4853c07922d7aa6bbc508419e0ff5de",
     "content/reading/media-colloquium-2026-06-10.previous.md": "e90aed8961a7744293fe26d8099abc343e96a4d142c485f5a96ce234cbb504a0",
     "content/reading/p-value-and-hypotheses-2026-11-17.md": "3d79481990c338443d6819dcc26a0d20333402449d14b9f6cfd43fc6a7c104e3",
-    "content/reading/sources/cmds-harness-engineering-2026-12-19.html": "b41db60a7a428da04db5e17f0e5cb0032e900896afbc9c112c846e87bfb2050e",
+    "content/reading/sources/cmds-harness-engineering-2026-12-19.html": "a5e9dff28d88e3d41cbffa0670c4920bc88bf873549ee1d6b79489ee837ac1cf",
     "content/reading/still-working-on-my-topic-2026-10-20.md": "81dec6702f0bc07d8174c06fe49493c7fb26738e759b5e3d6268cc212ecfcdaf",
     "content/reading/survey-scale-intro-2026-10-13.md": "96193468b0a073d8dcd807d095ece4d464c79734b6ac5001e6c6af03605ef868",
     "content/reading/why-research-hypotheses-2026-11-03.md": "f277b9c16d53a518da3f7ff1e16dbed80ccf4c8fcd9822931855955311f1522a",
     "content/resources.json": "0e9ca0b04a53d303d3ae1cb49e0c4c81e1eeed421855046281e33a416d321be7",
     "content/site-policy.json": "7f7112cd12cd21280839a5afb37c3ca01d724342ce0256a90700a20b4bd11bd9",
     "content/usages.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "content/web-assets.json": "8b60cf36563e3de157ff105b09d921389541ef1d41c1b4874678e47a5cc06745",
+    "content/web-assets.json": "c0440565e3040be41e1615c2a356231d3d3843fa40c89a6b1dd4f9cb4340d258",
     "content/web-source-only.json": "486a18b3dcfffcd35edf2bf55a06d8cb76f78b512400280ce4439f50adf37eec",
-    "content/works.json": "d1ed7479118a4cd91370dddf70642b9c49f097d71e6f8c9ba0eb64316edd51b2",
+    "content/works.json": "9a3d899398c836479a8e0d5a0f1376c1ca546c7fbe379b0a6b04009f150e17f7",
     "docs/AS-REDESIGN.md": "cc421ae57dc934c02d7cf0031083a97e7cbc9862bff641e4ff7474fb9dc6704f",
     "docs/AS019-READER-VALIDATION.md": "d96e5ec0151a0cceab4046a1dc4962722f314e763fe45b4e27d48a58ae2738f4",
     "docs/AS020-PRINT-VALIDATION.md": "18838bb295433f60a283e53452775ee15966c92844f3bbde0d0d00599b4e1b40",
@@ -18182,13 +18182,13 @@
     "docs/REMOTE-CHANGE-CONTRACT.md": "59f4867f4c2d5983d4fe906f083352bb5cfd5a92defd862d62abc8c527b7160f",
     "docs/RESEARCH.md": "be5ae4588853ae2bf09ec411a7b22bf3ede319242e3f096eb33e38a7b160fb26",
     "docs/RESEARCHERS-GATEWAY.md": "24aadd8d4f826af8b7090d473689df8e14d51007805d20c4e2c52b294cb049f6",
-    "docs/SITE-CONTRACT.md": "080adcf0862acc305f3b6dd48ec4b1bebef688f9da11fc120dc96481a09645e7",
+    "docs/SITE-CONTRACT.md": "8a6139cce1eba6226e20d56a1694015b4806694d97c4a82e01e5bd1554907cf0",
     "docs/STORAGE-CONTRACT.md": "4157b4d091d9d05db575169156fb3d23316bc5b8bfe0a6068ba124e9d975133a",
     "docs/THIRD-PARTY.md": "f4938335508fa86b883441c5daa1b15703388da09977f3d0cd2bc24727c80410",
     "docs/UPLOAD-CONTRACT.md": "47a8fc8a5d166bcf088881fe136a3fc17371cf09ad7b7b6dd88189047f1e08dd",
     "docs/VALIDATION.md": "b5f78e3b37ba01d336ee1e491d86bb2ebfd8e95f385dd2c12e0773fd3de423d8",
     "docs/asset-provenance.json": "c69d6e38ab29c7e4d49d17e4a82c243ffd828da5d942fca60de5eaece7c663da",
-    "docs/cmds-harness-engineering-2026-12-19-provenance.json": "4f0adba37c06e1ead3d1e92b39afe97645674b7c5b74fdb35726a297164db0f7",
+    "docs/cmds-harness-engineering-2026-12-19-provenance.json": "170f4cfe3e544a3b10b8594ce4b2791a12efba21288a7f8d2d08670521f82208",
     "docs/correlation-vs-causation-2026-12-01-provenance.json": "e6fa4cb89bdd8bbc551fb8bce2d296f22acbf426d0dbdf2acb4b5653d8b10d82",
     "docs/educational-harness-provenance.json": "c5e87fc96ab7cd2f15b6796a2a2124f1ba80145fe653a4dc144298fcfb0700e8",
     "docs/educational-harness-verification.json": "7cb928e450cc2210cfb6bda8494ade195a416b62e2b608b1360fdd85e0170220",
@@ -18225,18 +18225,25 @@
     "public/brand/favicon.svg": "d18389bf1b5a6ac92ddb33dc06160a7c4f3cbe86fa8d2441bdc52236dd2f17c9",
     "public/captions/book.vtt": "dd1e351eda609dcdb17d1b9ddf692cf7ea7a16a8880709d5fef9ea44ff2a7bae",
     "public/captions/city-pulse-180.vtt": "191b5bca4400ce9f97ccdd5529ef6e05b7a4cfa0afea5b5dec7947e09c62488a",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/index.html": "a6a205cf7f20d2daa8de988d941b53894b718a4b58cbd1af31278a4a82657fc4",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-01.png": "3c8fa4e55d3e00cd095b8575faa3c179fd4903316a6a3a8a954b1fe75f7e4a1c",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-02.png": "be6c7163a859a1e51723c3b2c5acb022d8140065ddbd035b45ce4356443d50d6",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-03.png": "99cb7602b038888bcaf862459bc290d09e026c2c79a0a11f60af4df0853c0e42",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-04.png": "8c0305bc823851b56ceee8657a3e28775a7a6600d81230c58980f1361de037b7",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-05.png": "dba54354266fbe46d481432fef8a25b36533272d83b85e16c7816bc3bde6eeb5",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-06.png": "7477343919a4112ae26a1d4867bbf8c645f773d965e5fe2d1589ed5cacf96bcd",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-07.png": "95eafd31abd9cb4d8b425eef58b82070383dd6ac0ae4a2f74d310fd0a6b9bf10",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-08.png": "1c648f147e5e772fc1d7edb2e49ae7db53c74868d8e8d1cacb65bb0c4c9e6889",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-09.png": "f5b6e6a3030b3d8fb82fc88d62abb62a4a00c0b8f2498ad4aa754c367d9935ea",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-10.png": "a8e0da42e8c21e75a12fd114673444f116edfae1bfebc1bd7aa91244b898ff70",
-    "public/decks/cmds-harness-engineering-2026-12-19/v1.0.0/reader/diagram-11.png": "009d1fafa2004d4a7f31c3222bbf17993a69dff6616d2c74739b4c1858508dd2",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html": "d51c14da56845763739a5f444b31fa7e60ccda1401cf51044901ce9de31f344e",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-01.png": "b1e9289268e0aeb6d91664ac467c1004eeae688b0e6a8e056ba8ecd452081fc7",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-02.png": "8f4bca2b43870a46befb219063ea6ba6d82f663a356bf49e379202bc0e43e38d",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-03.png": "eaccff575a6e2485e077d24b9dde656d7ce3eaf0b84ba7d00cf954f705c720ef",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-04.png": "185f9faab00912b23823b066e0376c0abc93113f84485d72cb97a273efaba6f6",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-05.png": "6eef0e0acc3287c4ad7b343cb11397b1d235d5ceb49395474d9d6206a42363fb",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-06.png": "7477343919a4112ae26a1d4867bbf8c645f773d965e5fe2d1589ed5cacf96bcd",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-07.png": "7e2a6655ab234172b2a2bf2d13bdf70f34066f79da8d9a78cfd724060f9e9ff4",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-08.png": "e407eb9d6e15f3dd1903b94ee4673f77de6912acb3244193404d24cf0641d7e0",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-09.png": "a1caaa232b25151e124821a635c27c47610b62892f29912d448b479af4ccc29d",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-10.png": "126e403ee97c3aeeda6eced0bf57d132b402f37c669e82f5a94c5c3cd18dd9cf",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-11.png": "6e59510ba630df519fba30227ea36ff22ad5f44e6f5ea8ea7ea93ee2c45c94ab",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-12.png": "9aca80431ab4670845efbd7e68eda7f9e6049258a7af5419303d3901e75495c0",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-13.png": "028319291bb3191cb7c8ba825c6205c0dd1a5715eb9bf5a9f254d9e83ff6b834",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-14.png": "957d176d37bce123889cae216f62c33f011c031c19401f3c79f61d5bb2d6f067",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-15.png": "1cb6f6b31e95814e6d7ca649d8797d5227cd887934cb90a64197fcb606eca08d",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-16.png": "993761aa0407eac56569217720d9759fc233babb9c1c9bd139ec55826f6b4230",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-17.png": "e1dbb70f892737b46db71da8c6e765c5f3691c76632b0ca529033a663c266d78",
+    "public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-18.png": "4e4380a950a89068558983da85d8a313519cd50ecf0be995042cb9ffbd1fb22a",
     "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/hybrid.svg": "2c70a550ac5e05c2e464c933c2c21bccb086ce956d5ca95cc7661413a137dfa0",
     "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/simulation.svg": "2ccb300655497f430e613820ed8885406cda3d055e30106f8a326a0c1fdb9516",
     "public/decks/correlation-vs-causation-2026-12-01/v1.1.0/assets/charts/stories.svg": "04a4e985dd576eb56f034660f9ea9a301995782373a7a41ea1a9b6af0be94f6a",
@@ -18972,7 +18979,7 @@
     "scripts/english-print-contract.ts": "a3545dbeb4efeee7b198bb53fb6c37531936093428c80ba49776cfc833a24a3c",
     "scripts/experiments.ts": "4994fe881c1dc92b92896d1819cdd003431f3ede26d04ef67bec68f0cd95d5d2",
     "scripts/finalize-bilingual-review.ts": "a52bc0ad88ef9c44b637df09d3e6466a8717ccf45526f0ea44aabcf599e0bcc4",
-    "scripts/finalize-cmds-harness-review.ts": "c1d7863746b66cec7e9db8f9a97d116326246716b915b57f8824690dbc0931a0",
+    "scripts/finalize-cmds-harness-review.ts": "ccd21fa67827ebf5b8470b922009557eef3f6ce9e1549ac2d7cb72077ce8fb67",
     "scripts/finalize-hypothesis-review.ts": "bfa581f1d5d205fb26248a271e4287261d3071eabcb3ca662cb0a0ece3eeccfc",
     "scripts/finalize-p-value-review.ts": "bb8ac2e0ab10293865a85f9376b4b0b84ee10b760c14819bce6f55a0de62c7f3",
     "scripts/finalize-sample-population-review.ts": "dfd07d640d190f30d3e5d01e5ff9d426b1147ea78dd19f2df5109d714528b130",
@@ -19008,7 +19015,7 @@
     "scripts/publication-approval.ts": "d20f9e89529856c2be48353265fc4c3a15cec2581693d5263e99ea84871c15d9",
     "scripts/reader-exports.ts": "a63e31bd134fe2082459035281169ec2d985f233b01f84801657f539a2175707",
     "scripts/reader-image-url.ts": "a2ba60eab3718c0d387eabbf544190e1a39ae040942892baa946e4856364e229",
-    "scripts/register-cmds-harness-talk.ts": "645e9b60c371417164973b12eaaed4da40f409b74ec0cdbeb5d716560dab849c",
+    "scripts/register-cmds-harness-talk.ts": "e3b8664f610f67e0dc673eab86a1efc3e697c094e6ea0614c022b5e5d39fa12c",
     "scripts/register-hypothesis-lecture.ts": "88d5c79a42bb18a6fe95fc3feb6be44437130f91c7babe473ccc170be2d2066d",
     "scripts/register-p-value-lecture.ts": "bb72b202df62ae96156db998120fa41d2bbf999ad8143d685c33a336a88764ea",
     "scripts/register-recomposed-lecture.ts": "44c4a4d8cca128fa0529a1e66c4e7a102934a1aa2ab55783eed4167d6c4a4379",
@@ -19140,12 +19147,12 @@
     "tests/web-assets.test.ts": "f1bb623143bb23cd082da6c5f3cced911cb3bcb3f885c3b38a33f3d0ab089d8b",
     "tests/web-output.test.ts": "0d0c619382db3646e538318996712af29164aa06bc96c7eefdcdd7fad5b7d5d0",
     "tsconfig.json": "d8a3c8cbac653061b04890991a919d6bb9a1daefa810f006702007f2319dcb95",
-    "vercel.json": "248c1ccf7d8f07fbc6f21c4273364903313795406d8c52348d0239451ffed55b"
+    "vercel.json": "50bf693d8c1fdb467b1db573bfd10dd579afda1116fac3b5050a5f8464d4a745"
   },
-  "reviewedAt": "2026-12-16T06:37:09.854Z",
+  "reviewedAt": "2026-12-16T07:12:28.260Z",
   "retainedEvidence": {
-    "baseline": "22554faa948437e957908f7d827fb70afee09df4cf2a11cbfb73532089496a55",
-    "reviewedAt": "2026-12-16T04:45:38.878Z",
+    "baseline": "ae11ddce5c8fd691120aa04a78cc1b37d6f7af83345ad188e3567f34b04861f1",
+    "reviewedAt": "2026-12-16T06:37:09.854Z",
     "verifiedUnchangedFiles": [
       "public/experiments/pkm-poster-2026/cmds-dark.svg",
       "public/experiments/pkm-poster-2026/cmds-reconstructed.svg",
@@ -19206,22 +19213,18 @@
     ],
     "reason": "Pinned poster and experiment sources are byte-identical to the previous review, so their detailed poster geometry and series receipts are kept as prior evidence, not relabelled as fresh. Routes whose web-dist HTML is byte-identical to the published release keep their previous view, reader, navigation and editorial rows; every changed or new route was measured fresh.",
     "unchangedRoutes": {
-      "comparedAgainst": "https://achmage-slides.vercel.app (published main 0fe2a12, reviewed digest 22554faa948437e957908f7d827fb70afee09df4cf2a11cbfb73532089496a55)",
+      "comparedAgainst": "https://achmage-slides.vercel.app (published main cef1a65, reviewed digest ae11ddce5c8fd691120aa04a78cc1b37d6f7af83345ad188e3567f34b04861f1)",
       "method": "SHA-256 of each web-dist route HTML against the production response",
-      "comparedAt": "2026-12-16T06:36:18.143Z",
-      "count": 212,
+      "comparedAt": "2026-12-16T07:09:08.681Z",
+      "count": 204,
       "routes": [
-        "/",
         "/404.html",
         "/about/",
-        "/archive/",
         "/brand/",
         "/courses/",
         "/courses/communication-research-methods-ii-2026-2/",
-        "/en/",
         "/en/404.html",
         "/en/about/",
-        "/en/archive/",
         "/en/brand/",
         "/en/courses/",
         "/en/courses/communication-research-methods-ii-2026-2/",
@@ -19256,8 +19259,6 @@
         "/en/talks/achmage-sametone/",
         "/en/talks/ai-reading-pilot/",
         "/en/talks/ai-reading-pilot/read/",
-        "/en/talks/cmds-harness-engineering-2026-12-19/",
-        "/en/talks/cmds-harness-engineering-2026-12-19/read/",
         "/en/talks/correlation-vs-causation-2026-12-01/",
         "/en/talks/correlation-vs-causation-2026-12-01/read/",
         "/en/talks/educational-harness-workshop-2026-07-06/",
@@ -19379,8 +19380,6 @@
         "/talks/achmage-sametone/",
         "/talks/ai-reading-pilot/",
         "/talks/ai-reading-pilot/read/",
-        "/talks/cmds-harness-engineering-2026-12-19/",
-        "/talks/cmds-harness-engineering-2026-12-19/read/",
         "/talks/correlation-vs-causation-2026-12-01/",
         "/talks/correlation-vs-causation-2026-12-01/read/",
         "/talks/educational-harness-workshop-2026-07-06/",
@@ -19425,7 +19424,16 @@
         "/videos/"
       ]
     },
-    "freshRoutes": [],
+    "freshRoutes": [
+      "/",
+      "/archive/",
+      "/en/",
+      "/en/archive/",
+      "/en/talks/cmds-harness-engineering-2026-12-19/",
+      "/en/talks/cmds-harness-engineering-2026-12-19/read/",
+      "/talks/cmds-harness-engineering-2026-12-19/",
+      "/talks/cmds-harness-engineering-2026-12-19/read/"
+    ],
     "ownerInstruction": {
       "quote": "뭔 테스트를 이렇게 많이 계속 해 올리라니까 다 패스하고",
       "sessionId": "d84382cc-a386-4a0d-a01c-033cca6a0604",
@@ -20726,6 +20734,7 @@
     ],
     "retiredFromFeatured": "achmage-sametone",
     "visualReview": "The Korean home page (new 2×2 featured order, 27 public projects), the new Korean detail page and the English reading page at 375 px dark were inspected in screenshots; every new and changed route was measured at 375/768/1440 in both themes. The deck itself was captured frame by frame at 1600×900 (50 frames) in its remake folder; the deployed copy carries no embedded bytes and links its fonts to the shared CDN (Pretendard Variable) and the same-origin exception (JetBrains Mono).",
+    "version110": "Version 1.1.0 replaces the six Archify image drawings with Mono Mermaid diagrams (components, groups, connection labels and summary cards kept) and gives all flowcharts one contrast style after the owner noted that grey boxes inside grey groups looked flat. The 57 frames were captured at 1600×900 and inspected; the rebuilt web-dist deck was opened in Chromium through the preview server (2/2 screenshots decoded, Pretendard Variable loaded, no CSP violation). The 1.0.0 deck path is retired.",
     "deployedDeckFix": "After the first deployment (main 0fe2a12) the owner saw that the deck showed no images. Cause: the Slides Ultra export carries its own Content-Security-Policy (img-src data:; font-src data:), so the web copy’s R2 images, the Pretendard CDN font and the same-origin JetBrains Mono file were blocked. scripts/web-assets.ts now widens only img-src and font-src with the origins the rewritten document actually references; the archived deck bytes are unchanged. The rebuilt web-dist deck was opened in Chromium through the preview server: 8/8 images decoded at 1600 px, Pretendard Variable loaded, no CSP violation or page error.",
     "contracts": [
       "STORAGE 6.8.0: total deployment cap removed as a soft target; JetBrains Mono same-origin font exception",
