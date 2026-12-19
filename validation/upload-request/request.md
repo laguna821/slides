@@ -5,65 +5,21 @@
 - 정책: 6.8.0
 - 서체: Achmage SameTone 1.000 Full /100–900
 - 언어: 한국어와 영어 동시
-- 변경 파일: 52개
-- 배포 입력 해시: `716b4f42be100e3926fdea199088029568120e12aa4b824acc55abaca527b131`
+- 변경 파일: 8개
+- 배포 입력 해시: `dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c`
 - 검토: 통과
 - 사용자 확인: 현재 해시와 일치
 
 ## 변경 파일
 
-- `AGENTS.md`
-- `content/editorial/cmds-harness-engineering-2026-12-19.json`
-- `content/editorial/cmds-harness-engineering-2026-12-19.md`
-- `content/i18n/en.json`
-- `content/presenter-notes.json`
-- `content/reading/cmds-harness-engineering-2026-12-19.md`
-- `content/reading/manifest.json`
-- `content/reading/sources/cmds-harness-engineering-2026-12-19.html`
-- `content/site-policy.json`
-- `content/web-assets.json`
-- `content/works.json`
-- `docs/BILINGUAL-CONTRACT.md`
-- `docs/PRESENTER-NOTES-CONTRACT.md`
-- `docs/SITE-CONTRACT.md`
-- `docs/STORAGE-CONTRACT.md`
-- `docs/UPLOAD-CONTRACT.md`
-- `docs/cmds-harness-engineering-2026-12-19-provenance.json`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-01.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-02.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-03.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-04.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-05.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-06.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-07.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-08.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-09.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-10.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-11.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-12.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-13.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-14.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-15.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-16.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-17.png`
-- `public/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-18.png`
-- `public/fonts/exceptions/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.woff2`
-- `public/fonts/licenses/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.txt`
-- `public/images/cmds-harness-engineering-2026-12-19.webp`
-- `scripts/assets-sync.ts`
 - `scripts/build-web.ts`
-- `scripts/finalize-cmds-harness-review.ts`
-- `scripts/font-cdn.ts`
-- `scripts/notes-contract.ts`
-- `scripts/register-cmds-harness-talk.ts`
-- `scripts/verify-web-output.ts`
-- `scripts/web-assets.ts`
-- `tests/font-cdn.test.ts`
-- `tests/notes-contract.test.ts`
-- `tests/web-assets.test.ts`
-- `tests/web-output.test.ts`
-- `vercel.json`
+- `scripts/cmds-player.ts`
+- `scripts/cmds-player/LICENSE`
+- `scripts/cmds-player/compat.css`
+- `scripts/cmds-player/player.css`
+- `scripts/cmds-player/player.js`
+- `scripts/cmds-player/regenerate.mjs`
+- `tests/cmds-player.test.ts`
 
 ## 확인할 결과
 

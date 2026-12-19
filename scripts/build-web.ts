@@ -14,6 +14,7 @@ import {
 import { verifyWebOutput } from './verify-web-output';
 import { externalizeReaderExports } from './reader-exports';
 import { applyDeckWebStyles } from './deck-web-styles';
+import { applyCmdsPlayer } from './cmds-player';
 import {shareCodeTokens} from './share-code-tokens';
 import {shareWebRuntime} from './share-web-runtime';
 import {dedupeWebHtml} from './dedupe-web-html';
@@ -97,6 +98,7 @@ for (const file of inputs) {
     if (file.endsWith('.html')) {
       text = externalizeReaderExports(text);
       text = applyDeckWebStyles(text, file, sha(bytes));
+      text = applyCmdsPlayer(text, file, sha(bytes));
     }
     if (file.endsWith('.md'))
       for (const [source, target] of Object.entries(redirects))

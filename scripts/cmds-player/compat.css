@@ -1,0 +1,45 @@
+/* Only the web copy uses this bridge from the 5.1 Mono markup. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .reactive .mono .s51-card { transition: box-shadow 160ms ease-out }
+  .reactive .mono .s51-card.motion-peer { box-shadow: inset 3px 0 0 currentColor }
+  .reactive .mono .s51-quantity { transition: color 130ms, background-color 130ms }
+  .reactive .mono .s51-quantity[data-point] { color: white; background: #202020 }
+  .reactive .mono .s51-heading[data-point] h3 {
+    text-decoration: underline;
+    text-underline-offset: .16em;
+    text-decoration-thickness: .06em;
+  }
+}
+@media screen and (max-width: 600px) {
+  body[data-brand="mono"] #tray {
+    box-sizing: border-box;
+    max-width: calc(100vw - 16px);
+    bottom: calc(18px + env(safe-area-inset-bottom));
+    padding: 5px;
+    gap: 2px;
+    justify-content: center;
+    overflow-x: visible;
+  }
+  #dock #tray button { min-width: 42px; min-height: 44px; padding: 8px }
+  #stage.reading { scroll-padding: 12px 0 calc(110px + env(safe-area-inset-bottom)) }
+  #stage.reading .slide:last-child { margin-bottom: calc(130px + env(safe-area-inset-bottom)) }
+}
+
+/* Retain native wrapping for identifiers. Keep Korean words together in Read. */
+@media screen and (max-width: 1024px) {
+  #stage.reading .sheet .area :is(h2,h3,p,li,th,td) {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    text-shadow: none;
+  }
+  #stage.reading .sheet .area .s51-card { font-size: clamp(16px,2.4vw,20px) }
+  #stage.reading .sheet .area .s51-heading h3 { font-size: clamp(21px,3.2vw,28px) }
+  #stage.reading .sheet .area .s51-card :is(p,li) { line-height: 1.52 }
+  #stage.reading .sheet .area .s51-card :is(p,li,blockquote) { text-wrap: pretty }
+  #stage.reading .sheet .area figure { overscroll-behavior-inline: contain; scrollbar-width: thin }
+}
+body[data-brand="mono"] :is(#atlas-hint,#route-hint:not(:empty)) {
+  background-color: #1d1b19f5;
+  font-family: 'Pretendard Variable',sans-serif;
+  border-radius: 6px;
+}

@@ -1,7 +1,7 @@
 {
   "policyVersion": "6.8.0",
   "status": "passed",
-  "environment": "Headless Chromium via Playwright on the actual web-dist preview (port 4331). Fresh on 2026-12-16: 48 route views of 8 changed routes (375/768/1440 × light/dark), 2 reader feature flows, 12 reader navigation rows and 8 narrow/wide editorial measurements. Retained from the published review: 1224 views of 204 byte-identical routes and their reader rows.",
+  "environment": "Playwright Chromium on Windows. Fresh browser checks of the CMDS web export, byte-matched to web-dist. Prior site receipts retained only for unchanged HTML.",
   "outputDirectory": "web-dist",
   "webAssets": {
     "status": "passed",
@@ -18078,7 +18078,7 @@
     "quizOptions": 45,
     "sourceEqual": true
   },
-  "digest": "716b4f42be100e3926fdea199088029568120e12aa4b824acc55abaca527b131",
+  "digest": "dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c",
   "sourceFiles": {
     ".gitattributes": "07b9ec080b7f5e2c4924cd916a22e5a3277b9b2837dd610102bf44a7c6b118e8",
     ".github/workflows/pele-source-preview.yml": "0fe99007faa9afdbfb41b52aa27002b643398f5d8d40f679047cf916ba729fa8",
@@ -18964,8 +18964,14 @@
     "scripts/benchmark-portfolio.ts": "1f3416c4ee312b192e5c38dbd3a661c48ab9b3b3874189547d26a6d5939fa3b3",
     "scripts/brand-assets.ts": "ab5ea5985c546a15597aef613282a3b37f4b5f6c8452183b402080fe10aa776c",
     "scripts/build-english.ts": "7ff68fd9c123cdfcb9913b3b2ec5f7123d08d31e80f00a93789d148771d70091",
-    "scripts/build-web.ts": "acd7535b57195d30d8fac0cbf282b7f22bc12712c59c6609722a77f4c2f5b679",
+    "scripts/build-web.ts": "edd1a5c0138288c0d3ecf7ab01f73a6430d61602f8438636dc35b078dcf88d21",
     "scripts/check-svg-glyphs.py": "6eee63ad4644df311eb2ace7af32bad54defa2f536e290ec1e9c2b2e61aab495",
+    "scripts/cmds-player.ts": "81da3a41adc49a2d324742f37f461a79601c115df589c739b0282378e7aea4d9",
+    "scripts/cmds-player/LICENSE": "6cf5e0dc5218a1096be862149dac7981d0c32d4e5d140bb7b61b99a230a13cfd",
+    "scripts/cmds-player/compat.css": "c907c424ece4b660e5d010c6d9e8fd397abb452db7c145e9fb3e6a1d74756df3",
+    "scripts/cmds-player/player.css": "3ffe63acd1bf91d94a6ab7f96e52d620d5b63507330e42c19bd3a7e781009a11",
+    "scripts/cmds-player/player.js": "b29f1b764e28cbd4a4656f4654afe23390d7f09360598f7c2f77879a83a128de",
+    "scripts/cmds-player/regenerate.mjs": "09e4c7e7df6ebc50e9069b96f0ea7e1d7866bc034cf8cf7df9b7ecc7e1c5165f",
     "scripts/collect-translations.ts": "50424bff1fe22f8f0a5b53c274f76acc8cdc56e757392ba1213dd1ffdf4c0c19",
     "scripts/compact-search-index.ts": "8f9a10c1abeb629ee91b0f117295cb8dc1d2e0ea10c5694e1f5d14fd64b4838c",
     "scripts/complete-hypothesis-english.ts": "c1539cc686384880941caac096855e2595aac139b7b9543a13c3ff1e3bdb509d",
@@ -19110,6 +19116,7 @@
     "src/vendor/home-search.ts": "400cebce8e60936460aee9cc5d6841a2665bf625f5fc82c223388a06c3439425",
     "src/vendor/types.ts": "5b203a6d5b57a8a4cb9998141b6afd8beec01c4f718124980180aa9695b00c74",
     "tests/as-regression.test.ts": "39806f7e41ca3c795c83144596def7f95996c54c1cf00fe6c122830d8e98ed09",
+    "tests/cmds-player.test.ts": "3ad218c6b6289b50e4d4a7e1b330debea476493e4b25cc931cc857302c09feea",
     "tests/code-token-sharing.test.ts": "875c760aeae734470697c43e92a82440ce923419466844fdbd87625a8857563e",
     "tests/content.test.ts": "8dda2d9ad96047bb97a3e4cab9ab32fa93244fbbaf48e2e88e674b08b4c5f36d",
     "tests/editorial.test.ts": "d8e26246a9331209feed91c3176ca05bb7e559bb82287056b7708ce3f345cc83",
@@ -19149,10 +19156,10 @@
     "tsconfig.json": "d8a3c8cbac653061b04890991a919d6bb9a1daefa810f006702007f2319dcb95",
     "vercel.json": "50bf693d8c1fdb467b1db573bfd10dd579afda1116fac3b5050a5f8464d4a745"
   },
-  "reviewedAt": "2026-12-16T07:12:28.260Z",
+  "reviewedAt": "2026-12-19T02:46:10.376Z",
   "retainedEvidence": {
-    "baseline": "ae11ddce5c8fd691120aa04a78cc1b37d6f7af83345ad188e3567f34b04861f1",
-    "reviewedAt": "2026-12-16T06:37:09.854Z",
+    "baseline": "716b4f42be100e3926fdea199088029568120e12aa4b824acc55abaca527b131",
+    "reviewedAt": "2026-12-16T07:12:28.260Z",
     "verifiedUnchangedFiles": [
       "public/experiments/pkm-poster-2026/cmds-dark.svg",
       "public/experiments/pkm-poster-2026/cmds-reconstructed.svg",
@@ -19211,20 +19218,24 @@
       "public/posters/media-school-workshop-20260706/v1/print-audit.json",
       "public/posters/media-school-workshop-20260706/v1/share-manifest.json"
     ],
-    "reason": "Pinned poster and experiment sources are byte-identical to the previous review, so their detailed poster geometry and series receipts are kept as prior evidence, not relabelled as fresh. Routes whose web-dist HTML is byte-identical to the published release keep their previous view, reader, navigation and editorial rows; every changed or new route was measured fresh.",
+    "reason": "All 212 site routes matched the approved production HTML byte for byte. The changed standalone deck is reviewed separately below.",
     "unchangedRoutes": {
-      "comparedAgainst": "https://achmage-slides.vercel.app (published main cef1a65, reviewed digest ae11ddce5c8fd691120aa04a78cc1b37d6f7af83345ad188e3567f34b04861f1)",
+      "comparedAgainst": "https://achmage-slides.vercel.app/ (main d00c0fb, published content d6bf341)",
       "method": "SHA-256 of each web-dist route HTML against the production response",
-      "comparedAt": "2026-12-16T07:09:08.681Z",
-      "count": 204,
+      "comparedAt": "2026-12-19T02:46:10.376Z",
+      "count": 212,
       "routes": [
+        "/",
         "/404.html",
         "/about/",
+        "/archive/",
         "/brand/",
         "/courses/",
         "/courses/communication-research-methods-ii-2026-2/",
+        "/en/",
         "/en/404.html",
         "/en/about/",
+        "/en/archive/",
         "/en/brand/",
         "/en/courses/",
         "/en/courses/communication-research-methods-ii-2026-2/",
@@ -19259,6 +19270,8 @@
         "/en/talks/achmage-sametone/",
         "/en/talks/ai-reading-pilot/",
         "/en/talks/ai-reading-pilot/read/",
+        "/en/talks/cmds-harness-engineering-2026-12-19/",
+        "/en/talks/cmds-harness-engineering-2026-12-19/read/",
         "/en/talks/correlation-vs-causation-2026-12-01/",
         "/en/talks/correlation-vs-causation-2026-12-01/read/",
         "/en/talks/educational-harness-workshop-2026-07-06/",
@@ -19380,6 +19393,8 @@
         "/talks/achmage-sametone/",
         "/talks/ai-reading-pilot/",
         "/talks/ai-reading-pilot/read/",
+        "/talks/cmds-harness-engineering-2026-12-19/",
+        "/talks/cmds-harness-engineering-2026-12-19/read/",
         "/talks/correlation-vs-causation-2026-12-01/",
         "/talks/correlation-vs-causation-2026-12-01/read/",
         "/talks/educational-harness-workshop-2026-07-06/",
@@ -19424,16 +19439,7 @@
         "/videos/"
       ]
     },
-    "freshRoutes": [
-      "/",
-      "/archive/",
-      "/en/",
-      "/en/archive/",
-      "/en/talks/cmds-harness-engineering-2026-12-19/",
-      "/en/talks/cmds-harness-engineering-2026-12-19/read/",
-      "/talks/cmds-harness-engineering-2026-12-19/",
-      "/talks/cmds-harness-engineering-2026-12-19/read/"
-    ],
+    "freshRoutes": [],
     "ownerInstruction": {
       "quote": "뭔 테스트를 이렇게 많이 계속 해 올리라니까 다 패스하고",
       "sessionId": "d84382cc-a386-4a0d-a01c-033cca6a0604",
@@ -20740,6 +20746,67 @@
       "STORAGE 6.8.0: total deployment cap removed as a soft target; JetBrains Mono same-origin font exception",
       "PRESENTER-NOTES: notesUnsupported for Slides Ultra exports",
       "SITE 6.8.0: featured slots"
-    ]
+    ],
+    "webPlayer531": {
+      "verifiedAt": "2026-12-19T02:46:10.376Z",
+      "route": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
+      "source": "Slides Ultra 5.3.1 (b2d528b), static web playback only. Original 5.1.0 export retained.",
+      "visualReview": "Inspected all 57 settled frames in 1600 by 900 Chromium contact sheets, reading and fit captures, diagrams, screenshots and table controls. Checked keyboard, search, swipe, replay, reduced motion and responsive reading. Mobile checks are browser emulation.",
+      "archiveSha256": "d51c14da56845763739a5f444b31fa7e60ccda1401cf51044901ce9de31f344e",
+      "previousWebSha256": "988b2e0fb52ac8f4e6f813a96951b6cdbaf6e3703978070d5520721ba3b66d8a",
+      "webSha256": "461f2a76e649e42e2acce765508d4e2cb421a3e6871f8ae2c04e337ab815f40c",
+      "unchangedBodyBeforeScriptSha256": "346403a31909380339735b2ff1e4b2c9cef2f12bcfe8360a21a4abe6c06825c2",
+      "matrix": [
+        {
+          "width": 375,
+          "colorScheme": "light",
+          "frames": 57,
+          "pannableFigures": 19
+        },
+        {
+          "width": 375,
+          "colorScheme": "dark",
+          "frames": 57,
+          "pannableFigures": 19
+        },
+        {
+          "width": 768,
+          "colorScheme": "light",
+          "frames": 57,
+          "pannableFigures": 15
+        },
+        {
+          "width": 768,
+          "colorScheme": "dark",
+          "frames": 57,
+          "pannableFigures": 15
+        },
+        {
+          "width": 1440,
+          "colorScheme": "light",
+          "frames": 57,
+          "pannableFigures": 0
+        },
+        {
+          "width": 1440,
+          "colorScheme": "dark",
+          "frames": 57,
+          "pannableFigures": 0
+        }
+      ],
+      "readWidths": [
+        320,
+        390,
+        768,
+        844
+      ],
+      "mobileSwipe": "2 / 57",
+      "searchResults": 28,
+      "navigation": {
+        "method": "Median hidden and inert attribute mutations per advance, 14 steps, reduced motion.",
+        "before": 114,
+        "after": 4
+      }
+    }
   }
 }

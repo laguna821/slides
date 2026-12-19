@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "bytes": 26107515,
+  "bytes": 26129000,
   "htmlCount": 237,
   "maxHtmlBytes": 972094,
   "pdfFiles": 0,
@@ -8,7 +8,7 @@
   "embeddedAssets": 0,
   "localContentImages": 0,
   "sourceBuildBytes": 883721299,
-  "savedBytes": 857613784,
+  "savedBytes": 857592299,
   "redirects": 320,
   "assetManifestHash": "c0440565e3040be41e1615c2a356231d3d3843fa40c89a6b1dd4f9cb4340d258",
   "runtimeSharing": {
