@@ -1,4 +1,5 @@
 ---
+import SnowpostPreview from '../../../components/SnowpostPreview.astro';
 import PeleResearchers from "../../../components/PeleResearchers.astro";
 import { usageHref } from '../../../lib/media-links';
 import PeleOverview from '../../../components/PeleOverview.astro';
@@ -27,6 +28,9 @@ const html = work.artifacts.find(
   (a) => a.type === 'html' && a.modes.includes('present'),
 );
 const pdf = work.artifacts.find((a) => a.type === 'pdf');
+const snowpost = work.id === 'snowpost-village'
+  ? work.artifacts.find((a) => a.id === 'snowpost-interactive')
+  : undefined;
 const outline=work.segments.filter(s=>s.kind!=='poster');
 ---
 
@@ -51,6 +55,11 @@ const outline=work.segments.filter(s=>s.kind!=='poster');
       {[work.audience,work.event,formatDate(work.date)].filter(Boolean).join(' · ')}
     </p>
     <div class="actions">
+      {snowpost && work.artifacts.map((a) => (
+        <a class:list={['button', { secondary: a.id !== snowpost.id }]} href={a.url} target="_blank" rel="noopener noreferrer">
+          {a.label} ↗
+        </a>
+      ))}
       {html && (
         <a class="button" href={html.url}>
           발표 시작 ↗
@@ -71,13 +80,17 @@ const outline=work.segments.filter(s=>s.kind!=='poster');
   <section class="content-section page-gutter" data-slide-exempt>
     <div class="detail-layout">
       <div>
-        <img
-          class="detail-image"
-          src={work.poster}
-          alt={work.posterAlt}
-          width="1440"
-          height="810"
-        />
+        {snowpost ? (
+          <SnowpostPreview url={snowpost.url} title={work.title} poster={work.poster} alt={work.posterAlt} />
+        ) : (
+          <img
+            class="detail-image"
+            src={work.poster}
+            alt={work.posterAlt}
+            width="1440"
+            height="810"
+          />
+        )}
         {work.kind === 'demo' && <><div class="prose"><p>{work.body}</p></div>{work.id==='pele-social-science' && <PeleOverview />}{work.id==='pele-atlas' && <div class="prose" style="padding-top:32px"><div class="actions"><a class="button" href="/pele/">전체 도식 검토실 · 39개 도표군·104개 사례 ↗</a><a class="button secondary" href="/talks/pele-atlas/explore/">아틀라스 · 웹·세로형 보기 ↗</a></div></div>}</>}
         {work.kind === 'typeface' && <div class="prose"><h2>서체 소개</h2><div set:html={work.readingHtml}/><p style="font-size:clamp(24px,4vw,48px);line-height:1.4;font-weight:650">한글과 영문, 같은 리듬.<br/>The same rhythm.</p><a class="button" href="https://achmage-sametone.achmage2.chatgpt.site/">서체 체험·다운로드 ↗</a></div>}
         {work.id === 'achmage-sametone' && <SharedFontUsage />}

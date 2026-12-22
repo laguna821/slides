@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "bytes": 26129000,
-  "htmlCount": 237,
+  "bytes": 26193699,
+  "htmlCount": 239,
   "maxHtmlBytes": 972094,
   "pdfFiles": 0,
   "zipFiles": 0,
   "embeddedAssets": 0,
   "localContentImages": 0,
-  "sourceBuildBytes": 883721299,
-  "savedBytes": 857592299,
-  "redirects": 320,
-  "assetManifestHash": "c0440565e3040be41e1615c2a356231d3d3843fa40c89a6b1dd4f9cb4340d258",
+  "sourceBuildBytes": 883983778,
+  "savedBytes": 857790079,
+  "redirects": 321,
+  "assetManifestHash": "c29ad597ecd19c61e559a43d54a42c5f810d88abf3c1076a15f0c15c1be0e7aa",
   "runtimeSharing": {
-    "assets": 22,
-    "removedBytes": 4889307,
-    "insertedBytes": 1566131,
-    "rawSavingBytes": 3323176
+    "assets": 23,
+    "removedBytes": 4899203,
+    "insertedBytes": 1567467,
+    "rawSavingBytes": 3331736
   },
   "codeTokenSharing": {
     "files": 38,
@@ -28,26 +28,26 @@
     "files": [
       {
         "path": "search-index.json",
-        "entries": 1366,
-        "works": 27,
-        "beforeBytes": 2422045,
-        "afterBytes": 1438979,
-        "savedBytes": 983066,
-        "sourceSha256": "39a16a90954c9d24ada2cf44b291ce11beb0a8b94569361d95767650b2eb0c0a",
-        "outputSha256": "aa9cc5c7e00a4810fd5de3742183adda41673bda7890285b43941b11a3863ad8"
+        "entries": 1367,
+        "works": 28,
+        "beforeBytes": 2423186,
+        "afterBytes": 1440128,
+        "savedBytes": 983058,
+        "sourceSha256": "654eb521717bfcf1f53038bb3c698680f47438a7ba3ef4e2ec3f9c12dc4e927b",
+        "outputSha256": "ec965b42ed2e852ab24841f79f9933de31620c0b1f97a6203b195ccd7a860bf9"
       },
       {
         "path": "en/search-index.json",
-        "entries": 1330,
-        "works": 27,
-        "beforeBytes": 2455729,
-        "afterBytes": 1426744,
-        "savedBytes": 1028985,
-        "sourceSha256": "95bf816f4da14b5da20996a263564608514b86157078a3d0678eec22ccf08929",
-        "outputSha256": "13456c8e4ecf4d5e0ddd4f7abda77572f34f10aabd3bcab9546c5251693502b1"
+        "entries": 1331,
+        "works": 28,
+        "beforeBytes": 2456782,
+        "afterBytes": 1427805,
+        "savedBytes": 1028977,
+        "sourceSha256": "0a44a1d4ed2e07a2e8ad04da108590b7deda3cb6c0dc09459152c7d057d5214b",
+        "outputSha256": "8e75939954ddf8dec762a0e9829320ef90a21728c026db3f5b62dfdfef4408ec"
       }
     ],
-    "savedBytes": 2012051
+    "savedBytes": 2012035
   },
   "htmlSharing": {
     "aliases": {

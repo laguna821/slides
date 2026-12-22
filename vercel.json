@@ -978,6 +978,11 @@
       "permanent": false
     },
     {
+      "source": "/images/snowpost-village.webp",
+      "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797917510442-ac5e7869-6e70-4d32-8318-fe44944d1a21.webp",
+      "permanent": false
+    },
+    {
       "source": "/images/still-working-on-my-topic-2026-10-20.png",
       "destination": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1792397990416-a470bb85-0478-4eb7-8991-3888ae8bcade.png",
       "permanent": false

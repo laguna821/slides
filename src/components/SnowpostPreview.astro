@@ -1,0 +1,52 @@
+---
+interface Props {
+  url: string;
+  title: string;
+  poster: string;
+  alt: string;
+}
+const { url, title, poster, alt } = Astro.props;
+---
+
+<div data-snowpost style="max-width:850px">
+  <a data-snowpost-preview href={url} title={title} style="display:grid">
+    <img class="detail-image" src={poster} alt={alt} width="1280" height="720" />
+    <span class="button">이 페이지에서 체험하기</span>
+  </a>
+  <button type="button" data-snowpost-close class="button secondary" style="display:none;width:100%">
+    체험 닫기
+  </button>
+</div>
+<script is:inline>
+  // Load the original only on demand. Removing the frame stops its media as well.
+  (() => {
+    const root = document.querySelector('[data-snowpost]');
+    const poster = root.querySelector('[data-snowpost-preview]');
+    const close = root.querySelector('[data-snowpost-close]');
+    function stop() {
+      const frame = root.querySelector('iframe');
+      if (!frame) return;
+      frame.replaceWith(poster);
+      close.style.display = 'none';
+    }
+    poster.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
+      event.preventDefault();
+      const scene = document.createElement('iframe');
+      scene.title = poster.title;
+      scene.src = poster.href;
+      scene.allow = 'fullscreen';
+      scene.referrerPolicy = 'no-referrer';
+      scene.style.cssText = 'display:block;width:100%;height:clamp(550px,74svh,820px);border:1px solid var(--line)';
+      poster.replaceWith(scene);
+      close.style.display = 'inline-flex';
+      scene.focus({ preventScroll: true });
+      root.scrollIntoView({ block: 'center' });
+    });
+    close.addEventListener('click', () => {
+      stop();
+      poster.focus();
+    });
+    document.querySelectorAll('.page-intro .actions a').forEach((link) => link.addEventListener('click', stop));
+  })();
+</script>

@@ -4803,6 +4803,15 @@
       "mime": "image/png",
       "kind": "image",
       "verifiedAt": "2026-12-16T07:00:05.590Z"
+    },
+    "image/webp:4b23c5095be6356b3313c1a9819fcadb84db7b28a201f0a9b0a4716a82f091ff": {
+      "sourceHash": "4b23c5095be6356b3313c1a9819fcadb84db7b28a201f0a9b0a4716a82f091ff",
+      "sha256": "4b23c5095be6356b3313c1a9819fcadb84db7b28a201f0a9b0a4716a82f091ff",
+      "url": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797917510442-ac5e7869-6e70-4d32-8318-fe44944d1a21.webp",
+      "bytes": 190412,
+      "mime": "image/webp",
+      "kind": "image",
+      "verifiedAt": "2026-12-22T05:32:09.087Z"
     }
   },
   "paths": {
@@ -5093,6 +5102,7 @@
     "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-15.png": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404172451-25361554-aa99-4ea6-9630-6d0b48ed23df.png",
     "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-16.png": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404173950-57eab3b9-091a-44eb-9daa-cb19ee0babb3.png",
     "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-17.png": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404175291-49c15fe6-40ca-4321-ae8c-4f166a580f5a.png",
-    "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-18.png": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404176795-54e8226f-1c0c-474a-a93b-0bcc1b44871e.png"
+    "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/reader/diagram-18.png": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404176795-54e8226f-1c0c-474a-a93b-0bcc1b44871e.png",
+    "/images/snowpost-village.webp": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797917510442-ac5e7869-6e70-4d32-8318-fe44944d1a21.webp"
   }
 }

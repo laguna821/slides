@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-12-19T02:50:42.127Z",
+  "verifiedAt": "2026-12-22T05:49:29.569Z",
   "mode": "verified-at-upload",
   "urls": [
     "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1791892987381-74724e4c-9148-490b-bc0e-2d3ab9350471.png",
@@ -513,10 +513,11 @@
     "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404173950-57eab3b9-091a-44eb-9daa-cb19ee0babb3.png",
     "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404175291-49c15fe6-40ca-4321-ae8c-4f166a580f5a.png",
     "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404176795-54e8226f-1c0c-474a-a93b-0bcc1b44871e.png",
-    "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404404894-79f94d8e-89a2-4f88-85cc-9929d549335a.png"
+    "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797404404894-79f94d8e-89a2-4f88-85cc-9929d549335a.png",
+    "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797917510442-ac5e7869-6e70-4d32-8318-fe44944d1a21.webp"
   ],
   "added": 0,
-  "reused": 1120,
+  "reused": 1121,
   "downloadedNow": 0,
-  "carriedFromUploadCheck": 503
+  "carriedFromUploadCheck": 504
 }

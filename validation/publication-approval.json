@@ -2,10 +2,10 @@
   "version": 1,
   "status": "approved",
   "scope": "portfolio-production",
-  "policyVersion": "6.8.0",
-  "digest": "dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c",
-  "reviewHash": "7aaa31bd545dcb35db0b4b98522d6600af4c39350c32a30d555b5bc474d8174b",
-  "boundAt": "2026-12-19T02:46:13.120Z",
+  "policyVersion": "6.9.0",
+  "digest": "a7fad746c55c6005912292f8d92ec98da08695a875ae8cc18722d7b5bb802195",
+  "reviewHash": "177b05e0ac18aabf7eef13cafc18cedfc7b769dcfaa2e4281b87e7b12ba88da2",
+  "boundAt": "2026-12-22T05:39:16.524Z",
   "decision": {
     "by": "user",
     "quote": "막히먄 사이트 규약 고쳐 내 사이트인데 내 집인데 내가 불편하면 안되지\n업로드도 굳이 왜 내허락 일일히 받는거야?\n이건 당장 규약 고쳐",
@@ -16,7 +16,7 @@
   },
   "preview": {
     "status": "local-reviewed",
-    "reviewedAt": "2026-12-19T02:46:10.376Z",
-    "reason": "Standalone player inspected in Chromium. The candidate matched the final web output by SHA-256."
+    "reviewedAt": "2026-12-22T05:39:16.494Z",
+    "reason": "Checked the bilingual site, in-page preview and separate 3D and film links. The release uses the reviewed web-dist content."
   }
 }

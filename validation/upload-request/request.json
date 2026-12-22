@@ -1,19 +1,21 @@
 {
   "version": 1,
   "status": "approved",
-  "policyVersion": "6.8.0",
-  "digest": "dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c",
-  "reviewHash": "7aaa31bd545dcb35db0b4b98522d6600af4c39350c32a30d555b5bc474d8174b",
-  "baselineCommit": "d6bf341b1037318967b0613a9a07620530f4ab07",
+  "policyVersion": "6.9.0",
+  "digest": "a7fad746c55c6005912292f8d92ec98da08695a875ae8cc18722d7b5bb802195",
+  "reviewHash": "177b05e0ac18aabf7eef13cafc18cedfc7b769dcfaa2e4281b87e7b12ba88da2",
+  "baselineCommit": "06de36b8fe6edfb101a925e5af04c966ffe564da",
   "changedFiles": [
-    "scripts/build-web.ts",
-    "scripts/cmds-player.ts",
-    "scripts/cmds-player/LICENSE",
-    "scripts/cmds-player/compat.css",
-    "scripts/cmds-player/player.css",
-    "scripts/cmds-player/player.js",
-    "scripts/cmds-player/regenerate.mjs",
-    "tests/cmds-player.test.ts"
+    "content/i18n/en.json",
+    "content/site-policy.json",
+    "content/web-assets.json",
+    "content/works.json",
+    "docs/SITE-CONTRACT.md",
+    "docs/snowpost-village.md",
+    "public/images/snowpost-village.webp",
+    "src/components/SnowpostPreview.astro",
+    "src/pages/talks/[slug]/index.astro",
+    "vercel.json"
   ],
   "requiredFont": {
     "family": "Achmage SameTone",
@@ -33,6 +35,13 @@
   "reviewed": true,
   "reason": "",
   "works": [
+    {
+      "id": "snowpost-village",
+      "title": "상자 속 산타 마을",
+      "ko": "/talks/snowpost-village/",
+      "en": "/en/talks/snowpost-village/",
+      "reader": false
+    },
     {
       "id": "cmds-harness-engineering-2026-12-19",
       "title": "기록과 시행착오로 읽는 Achmage의 발전",

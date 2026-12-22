@@ -1,5 +1,57 @@
 [
   {
+    "id": "snowpost-village",
+    "slug": "snowpost-village",
+    "title": "상자 속 산타 마을",
+    "summary": "책상 위 선물 상자를 열면 종이 트리가 돌아갑니다. 루돌프를 탄 산타가 그 위를 한 바퀴 도는 동안, 무대에서는 양과 순록이 발을 맞춥니다.",
+    "date": "2026-12-04",
+    "registeredAt": "2026-12-22",
+    "kind": "demo",
+    "topics": [
+      "Papercraft",
+      "크리스마스",
+      "인터랙티브 3D"
+    ],
+    "visibility": "listed",
+    "seo": "index",
+    "status": "study",
+    "poster": "/images/snowpost-village.webp",
+    "posterAlt": "선물 상자 속 종이 트리 위를 나는 산타와 루돌프, 둥근 무대에서 춤추는 양과 순록",
+    "body": "종이를 접어 만든 팝업 카드처럼, 뚜껑이 열리면 상자 바닥에서 작은 가게들이 일어납니다. 리본 제작실과 코코아 골목을 지나 오로라 아래를 달리는 트램까지, 열두 장면을 하나의 마을에 담았습니다.",
+    "takeaways": [
+      "상자를 열고 마음에 드는 장면을 고르면 그곳으로 바로 이동합니다.",
+      "‘캐럴 재생’을 누르면 Airmen of Note가 연주한 〈O Christmas Tree〉가 흐릅니다.",
+      "5분 영상에서는 열두 장면이 25초씩 이어집니다."
+    ],
+    "artifacts": [
+      {
+        "id": "snowpost-interactive",
+        "type": "link",
+        "role": "reference",
+        "url": "https://snowpost-santa-village.achmage2.chatgpt.site/?v=iphone-audio",
+        "label": "3D 마을 열기",
+        "version": "v4",
+        "modes": [
+          "read"
+        ]
+      },
+      {
+        "id": "snowpost-film",
+        "type": "link",
+        "role": "reference",
+        "url": "https://snowpost-santa-village.achmage2.chatgpt.site/?v=iphone-audio#film",
+        "label": "5분 영상 보기",
+        "version": "v4",
+        "modes": [
+          "read"
+        ]
+      }
+    ],
+    "mediaIds": [],
+    "resourceIds": [],
+    "provenance": "docs/snowpost-village.md"
+  },
+  {
     "id": "cmds-harness-engineering-2026-12-19",
     "slug": "cmds-harness-engineering-2026-12-19",
     "title": "기록과 시행착오로 읽는 Achmage의 발전",

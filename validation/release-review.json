@@ -1,7 +1,7 @@
 {
-  "policyVersion": "6.8.0",
+  "policyVersion": "6.9.0",
   "status": "passed",
-  "environment": "Playwright Chromium on Windows. Fresh browser checks of the CMDS web export, byte-matched to web-dist. Prior site receipts retained only for unchanged HTML.",
+  "environment": "Windows, Playwright Chromium and WebKit. Measured the changed Korean and English routes in web-dist. WebKit used an iPhone 13 profile. No physical device speaker test.",
   "outputDirectory": "web-dist",
   "webAssets": {
     "status": "passed",
@@ -10755,226 +10755,10 @@
       "brokenImages": []
     },
     {
-      "route": "/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/archive/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 768,
-      "theme": "light",
-      "actualWidth": 768,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 375,
-      "theme": "light",
-      "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 375,
-      "theme": "dark",
-      "actualWidth": 375,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 768,
-      "theme": "dark",
-      "actualWidth": 768,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 1440,
-      "theme": "dark",
-      "actualWidth": 1440,
-      "actualTheme": "dark",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
       "route": "/en/talks/cmds-harness-engineering-2026-12-19/",
       "width": 375,
       "theme": "light",
       "actualWidth": 375,
-      "actualTheme": "light",
-      "overflow": false,
-      "brokenImages": []
-    },
-    {
-      "route": "/en/archive/",
-      "width": 1440,
-      "theme": "light",
-      "actualWidth": 1440,
       "actualTheme": "light",
       "overflow": false,
       "brokenImages": []
@@ -11183,6 +10967,330 @@
       "theme": "dark",
       "actualWidth": 1440,
       "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/archive/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/snowpost-village/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/snowpost-village/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/snowpost-village/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/snowpost-village/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/snowpost-village/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/talks/snowpost-village/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/snowpost-village/",
+      "width": 375,
+      "theme": "light",
+      "actualWidth": 375,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/snowpost-village/",
+      "width": 375,
+      "theme": "dark",
+      "actualWidth": 375,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/snowpost-village/",
+      "width": 768,
+      "theme": "light",
+      "actualWidth": 768,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/snowpost-village/",
+      "width": 768,
+      "theme": "dark",
+      "actualWidth": 768,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/snowpost-village/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/talks/snowpost-village/",
+      "width": 1440,
+      "theme": "dark",
+      "actualWidth": 1440,
+      "actualTheme": "dark",
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archive/",
+      "width": 1440,
+      "theme": "light",
+      "actualWidth": 1440,
+      "actualTheme": "light",
       "overflow": false,
       "brokenImages": []
     }
@@ -18078,7 +18186,7 @@
     "quizOptions": 45,
     "sourceEqual": true
   },
-  "digest": "dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c",
+  "digest": "a7fad746c55c6005912292f8d92ec98da08695a875ae8cc18722d7b5bb802195",
   "sourceFiles": {
     ".gitattributes": "07b9ec080b7f5e2c4924cd916a22e5a3277b9b2837dd610102bf44a7c6b118e8",
     ".github/workflows/pele-source-preview.yml": "0fe99007faa9afdbfb41b52aa27002b643398f5d8d40f679047cf916ba729fa8",
@@ -18111,7 +18219,7 @@
     "content/editorial/why-research-hypotheses-2026-11-03.md": "41a2192ce9c0a662d48eb389900eef89b58259cbc8bc3e2f0f2947ea502ef208",
     "content/experiments.json": "1ff5afa1732be5c3f46feff2f3929f75e50d87f2cd18b966403feb9534a3ee69",
     "content/font-cdn.json": "b3836bcffe8967fe875f2dfdc6ce295bf2bd8ad91f74fa81b7732e148c96c8df",
-    "content/i18n/en.json": "9633192261ca47eab5fd5253d2b23c5761f6e4b0b3efaeeb6d9111671a1bb831",
+    "content/i18n/en.json": "52d876bc1fc36d586fb1689bf993f16162087d3aec7acca4f6ee0c8dbb695e30",
     "content/i18n/figure-manifest.json": "521f9e4691a3ec30a917605049531d2efcdada03dc4c6e549b3234a907eaad2f",
     "content/i18n/figure-strings.json": "baf483d35c0cd0a1c80d6636ae77ad453422cb9f6e4188f98ee4f862b4eca682",
     "content/i18n/figures.json": "056d8ecac958e32ab1ccd14b61dee6291e15d9c83cfc1d083b5ea5bc80916c31",
@@ -18141,11 +18249,11 @@
     "content/reading/survey-scale-intro-2026-10-13.md": "96193468b0a073d8dcd807d095ece4d464c79734b6ac5001e6c6af03605ef868",
     "content/reading/why-research-hypotheses-2026-11-03.md": "f277b9c16d53a518da3f7ff1e16dbed80ccf4c8fcd9822931855955311f1522a",
     "content/resources.json": "0e9ca0b04a53d303d3ae1cb49e0c4c81e1eeed421855046281e33a416d321be7",
-    "content/site-policy.json": "7f7112cd12cd21280839a5afb37c3ca01d724342ce0256a90700a20b4bd11bd9",
+    "content/site-policy.json": "ec17661e0bc3fc2c4c77e7d1abc3736eacf939658e6ea3a3a60998d580933777",
     "content/usages.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "content/web-assets.json": "c0440565e3040be41e1615c2a356231d3d3843fa40c89a6b1dd4f9cb4340d258",
+    "content/web-assets.json": "c29ad597ecd19c61e559a43d54a42c5f810d88abf3c1076a15f0c15c1be0e7aa",
     "content/web-source-only.json": "486a18b3dcfffcd35edf2bf55a06d8cb76f78b512400280ce4439f50adf37eec",
-    "content/works.json": "9a3d899398c836479a8e0d5a0f1376c1ca546c7fbe379b0a6b04009f150e17f7",
+    "content/works.json": "93b4f8d973f043755e8230687848567e5fa442e528cf4dab5a8c9ef72dbff98f",
     "docs/AS-REDESIGN.md": "cc421ae57dc934c02d7cf0031083a97e7cbc9862bff641e4ff7474fb9dc6704f",
     "docs/AS019-READER-VALIDATION.md": "d96e5ec0151a0cceab4046a1dc4962722f314e763fe45b4e27d48a58ae2738f4",
     "docs/AS020-PRINT-VALIDATION.md": "18838bb295433f60a283e53452775ee15966c92844f3bbde0d0d00599b4e1b40",
@@ -18182,7 +18290,7 @@
     "docs/REMOTE-CHANGE-CONTRACT.md": "59f4867f4c2d5983d4fe906f083352bb5cfd5a92defd862d62abc8c527b7160f",
     "docs/RESEARCH.md": "be5ae4588853ae2bf09ec411a7b22bf3ede319242e3f096eb33e38a7b160fb26",
     "docs/RESEARCHERS-GATEWAY.md": "24aadd8d4f826af8b7090d473689df8e14d51007805d20c4e2c52b294cb049f6",
-    "docs/SITE-CONTRACT.md": "8a6139cce1eba6226e20d56a1694015b4806694d97c4a82e01e5bd1554907cf0",
+    "docs/SITE-CONTRACT.md": "7eeca49ef410ea19850a45e2ef1ac6bc9ff208f2d5cc9655e1d292089ce66e2c",
     "docs/STORAGE-CONTRACT.md": "4157b4d091d9d05db575169156fb3d23316bc5b8bfe0a6068ba124e9d975133a",
     "docs/THIRD-PARTY.md": "f4938335508fa86b883441c5daa1b15703388da09977f3d0cd2bc24727c80410",
     "docs/UPLOAD-CONTRACT.md": "47a8fc8a5d166bcf088881fe136a3fc17371cf09ad7b7b6dd88189047f1e08dd",
@@ -18204,6 +18312,7 @@
     "docs/pele-social-science-provenance.json": "d9407ade151e39300851f80cf2d7c403353febc409fa3573634d0d583299c92b",
     "docs/pele-versions.json": "5d3d5b66de74ed99a08e8481ff527f1b2f4aeb60379eef4297fa25769a3626e0",
     "docs/pkm-artifact-provenance.json": "c54b7b06f726a7554e0050364807e9eebd9902e741830bdb83ce9d896d030496",
+    "docs/snowpost-village.md": "c64cc32a04773025672a8174f69568ef1c4a21ec56bdc1d8b57a3eeb4314dac7",
     "docs/survey-scale-intro-coverage.json": "e10682801d632bc0fd8de579e1a1e7b9b8b9190db2df09f34001d83c9fff08b5",
     "docs/survey-scale-intro-provenance.json": "9a70aad5c6d176e110ca1687af2509c349a201ee5764443ca34511502c53ad9f",
     "docs/survey-scale-intro-publication.md": "93bbe1b34f03bdca807994d31a0f238ea5a4d556104114d28930a50cc1d75b04",
@@ -18432,6 +18541,7 @@
     "public/images/pele-social-science.png": "5df232c53c1a3a3b922df285d53ab6b8aa3b4559e5519fc685e89a084d54004a",
     "public/images/racing.webp": "269d6f39925fa5abee6c8efc9921d245f006b0931507471ecddc3144a3840cb0",
     "public/images/sametone-specimen.svg": "97a39d48cc53cdd6117a0d082f822524866ab3764e8a5ea77e8fdd78be91f6f0",
+    "public/images/snowpost-village.webp": "4b23c5095be6356b3313c1a9819fcadb84db7b28a201f0a9b0a4716a82f091ff",
     "public/images/still-working-on-my-topic-2026-10-20.png": "47e06a565f00393b3e0d2997766879081a293471ab1d39b912ab1ead21c05a06",
     "public/images/studio-frame.webp": "e58371a02188f2a5c79a1c397b57885f8c8607178f36e4fc04298947ddf75374",
     "public/images/studio-paper.webp": "b7190b2a025ff8a8917b9e11850241544e10fe21b64dade0333774c18e79433e",
@@ -19061,6 +19171,7 @@
     "src/components/PeleResearchers.astro": "bd9f15e1fad7bf1be618679f818c5bd87af708ef3c8360cecff1b0a77fc4fd1e",
     "src/components/ProjectResources.astro": "d7fd271bb53b98ccdd1a09b24a7998a95340bae53c96894892a3eb4b9b148123",
     "src/components/SharedFontUsage.astro": "5f1283a67f1ce8887f0a17ea47727fceef188bce3e5025a84438a3243529f09e",
+    "src/components/SnowpostPreview.astro": "344b99075d60a2f240b8923627958631dd8b082b57e3ec11afc07b80e1b5bd44",
     "src/components/SourceCode.astro": "76a8b663a18cf163c009432e66c74ba275168dd03283d6a1b76572de9c9de2a3",
     "src/components/ThemeToggle.astro": "d709321e908a320ceb8acadce07dd4df1cd12939b706dd71718ca092669195a4",
     "src/components/WorkActions.astro": "474cf50e97e03e3b2a2340f5ef3cf62c9731f669bb71f18596f2e0bb25d16691",
@@ -19093,7 +19204,7 @@
     "src/pages/motion/index.astro": "5f1b6a7fa20800aee1607e1fb6514e1ee003106b1c5e361c96c716601a80e432",
     "src/pages/posters/index.astro": "166ac6aaa1a707be9a975d4f642d6e0c7976e654cf5c35f7f6aba1fe52b62073",
     "src/pages/sitemap.xml.ts": "e7596bd35f681190d438f4f5fd16ef4ee25694fecf99e64c6cbe4d1c77610dea",
-    "src/pages/talks/[slug]/index.astro": "15523ac431620299e5ee718e7074883ebc5bbbcc2e1a31788ed780520719fb06",
+    "src/pages/talks/[slug]/index.astro": "df21595a79dbc71f5e554016ebbf56a80bba17efcb8f1eeb222383d1892d8a62",
     "src/pages/talks/[slug]/read.astro": "e1868bc514530b83f9458358100f8be032de0ac116cb5700f8bbbd283721a206",
     "src/pages/talks/[slug]/read.md.ts": "a2c4bf8680611caf8aec26da06bb8f2f32ead7a2c2036f37300e648cc94a3e62",
     "src/pages/talks/[slug]/read.txt.ts": "f8407c5a941a2b6039a126c779d69143a305a4614694604385f0dce73893fec1",
@@ -19154,12 +19265,12 @@
     "tests/web-assets.test.ts": "f1bb623143bb23cd082da6c5f3cced911cb3bcb3f885c3b38a33f3d0ab089d8b",
     "tests/web-output.test.ts": "0d0c619382db3646e538318996712af29164aa06bc96c7eefdcdd7fad5b7d5d0",
     "tsconfig.json": "d8a3c8cbac653061b04890991a919d6bb9a1daefa810f006702007f2319dcb95",
-    "vercel.json": "50bf693d8c1fdb467b1db573bfd10dd579afda1116fac3b5050a5f8464d4a745"
+    "vercel.json": "89bef105f904843f43838826d0f02c7be934b3ea880282faa2d63ea8e8bad6ac"
   },
-  "reviewedAt": "2026-12-19T02:46:10.376Z",
+  "reviewedAt": "2026-12-22T05:39:16.494Z",
   "retainedEvidence": {
-    "baseline": "716b4f42be100e3926fdea199088029568120e12aa4b824acc55abaca527b131",
-    "reviewedAt": "2026-12-16T07:12:28.260Z",
+    "baseline": "dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c",
+    "reviewedAt": "2026-12-19T02:46:10.376Z",
     "verifiedUnchangedFiles": [
       "public/experiments/pkm-poster-2026/cmds-dark.svg",
       "public/experiments/pkm-poster-2026/cmds-reconstructed.svg",
@@ -19218,24 +19329,20 @@
       "public/posters/media-school-workshop-20260706/v1/print-audit.json",
       "public/posters/media-school-workshop-20260706/v1/share-manifest.json"
     ],
-    "reason": "All 212 site routes matched the approved production HTML byte for byte. The changed standalone deck is reviewed separately below.",
+    "reason": "Retained the published review only for matching production bytes and preserved poster sources. Measured both home pages, both archives and both Snowpost project pages in this release.",
     "unchangedRoutes": {
-      "comparedAgainst": "https://achmage-slides.vercel.app/ (main d00c0fb, published content d6bf341)",
+      "comparedAgainst": "https://achmage-slides.vercel.app/ (main 06de36b8fe6edfb101a925e5af04c966ffe564da)",
       "method": "SHA-256 of each web-dist route HTML against the production response",
-      "comparedAt": "2026-12-19T02:46:10.376Z",
-      "count": 212,
+      "comparedAt": "2026-12-22T05:37:03.606Z",
+      "count": 208,
       "routes": [
-        "/",
         "/404.html",
         "/about/",
-        "/archive/",
         "/brand/",
         "/courses/",
         "/courses/communication-research-methods-ii-2026-2/",
-        "/en/",
         "/en/404.html",
         "/en/about/",
-        "/en/archive/",
         "/en/brand/",
         "/en/courses/",
         "/en/courses/communication-research-methods-ii-2026-2/",
@@ -19439,7 +19546,14 @@
         "/videos/"
       ]
     },
-    "freshRoutes": [],
+    "freshRoutes": [
+      "/",
+      "/archive/",
+      "/en/",
+      "/en/archive/",
+      "/en/talks/snowpost-village/",
+      "/talks/snowpost-village/"
+    ],
     "ownerInstruction": {
       "quote": "뭔 테스트를 이렇게 많이 계속 해 올리라니까 다 패스하고",
       "sessionId": "d84382cc-a386-4a0d-a01c-033cca6a0604",
@@ -20808,5 +20922,74 @@
         "after": 4
       }
     }
+  },
+  "snowpostVillage": {
+    "date": "2026-12-22T05:39:16.494Z",
+    "original": "https://snowpost-santa-village.achmage2.chatgpt.site/?v=iphone-audio",
+    "version": 4,
+    "posterSha256": "4b23c5095be6356b3313c1a9819fcadb84db7b28a201f0a9b0a4716a82f091ff",
+    "archive": "First recent item, Papercraft keyword search, both languages, language switch, cover opens the 12-scene original on demand and closes with focus restored.",
+    "visualReview": "Inspected the project on mobile and desktop, including light and dark views, the search result, the home entry and the embedded scene. The action sits under the cover so all the dancers are visible.",
+    "freshViews": 36,
+    "chromium": [
+      {
+        "lang": "ko",
+        "home": "first recent item",
+        "archive": "Papercraft → unique match",
+        "switch": true,
+        "artifacts": 2
+      },
+      {
+        "lang": "en",
+        "home": "first recent item",
+        "archive": "Papercraft → unique match",
+        "switch": true,
+        "artifacts": 2
+      },
+      {
+        "inline": true,
+        "chapters": 12,
+        "original": "https://snowpost-santa-village.achmage2.chatgpt.site/?v=iphone-audio"
+      },
+      {
+        "close": true,
+        "focus": true
+      }
+    ],
+    "webkit": [
+      {
+        "inlineMusic": true,
+        "time": 11.0962083,
+        "canvas": 1
+      },
+      {
+        "close": true
+      },
+      {
+        "inline": true,
+        "chapters": 12
+      },
+      {
+        "direct3D": true,
+        "sound": {
+          "duration": 300.06855,
+          "time": 11.0995625,
+          "muted": false,
+          "paused": false
+        },
+        "offOn": true,
+        "canvas": 1
+      },
+      {
+        "directFilm": true,
+        "time": 110.6656602,
+        "duration": 300,
+        "muted": false,
+        "paused": false
+      }
+    ],
+    "physicalIPhone": false,
+    "researchRef": "research:rr-00795c83f0b4128e0277c2a4e5b00921:b962aab77bc65ab0e02a6f392ad2561a3c60d8f81f4684b100787aff8edf171c",
+    "playbackRef": "research:rr-20d5b9dd351302dd7d29d379e4738475:30adbe24827a8f80240d8c6935152d04398923be258cdb883837e998f5a557ac"
   }
 }

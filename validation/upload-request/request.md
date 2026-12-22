@@ -2,27 +2,30 @@
 
 상태: **approved**
 
-- 정책: 6.8.0
+- 정책: 6.9.0
 - 서체: Achmage SameTone 1.000 Full /100–900
 - 언어: 한국어와 영어 동시
-- 변경 파일: 8개
-- 배포 입력 해시: `dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c`
+- 변경 파일: 10개
+- 배포 입력 해시: `a7fad746c55c6005912292f8d92ec98da08695a875ae8cc18722d7b5bb802195`
 - 검토: 통과
 - 사용자 확인: 현재 해시와 일치
 
 ## 변경 파일
 
-- `scripts/build-web.ts`
-- `scripts/cmds-player.ts`
-- `scripts/cmds-player/LICENSE`
-- `scripts/cmds-player/compat.css`
-- `scripts/cmds-player/player.css`
-- `scripts/cmds-player/player.js`
-- `scripts/cmds-player/regenerate.mjs`
-- `tests/cmds-player.test.ts`
+- `content/i18n/en.json`
+- `content/site-policy.json`
+- `content/web-assets.json`
+- `content/works.json`
+- `docs/SITE-CONTRACT.md`
+- `docs/snowpost-village.md`
+- `public/images/snowpost-village.webp`
+- `src/components/SnowpostPreview.astro`
+- `src/pages/talks/[slug]/index.astro`
+- `vercel.json`
 
 ## 확인할 결과
 
+- 상자 속 산타 마을 · 한국어 `/talks/snowpost-village/` · 영어 `/en/talks/snowpost-village/`
 - 기록과 시행착오로 읽는 Achmage의 발전 · 한국어 `/talks/cmds-harness-engineering-2026-12-19/` · 영어 `/en/talks/cmds-harness-engineering-2026-12-19/` · 양언어 웹 읽기/Markdown 포함
 - 내 말이 틀릴 확률은 얼마일까요? — p-value와 가설검정, 그리고 가설 세우기 · 한국어 `/talks/p-value-and-hypotheses-2026-11-17/` · 영어 `/en/talks/p-value-and-hypotheses-2026-11-17/` · 양언어 웹 읽기/Markdown 포함
 - 노먼 도어 · 또 틀렸다, 그런데 누가? · 한국어 `/motion/norman-door/` · 영어 `/en/motion/norman-door/`

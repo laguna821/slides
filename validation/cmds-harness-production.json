@@ -1,16 +1,31 @@
 {
   "version": 1,
   "workId": "cmds-harness-engineering-2026-12-19",
-  "checkedAt": "2026-12-16T07:31:28.346Z",
+  "checkedAt": "2026-12-19T02:58:01.499Z",
   "production": "https://achmage-slides.vercel.app",
-  "commit": "d6bf341b1037318967b0613a9a07620530f4ab07",
-  "digest": "716b4f42be100e3926fdea199088029568120e12aa4b824acc55abaca527b131",
+  "commit": "06de36b8fe6edfb101a925e5af04c966ffe564da",
+  "digest": "dd603d56013d4ecd34f36a75f05ac2a8b3bf973018e4f82d3f673146e1ddbf5c",
   "routes": {
     "total": 212,
     "identical": 212,
-    "method": "SHA-256 of each production route HTML equals the reviewed web-dist HTML"
+    "method": "SHA-256 of the production HTML against the final web-dist"
   },
   "changedRoutesAndAssets": [
+    {
+      "route": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/talks/cmds-harness-engineering-2026-12-19/read.md",
+      "status": 200,
+      "same": true
+    },
+    {
+      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read.md",
+      "status": 200,
+      "same": true
+    },
     {
       "route": "/",
       "status": 200,
@@ -52,46 +67,25 @@
       "same": true
     },
     {
-      "route": "/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
-      "status": 200,
-      "same": true
-    },
-    {
-      "route": "/talks/cmds-harness-engineering-2026-12-19/read.md",
-      "status": 200,
-      "same": true
-    },
-    {
-      "route": "/en/talks/cmds-harness-engineering-2026-12-19/read.md",
-      "status": 200,
-      "same": true
-    },
-    {
-      "asset": "https://achmage-fonts.laguna821-c08.workers.dev/…7a0c022e108d7aa64dd0d1bb0ed44f3282d900b4.",
-      "status": 200,
-      "type": "font/woff2",
-      "bytes": 2057688
-    },
-    {
-      "asset": "https://achmage-slides.vercel.app/…cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.wof",
+      "asset": "/fonts/exceptions/5878f72241602cc11be03d8c62d59f4f553a052cc7f80618b4735aa00bf24eab.woff2",
       "status": 200,
       "type": "font/woff2",
       "bytes": 36980
     },
     {
-      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/…87-9523-11d3366fd58a.webp",
+      "asset": "https://achmage-fonts.laguna821-c08.workers.dev/fonts/9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4.woff2",
       "status": 200,
-      "type": "image/webp",
-      "bytes": 146674
+      "type": "font/woff2",
+      "bytes": 2057688
     },
     {
-      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/…0b-ac2d-039050315a19.png",
+      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394304408-03eff58e-b5bd-4e0b-ac2d-039050315a19.png",
       "status": 200,
       "type": "image/png",
       "bytes": 129297
     },
     {
-      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/…90-9bc9-e6fe157dc4ae.png",
+      "asset": "https://pub-acf6ad93f2ec4a5e8fa12e94d0c9b151.r2.dev/1797394306101-13a766ea-5b1f-4690-9bc9-e6fe157dc4ae.png",
       "status": 200,
       "type": "image/png",
       "bytes": 585016
@@ -99,7 +93,8 @@
   ],
   "deckRender": {
     "url": "https://achmage-slides.vercel.app/decks/cmds-harness-engineering-2026-12-19/v1.1.0/index.html",
-    "result": "Opened in headless Chromium: 2/2 screenshots decoded at 1600 px, Pretendard Variable loaded, no Content-Security-Policy violation and no page error; slide 24 shows the Mono redraw of Achmage MCP drawing 1."
+    "result": "Verified exact player bytes, 57 frames, both images at 1600px, Pretendard Variable, search, replay, reduced motion and touch swipe in Chromium. Both font file hashes match.",
+    "webSha256": "461f2a76e649e42e2acce765508d4e2cb421a3e6871f8ae2c04e337ab815f40c"
   },
   "history": [
     {
@@ -113,8 +108,18 @@
     {
       "commit": "d6bf341b1037318967b0613a9a07620530f4ab07",
       "note": "Deck 1.1.0: Archify drawings redrawn as Mono diagrams; 1.0.0 path retired."
+    },
+    {
+      "commit": "06de36b8fe6edfb101a925e5af04c966ffe564da",
+      "note": "Standalone web player updated to Slides Ultra 5.3.1. Preserved the 5.1.0 source, all 57 sheets, original Mono design, images, fonts and v1.1.0 URL."
     }
   ],
-  "ci": "https://github.com/laguna821/slides/actions/runs/49743498447",
-  "unrelated": "GitHub Pages \"pages build and deployment\" fails on every push since at least 2026-11-16; the site is served by Vercel."
+  "ci": "https://github.com/laguna821/slides/actions/runs/50434289233",
+  "unrelated": [
+    {
+      "name": "pages build and deployment",
+      "status": "failure",
+      "url": "https://github.com/laguna821/slides/actions/runs/50434287857"
+    }
+  ]
 }
